@@ -3197,12 +3197,31 @@
 	},
 /turf/open/floor/almayer/sterile_green_side/southwest,
 /area/dark_was_the_night/medical)
+"hu" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/unsc/bridge{
+	pixel_x = -16;
+	pixel_y = -32
+	},
+/turf/open/floor/almayer,
+/area/dark_was_the_night/upper_hallway)
 "hv" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
 	},
 /turf/open/floor/almayer/edge/smooth/corner/west,
 /area/dark_was_the_night/hangar/ventral)
+"hw" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/small/blue{
+	dir = 4
+	},
+/turf/open/floor/almayer/plate,
+/area/dark_was_the_night/engineering)
 "hx" = (
 /turf/open/floor/almayer/sterile_green_side,
 /area/dark_was_the_night/armory)
@@ -3222,6 +3241,12 @@
 	},
 /turf/open/floor/almayer/mono,
 /area/dark_was_the_night/kitchen)
+"hA" = (
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/almayer,
+/area/dark_was_the_night/canteen)
 "hB" = (
 /obj/structure/surface/table/reinforced/almayer_B,
 /obj/item/ammo_box/magazine/unsc/ma5b{
@@ -3234,12 +3259,46 @@
 	},
 /turf/open/floor/almayer/edge/smooth/east,
 /area/dark_was_the_night/armory)
+"hC" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/almayer,
+/area/dark_was_the_night/canteen)
+"hD" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/almayer/plate,
+/area/dark_was_the_night/canteen)
+"hE" = (
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/almayer/plate,
+/area/dark_was_the_night/canteen)
 "hF" = (
 /obj/structure/bed/chair{
 	dir = 4
 	},
 /turf/open/floor/almayer/mono,
 /area/dark_was_the_night/dorms)
+"hG" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff";
+	dir = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/dark_was_the_night/canteen)
 "hH" = (
 /obj/structure/gun_rack/halo/medkit{
 	dir = 4;
@@ -3251,6 +3310,33 @@
 	},
 /turf/open/floor/almayer,
 /area/dark_was_the_night/briefing)
+"hI" = (
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff";
+	dir = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/dark_was_the_night/canteen)
+"hJ" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff";
+	dir = 8
+	},
+/turf/open/floor/almayer/plate,
+/area/dark_was_the_night/canteen)
+"hK" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff";
+	dir = 4
+	},
+/turf/open/floor/almayer/plate,
+/area/dark_was_the_night/canteen)
 "hL" = (
 /obj/item/clothing/head/helmet/marine/unsc/forecon/enclosed{
 	pixel_x = 15;
@@ -3271,6 +3357,13 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/dark_was_the_night/hangar/ventral)
+"hN" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/small/blue,
+/turf/open/floor/almayer/plating/northeast,
+/area/dark_was_the_night/engineering)
 "hO" = (
 /obj/structure/machinery/light/double/blue{
 	light_color = "#dae2ff";
@@ -3284,6 +3377,29 @@
 	},
 /turf/open/floor/almayer/mono,
 /area/dark_was_the_night/briefing)
+"hP" = (
+/obj/structure/machinery/light/small/blue,
+/turf/open/floor/almayer/plating/northeast,
+/area/dark_was_the_night/engineering)
+"hQ" = (
+/obj/effect/decal/unsc/firecontrol{
+	dir = 1;
+	pixel_x = -16;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer,
+/area/dark_was_the_night/upper_hallway)
+"hR" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "door_warning";
+	dir = 1
+	},
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff";
+	dir = 8
+	},
+/turf/open/floor/almayer/plate,
+/area/dark_was_the_night/upper_hallway)
 "hS" = (
 /turf/open/floor/almayer/plating_striped/north,
 /area/dark_was_the_night/hangar/ventral)
@@ -3407,13 +3523,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/dark_was_the_night/hangar/ventral)
-"iL" = (
-/obj/structure/machinery/light/double/blue{
-	light_color = "#dae2ff";
-	dir = 8
-	},
-/turf/closed/wall/unsc,
-/area/dark_was_the_night/canteen)
 "iM" = (
 /obj/structure/machinery/door/airlock/unsc/glass/prop{
 	dir = 1
@@ -4409,13 +4518,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth,
 /area/dark_was_the_night/armory)
-"op" = (
-/obj/structure/machinery/light/double/blue{
-	light_color = "#dae2ff";
-	dir = 4
-	},
-/turf/closed/wall/unsc,
-/area/dark_was_the_night/canteen)
 "oq" = (
 /obj/structure/sign/banners/halo/unsc_worn{
 	pixel_x = 17;
@@ -4577,19 +4679,6 @@
 "pa" = (
 /turf/open/floor/almayer/edge/smooth/northwest,
 /area/dark_was_the_night/hangar/ventral)
-"pd" = (
-/obj/structure/surface/table/reinforced/almayer_B,
-/obj/structure/machinery/light/double/blue{
-	light_color = "#dae2ff";
-	dir = 8
-	},
-/obj/structure/machinery/door/poddoor/shutters/almayer{
-	dir = 2;
-	id = "kitchen";
-	name = "\improper Kitchen"
-	},
-/turf/open/floor/almayer/sterile,
-/area/dark_was_the_night/kitchen)
 "pg" = (
 /obj/structure/platform{
 	dir = 1
@@ -6489,11 +6578,16 @@
 	},
 /obj/item/tool/wet_sign{
 	pixel_y = 16;
-	pixel_x = 1
+	pixel_x = 9
 	},
 /obj/effect/decal/unsc/engi{
 	dir = 1;
 	pixel_x = 16
+	},
+/obj/structure/machinery/light/small{
+	light_color = "#C02526";
+	color = "#C02526";
+	dir = 1
 	},
 /turf/open/floor/almayer/plating/northeast,
 /area/dark_was_the_night/engineering)
@@ -7086,19 +7180,6 @@
 "Cb" = (
 /turf/open/floor/almayer/edge/smooth/corner/east,
 /area/dark_was_the_night/briefing)
-"Cc" = (
-/obj/structure/surface/table/reinforced/almayer_B,
-/obj/structure/machinery/light/double/blue{
-	light_color = "#dae2ff";
-	dir = 4
-	},
-/obj/structure/machinery/door/poddoor/shutters/almayer{
-	dir = 2;
-	id = "kitchen";
-	name = "\improper Kitchen"
-	},
-/turf/open/floor/almayer/sterile,
-/area/dark_was_the_night/kitchen)
 "Ci" = (
 /obj/structure/machinery/vending/cigarette{
 	pixel_x = 4;
@@ -7426,6 +7507,11 @@
 	pixel_y = -8
 	},
 /obj/effect/decal/cleanable/cobweb2,
+/obj/structure/machinery/light/small{
+	light_color = "#C02526";
+	color = "#C02526";
+	dir = 1
+	},
 /turf/open/floor/almayer/plating/northeast,
 /area/dark_was_the_night/engineering)
 "DZ" = (
@@ -12029,7 +12115,7 @@ BP
 cT
 BP
 BP
-Oc
+hN
 QX
 yI
 zz
@@ -12273,7 +12359,7 @@ Ov
 Ov
 MU
 Ov
-iy
+hP
 QX
 DV
 Cs
@@ -15833,7 +15919,7 @@ rX
 nz
 yV
 ur
-pI
+hA
 Xi
 aq
 kk
@@ -16305,7 +16391,7 @@ cQ
 cQ
 cQ
 cQ
-iL
+cQ
 pG
 Kt
 Jc
@@ -16427,7 +16513,7 @@ cQ
 cQ
 WC
 Vy
-qo
+hJ
 dC
 Gm
 Gm
@@ -16566,7 +16652,7 @@ wA
 cj
 qo
 AT
-pI
+hA
 Xi
 wR
 wH
@@ -16671,15 +16757,15 @@ cQ
 Mr
 pI
 fQ
-lW
+hE
 cQ
 Aj
 VS
 LA
 LA
 cQ
-qo
-qo
+hG
+hD
 cQ
 LA
 ir
@@ -16689,7 +16775,7 @@ cQ
 vL
 AT
 pI
-pd
+Dk
 wH
 mB
 mL
@@ -17159,15 +17245,15 @@ cQ
 rH
 mh
 fQ
-lW
+hE
 cQ
 LA
 LA
 LA
 LA
 cQ
-lW
-lW
+hI
+hE
 cQ
 LA
 LA
@@ -17177,7 +17263,7 @@ cQ
 gM
 AT
 pI
-Cc
+Dk
 mB
 wH
 mL
@@ -17298,7 +17384,7 @@ xp
 vN
 lW
 AT
-cL
+hC
 Xi
 pl
 pK
@@ -17403,7 +17489,7 @@ cQ
 cQ
 lw
 Vy
-qo
+hK
 dC
 Gm
 Gm
@@ -17525,7 +17611,7 @@ cQ
 cQ
 cQ
 cQ
-op
+cQ
 Uy
 Ie
 GP
@@ -17559,7 +17645,7 @@ ID
 ID
 eN
 eN
-Bm
+hw
 aU
 oM
 eN
@@ -17750,7 +17836,7 @@ Lc
 Lc
 Fi
 fU
-rG
+hR
 sq
 ws
 MD
@@ -17873,7 +17959,7 @@ Lc
 Fi
 Yw
 rG
-Aa
+hQ
 PQ
 px
 px
@@ -17963,7 +18049,7 @@ QE
 al
 BU
 BU
-BU
+hu
 bJ
 Yw
 Fi
@@ -17994,7 +18080,7 @@ Lc
 Lc
 Fi
 Yw
-rG
+xX
 Mc
 CT
 JZ
