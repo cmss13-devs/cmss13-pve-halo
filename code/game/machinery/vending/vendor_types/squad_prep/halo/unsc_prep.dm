@@ -473,7 +473,6 @@ GLOBAL_LIST_INIT(cm_vending_clothing_snco_odst, list(
 
 		list("LIMITED ISSUE EQUIPMENT", 0, null, null, null),
 		list("CH381-M ODST Helmet", 0, /obj/item/clothing/head/helmet/marine/unsc/odst/motion, MARINE_CAN_BUY_KIT, VENDOR_ITEM_RECOMMENDED),
-		list("M70DT/S Armor Kit", 0, /obj/item/storage/box/guncase/onistarmor, MARINE_CAN_BUY_KIT, VENDOR_ITEM_REGULAR),
 	))
 
 GLOBAL_LIST_INIT(cm_vending_clothing_nco_odst, list(
@@ -483,7 +482,6 @@ GLOBAL_LIST_INIT(cm_vending_clothing_nco_odst, list(
 
 		list("LIMITED ISSUE EQUIPMENT", 0, null, null, null),
 		list("CH381-M ODST Helmet", 0, /obj/item/clothing/head/helmet/marine/unsc/odst/motion, MARINE_CAN_BUY_KIT, VENDOR_ITEM_RECOMMENDED),
-		list("M70DT/S Armor Kit", 0, /obj/item/storage/box/guncase/onistarmor, MARINE_CAN_BUY_KIT, VENDOR_ITEM_REGULAR),
 	))
 
 //===Recon marines options===\\
@@ -495,7 +493,6 @@ GLOBAL_LIST_INIT(cm_vending_clothing_snco_forecon, list(
 
 		list("LIMITED ISSUE EQUIPMENT", 0, null, null, null),
 		list("CH288-M Helmet", 0, /obj/item/clothing/head/helmet/marine/unsc/forecon/motion, MARINE_CAN_BUY_KIT, VENDOR_ITEM_RECOMMENDED),
-		list("ECH288-M Helmet", 0, /obj/item/clothing/head/helmet/marine/unsc/forecon/enclosed/motion, MARINE_CAN_BUY_KIT, VENDOR_ITEM_REGULAR),
 		list("Advanced Scouter Eyepiece", 0, /obj/item/clothing/glasses/scouter/motion, MARINE_CAN_BUY_KIT, VENDOR_ITEM_RECOMMENDED),
 	))
 
@@ -506,7 +503,6 @@ GLOBAL_LIST_INIT(cm_vending_clothing_nco_forecon, list(
 
 		list("LIMITED ISSUE EQUIPMENT", 0, null, null, null),
 		list("CH288-M Helmet", 0, /obj/item/clothing/head/helmet/marine/unsc/forecon/motion, MARINE_CAN_BUY_KIT, VENDOR_ITEM_RECOMMENDED),
-		list("ECH288-M Helmet", 0, /obj/item/clothing/head/helmet/marine/unsc/forecon/enclosed/motion, MARINE_CAN_BUY_KIT, VENDOR_ITEM_REGULAR),
 		list("Advanced Scouter Eyepiece", 0, /obj/item/clothing/glasses/scouter/motion, MARINE_CAN_BUY_KIT, VENDOR_ITEM_RECOMMENDED),
 	))
 

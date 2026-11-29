@@ -3337,14 +3337,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/dark_was_the_night/canteen)
-"hL" = (
-/obj/item/clothing/head/helmet/marine/unsc/forecon/enclosed{
-	pixel_x = 15;
-	pixel_y = 15
-	},
-/obj/structure/machinery/cm_vending/sorted/cargo_guns/squad/unsc/forecon,
-/turf/open/floor/almayer/plate,
-/area/dark_was_the_night/armory)
 "hM" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "cargo"
@@ -16570,7 +16562,7 @@ pJ
 Hv
 oZ
 UC
-hL
+mT
 UC
 oZ
 pJ
