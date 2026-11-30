@@ -183,7 +183,6 @@
 	var/obj/item/attachable/flashlight/m6/lamp = new(src)
 	lamp.flags_attach_features &= ~ATTACH_REMOVABLE
 	lamp.Attach(src)
-	lamp.hidden = TRUE
 	update_attachable(lamp.slot)
 
 /obj/item/weapon/gun/pistol/halo/m6d/forecon/unloaded
