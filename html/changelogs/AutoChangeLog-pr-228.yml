@@ -1,0 +1,6 @@
+author: "Karmac"
+delete-after: True
+changes:
+  - rscadd: "added SRS stealth variant, and supporting attachments"
+  - balance: "rebalanced SRS attachment modifiers"
+  - code_imp: "added a new fire delay tier to weapon stats so that the SRS bipod now functions properly in that regard, adds new .ogg file for the suppressed SRS"
