@@ -1,0 +1,33 @@
+"a" = (/turf/template_noop,/area/template_noop)
+"d" = (/turf/open/floor/covenant/paneling/rotated,/area/covenant)
+"e" = (/turf/open/floor/covenant/smooth_plating/sides/southeast,/area/covenant)
+"h" = (/turf/closed/wall/mineral/diamond,/area/covenant)
+"n" = (/turf/open/floor/covenant/lane/horizontal,/area/covenant)
+"o" = (/turf/open/floor/covenant/smooth_plating/sides/northwest,/area/covenant)
+"r" = (/turf/closed/wall/covenant/hull,/area/covenant)
+"w" = (/turf/open/floor/covenant/lane/vertical,/area/covenant)
+"x" = (/turf/open/floor/covenant/smooth_plating/sides/northeast,/area/covenant)
+"E" = (/turf/open/floor/covenant/smooth_plating/sides/southwest,/area/covenant)
+"F" = (/turf/open/floor/covenant,/area/covenant)
+"N" = (/turf/closed/wall/covenant/lights/hull,/area/covenant)
+"T" = (/turf/closed/wall/covenant/lights/brighter,/area/covenant)
+"V" = (/turf/open/floor/covenant/paneling,/area/covenant)
+"W" = (/turf/open/floor/covenant/smooth_plating/sides/east,/area/covenant)
+
+(1,1,1) = {"
+arrrraaaaaaaaaaa
+rrrnnxaaaaaaaaaa
+rrrFFEnxaaaaaaaa
+rWFFFFFEnxaaaaaa
+oeFFFFFFFEnxNNaa
+wFFFFTVTFFFEnNNa
+wFFFTThTTFFFNNNN
+wFFFdhhhdFFFNNNN
+wFFFTThTTFFFNNNN
+wFFFFTVTFFFonNNa
+ExFFFFFFFoneNNaa
+rWFFFFFoneaaaaaa
+rrrFFoneaaaaaaaa
+rrrnneaaaaaaaaaa
+arrrraaaaaaaaaaa
+"}

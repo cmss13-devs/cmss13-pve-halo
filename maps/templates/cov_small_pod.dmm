@@ -1,0 +1,19 @@
+"a" = (/turf/closed/wall/covenant,/area/covenant)
+"q" = (/turf/open/floor/covenant/lane/vertical,/area/covenant)
+"t" = (/turf/template_noop,/area/template_noop)
+"C" = (/turf/open/floor/covenant/paneling,/area/covenant)
+"E" = (/obj/effect/decal/cleanable/dirt,/turf/template_noop,/area/template_noop)
+"H" = (/turf/closed/wall/covenant/lights,/area/covenant)
+"P" = (/turf/open/floor/covenant,/area/covenant)
+"R" = (/turf/open/floor/covenant/paneling/rotated,/area/covenant)
+"Z" = (/turf/open/floor/covenant/lane/horizontal,/area/covenant)
+
+(1,1,1) = {"
+EaZZZaE
+aaCCCaa
+qRPPPRq
+qRPHPRq
+qRPPPRq
+aaCCCaa
+taZZZat
+"}

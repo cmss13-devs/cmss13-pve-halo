@@ -17,7 +17,10 @@
 	mouse_opacity = 0;
 	layer = 7
 	},
-/turf/closed/wall/covenant/lights/brighter,
+/turf/closed/wall/mineral/diamond,
+/area/covenant/no_baselight)
+"z" = (
+/turf/closed/wall/mineral/diamond,
 /area/covenant/no_baselight)
 "A" = (
 /turf/closed/wall/covenant/lights/brighter,
@@ -142,9 +145,9 @@ H
 H
 H
 H
-C
+A
 K
-C
+A
 H
 H
 H
@@ -159,11 +162,11 @@ a
 H
 H
 H
-C
-C
 A
-C
-C
+A
+z
+A
+A
 H
 H
 H
@@ -178,8 +181,8 @@ H
 H
 H
 n
-A
-A
+z
+z
 x
 n
 H
@@ -195,11 +198,11 @@ a
 H
 H
 H
-C
-C
 A
-C
-C
+A
+z
+A
+A
 H
 H
 H
@@ -214,9 +217,9 @@ H
 H
 H
 H
-C
+A
 K
-C
+A
 H
 H
 H
