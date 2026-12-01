@@ -1,33 +1,319 @@
-"a" = (/turf/template_noop,/area/template_noop)
-"d" = (/turf/open/floor/covenant/paneling/rotated,/area/covenant)
-"e" = (/turf/open/floor/covenant/smooth_plating/sides/southeast,/area/covenant)
-"h" = (/turf/closed/wall/mineral/diamond,/area/covenant)
-"n" = (/turf/open/floor/covenant/lane/horizontal,/area/covenant)
-"o" = (/turf/open/floor/covenant/smooth_plating/sides/northwest,/area/covenant)
-"r" = (/turf/closed/wall/covenant/hull,/area/covenant)
-"w" = (/turf/open/floor/covenant/lane/vertical,/area/covenant)
-"x" = (/turf/open/floor/covenant/smooth_plating/sides/northeast,/area/covenant)
-"E" = (/turf/open/floor/covenant/smooth_plating/sides/southwest,/area/covenant)
-"F" = (/turf/open/floor/covenant,/area/covenant)
-"N" = (/turf/closed/wall/covenant/lights/hull,/area/covenant)
-"T" = (/turf/closed/wall/covenant/lights/brighter,/area/covenant)
-"V" = (/turf/open/floor/covenant/paneling,/area/covenant)
-"W" = (/turf/open/floor/covenant/smooth_plating/sides/east,/area/covenant)
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"a" = (
+/turf/template_noop,
+/area/template_noop)
+"b" = (
+/turf/open/floor/covenant/paneling,
+/area/covenant)
+"p" = (
+/turf/closed/wall/covenant/hull,
+/area/covenant)
+"q" = (
+/turf/open/floor/covenant,
+/area/covenant)
+"v" = (
+/turf/closed/wall/covenant/lights/brighter,
+/area/covenant)
+"w" = (
+/turf/open/floor/covenant/smooth_plating/sides/southwest,
+/area/covenant)
+"F" = (
+/turf/open/floor/covenant/paneling/rotated,
+/area/covenant)
+"G" = (
+/turf/open/floor/covenant/smooth_plating/sides/southeast,
+/area/covenant)
+"K" = (
+/turf/open/floor/covenant/lane/horizontal,
+/area/covenant)
+"L" = (
+/turf/open/floor/covenant/smooth_plating/sides/east,
+/area/covenant)
+"R" = (
+/turf/open/floor/covenant/smooth_plating/sides/northeast,
+/area/covenant)
+"S" = (
+/turf/open/floor/covenant/lane/vertical,
+/area/covenant)
+"T" = (
+/turf/open/floor/covenant/smooth_plating/sides/northwest,
+/area/covenant)
+"U" = (
+/turf/closed/wall/covenant/lights/hull,
+/area/covenant)
+"X" = (
+/turf/closed/wall/mineral/diamond,
+/area/covenant)
 
 (1,1,1) = {"
-arrrraaaaaaaaaaa
-rrrnnxaaaaaaaaaa
-rrrFFEnxaaaaaaaa
-rWFFFFFEnxaaaaaa
-oeFFFFFFFEnxNNaa
-wFFFFTVTFFFEnNNa
-wFFFTThTTFFFNNNN
-wFFFdhhhdFFFNNNN
-wFFFTThTTFFFNNNN
-wFFFFTVTFFFonNNa
-ExFFFFFFFoneNNaa
-rWFFFFFoneaaaaaa
-rrrFFoneaaaaaaaa
-rrrnneaaaaaaaaaa
-arrrraaaaaaaaaaa
+a
+p
+p
+p
+T
+S
+S
+S
+S
+S
+w
+p
+p
+p
+a
+"}
+(2,1,1) = {"
+p
+p
+p
+L
+G
+q
+q
+q
+q
+q
+R
+L
+p
+p
+p
+"}
+(3,1,1) = {"
+p
+p
+p
+q
+q
+q
+q
+q
+q
+q
+q
+q
+p
+p
+p
+"}
+(4,1,1) = {"
+p
+K
+q
+q
+q
+q
+q
+q
+q
+q
+q
+q
+q
+K
+p
+"}
+(5,1,1) = {"
+p
+K
+q
+q
+q
+q
+v
+F
+v
+q
+q
+q
+q
+K
+p
+"}
+(6,1,1) = {"
+a
+R
+w
+q
+q
+v
+v
+X
+v
+v
+q
+q
+T
+G
+a
+"}
+(7,1,1) = {"
+a
+a
+K
+q
+q
+b
+X
+X
+X
+b
+q
+q
+K
+a
+a
+"}
+(8,1,1) = {"
+a
+a
+R
+w
+q
+v
+v
+X
+v
+v
+q
+T
+G
+a
+a
+"}
+(9,1,1) = {"
+a
+a
+a
+K
+q
+q
+v
+F
+v
+q
+q
+K
+a
+a
+a
+"}
+(10,1,1) = {"
+a
+a
+a
+R
+w
+q
+q
+q
+q
+q
+T
+G
+a
+a
+a
+"}
+(11,1,1) = {"
+a
+a
+a
+a
+K
+q
+q
+q
+q
+q
+K
+a
+a
+a
+a
+"}
+(12,1,1) = {"
+a
+a
+a
+a
+R
+w
+q
+q
+q
+T
+G
+a
+a
+a
+a
+"}
+(13,1,1) = {"
+a
+a
+a
+a
+U
+K
+U
+U
+U
+K
+U
+a
+a
+a
+a
+"}
+(14,1,1) = {"
+a
+a
+a
+a
+U
+U
+U
+U
+U
+U
+U
+a
+a
+a
+a
+"}
+(15,1,1) = {"
+a
+a
+a
+a
+a
+U
+U
+U
+U
+U
+a
+a
+a
+a
+a
+"}
+(16,1,1) = {"
+a
+a
+a
+a
+a
+a
+U
+U
+U
+a
+a
+a
+a
+a
+a
 "}
