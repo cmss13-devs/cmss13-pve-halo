@@ -8,6 +8,9 @@
 "c" = (
 /turf/open/floor/covenant/paneling,
 /area/covenant)
+"d" = (
+/turf/closed/wall/covenant/lights/brighter,
+/area/covenant)
 "g" = (
 /turf/closed/wall/mineral/diamond,
 /area/covenant)
@@ -18,7 +21,7 @@
 /turf/closed/wall/covenant/lights/hull/brighter,
 /area/covenant)
 "t" = (
-/turf/closed/wall/covenant/lights/brighter,
+/turf/closed/wall/covenant/hull,
 /area/covenant)
 "u" = (
 /turf/open/floor/covenant,
@@ -31,9 +34,6 @@
 /area/covenant)
 "F" = (
 /turf/closed/wall/covenant/lights/hull,
-/area/covenant)
-"M" = (
-/turf/closed/wall/covenant/hull,
 /area/covenant)
 "Q" = (
 /turf/open/floor/covenant/smooth_plating/sides/northwest,
@@ -57,7 +57,7 @@ Z
 Z
 Z
 Z
-M
+t
 j
 j
 F
@@ -78,7 +78,7 @@ Q
 E
 E
 j
-M
+t
 F
 "}
 (3,1,1) = {"
@@ -115,13 +115,13 @@ u
 u
 u
 X
-M
+t
 "}
 (5,1,1) = {"
 Z
 Z
-M
-M
+t
+t
 Q
 E
 i
@@ -137,16 +137,16 @@ a
 "}
 (6,1,1) = {"
 Z
-M
-M
+t
+t
 E
 i
 u
 u
 u
-t
+d
 w
-t
+d
 u
 u
 u
@@ -155,17 +155,17 @@ X
 "}
 (7,1,1) = {"
 F
-M
+t
 j
 j
 u
 u
 u
-t
-t
+d
+d
 g
-t
-t
+d
+d
 u
 u
 u
@@ -173,7 +173,7 @@ X
 "}
 (8,1,1) = {"
 F
-M
+t
 j
 j
 u
@@ -191,17 +191,17 @@ X
 "}
 (9,1,1) = {"
 F
-M
+t
 j
 j
 u
 u
 u
-t
-t
+d
+d
 g
-t
-t
+d
+d
 u
 u
 u
@@ -209,16 +209,16 @@ X
 "}
 (10,1,1) = {"
 Z
-M
-M
+t
+t
 E
 a
 u
 u
 u
-t
+d
 w
-t
+d
 u
 u
 u
@@ -228,8 +228,8 @@ X
 (11,1,1) = {"
 Z
 Z
-M
-M
+t
+t
 b
 E
 a
@@ -259,7 +259,7 @@ u
 u
 u
 X
-M
+t
 "}
 (13,1,1) = {"
 Z
@@ -277,7 +277,7 @@ u
 u
 j
 j
-M
+t
 "}
 (14,1,1) = {"
 Z
@@ -294,7 +294,7 @@ b
 E
 E
 j
-M
+t
 F
 "}
 (15,1,1) = {"
@@ -309,9 +309,9 @@ Z
 Z
 Z
 Z
-M
-M
-M
+t
+t
+t
 F
 Z
 "}

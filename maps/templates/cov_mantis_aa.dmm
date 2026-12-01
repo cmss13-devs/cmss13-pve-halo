@@ -2,11 +2,11 @@
 "a" = (
 /turf/template_noop,
 /area/template_noop)
+"b" = (
+/turf/closed/wall/mineral/diamond,
+/area/covenant/no_baselight)
 "f" = (
 /turf/closed/wall/covenant/hull,
-/area/covenant/no_baselight)
-"j" = (
-/turf/closed/wall/mineral/diamond,
 /area/covenant/no_baselight)
 "m" = (
 /obj/effect/abstract/ripple/shadow,
@@ -636,7 +636,7 @@ L
 m
 u
 u
-j
+b
 u
 u
 m
@@ -674,9 +674,9 @@ m
 m
 m
 v
-j
-j
-j
+b
+b
+b
 v
 m
 L
@@ -714,7 +714,7 @@ L
 m
 u
 u
-j
+b
 u
 u
 m

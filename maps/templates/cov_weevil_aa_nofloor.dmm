@@ -2,6 +2,9 @@
 "a" = (
 /turf/closed/wall/covenant/lights/hull/brighter,
 /area/covenant/no_baselight)
+"b" = (
+/turf/closed/wall/mineral/diamond,
+/area/covenant/no_baselight)
 "k" = (
 /turf/template_noop,
 /area/template_noop)
@@ -17,9 +20,6 @@
 	mouse_opacity = 0;
 	layer = 7
 	},
-/turf/closed/wall/mineral/diamond,
-/area/covenant/no_baselight)
-"z" = (
 /turf/closed/wall/mineral/diamond,
 /area/covenant/no_baselight)
 "A" = (
@@ -164,7 +164,7 @@ H
 H
 A
 A
-z
+b
 A
 A
 H
@@ -181,8 +181,8 @@ H
 H
 H
 n
-z
-z
+b
+b
 x
 n
 H
@@ -200,7 +200,7 @@ H
 H
 A
 A
-z
+b
 A
 A
 H
