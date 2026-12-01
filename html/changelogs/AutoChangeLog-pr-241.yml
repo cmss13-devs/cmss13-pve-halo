@@ -1,0 +1,4 @@
+author: "VerbsAlot"
+delete-after: True
+changes:
+  - bugfix: "Temporarily:tm: removed the heat overlays on the plasma rifle to prevent giga overlay lagdeath"
