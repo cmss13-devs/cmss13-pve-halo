@@ -1,32 +1,32 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
 "a" = (
 /turf/closed/wall/covenant,
-/area/covenant)
+/area/covenant/no_baselight)
 "d" = (
 /turf/open/floor/covenant,
-/area/covenant)
+/area/covenant/no_baselight)
 "m" = (
 /turf/open/floor/covenant/paneling/rotated,
-/area/covenant)
+/area/covenant/no_baselight)
 "u" = (
 /turf/open/floor/covenant/lane/vertical,
-/area/covenant)
+/area/covenant/no_baselight)
 "w" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/template_noop,
 /area/template_noop)
 "z" = (
 /turf/open/floor/covenant/lane/horizontal,
-/area/covenant)
+/area/covenant/no_baselight)
 "C" = (
 /turf/template_noop,
 /area/template_noop)
 "I" = (
 /turf/open/floor/covenant/paneling,
-/area/covenant)
+/area/covenant/no_baselight)
 "Z" = (
 /turf/closed/wall/covenant/lights,
-/area/covenant)
+/area/covenant/no_baselight)
 
 (1,1,1) = {"
 w
