@@ -5,3 +5,8 @@
   VerbsAlot:
   - bugfix: 'Temporarily:tm: removed the heat overlays on the plasma rifle to prevent
       giga overlay lagdeath'
+2026-12-02:
+  CyberSpyXD:
+  - maptweak: Added a shower area and hangar to the ODST shipmap.
+  VerbsAlot:
+  - balance: Removes knockdown from pelican launch and landing
