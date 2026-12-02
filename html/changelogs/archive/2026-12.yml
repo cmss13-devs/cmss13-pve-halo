@@ -1,0 +1,7 @@
+2026-12-01:
+  CyberSpyXD:
+  - balance: unsc first aid packets have one bandage roll replaced with a burnguard
+      injector
+  VerbsAlot:
+  - bugfix: 'Temporarily:tm: removed the heat overlays on the plasma rifle to prevent
+      giga overlay lagdeath'
