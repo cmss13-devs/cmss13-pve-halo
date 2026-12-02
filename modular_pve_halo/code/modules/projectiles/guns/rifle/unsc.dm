@@ -361,9 +361,9 @@
 
 	fire_sound = "gun_ma5k"
 	firesound_volume = 25
-	reload_sound = 'sound/weapons/halo/ma5k/gun_ma5k_reload.ogg'
-	cocked_sound = 'sound/weapons/halo/ma5k/gun_ma5k_cocked.ogg'
-	unload_sound = 'sound/weapons/halo/ma5k/gun_ma5k_unload.ogg'
+	reload_sound = 'sound/weapons/halo/gun_ma5c_reload.ogg'
+	cocked_sound = 'sound/weapons/halo/gun_ma5c_cocked.ogg'
+	unload_sound = 'sound/weapons/halo/gun_ma5c_unload.ogg'
 	empty_click = "ma5b_dryfire"
 	empty_sound = null
 
@@ -397,7 +397,7 @@
 	accuracy_mult_unwielded = BASE_ACCURACY_MULT - HIT_ACCURACY_MULT_TIER_7
 	scatter = SCATTER_AMOUNT_TIER_9
 	scatter_unwielded = SCATTER_AMOUNT_TIER_4
-	burst_scatter_mult = SCATTER_AMOUNT_TIER_8
+	burst_scatter_mult = SCATTER_AMOUNT_TIER_10
 	fa_scatter_peak = 25
 	fa_max_scatter = SCATTER_AMOUNT_TIER_7
 	damage_mult = BASE_BULLET_DAMAGE_MULT + BULLET_DAMAGE_MULT_TIER_2
