@@ -2,6 +2,9 @@
 "a" = (
 /turf/closed/wall/covenant,
 /area/covenant/no_baselight)
+"b" = (
+/turf/closed/wall/covenant/lights/brighter,
+/area/covenant/no_baselight)
 "d" = (
 /turf/open/floor/covenant,
 /area/covenant/no_baselight)
@@ -39,11 +42,11 @@ C
 "}
 (2,1,1) = {"
 a
-a
+Z
 m
 m
 m
-a
+Z
 a
 "}
 (3,1,1) = {"
@@ -59,7 +62,7 @@ z
 z
 I
 d
-Z
+b
 d
 I
 z
@@ -75,11 +78,11 @@ z
 "}
 (6,1,1) = {"
 a
-a
+Z
 m
 m
 m
-a
+Z
 a
 "}
 (7,1,1) = {"
