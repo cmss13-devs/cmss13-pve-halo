@@ -26,3 +26,9 @@
   - imageadd: plasma grenade item sprites
   - soundadd: plasma grenade sounds
   - bugfix: you can roll off plasma grenades now
+2026-11-30:
+  Karmac:
+  - rscadd: added SRS stealth variant, and supporting attachments
+  - balance: rebalanced SRS attachment modifiers
+  - code_imp: added a new fire delay tier to weapon stats so that the SRS bipod now
+      functions properly in that regard, adds new .ogg file for the suppressed SRS
