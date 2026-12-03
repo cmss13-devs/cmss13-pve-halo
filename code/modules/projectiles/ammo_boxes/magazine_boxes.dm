@@ -1469,7 +1469,7 @@
 	num_of_magazines = 48
 
 /obj/item/ammo_box/magazine/unsc/ma5k/extended/shredder
-	name = "UNSC magazine box (MA5K x 60, extended shredder)"
+	name = "UNSC magazine box (MA5K x 48, extended shredder)"
 	desc = "An ammo box storing 48 extended magazines of MA5K ammunition"
 	overlay_ammo_type = "_shred_ext"
 	magazine_type = /obj/item/ammo_magazine/rifle/halo/ma5k/extended/shredder
@@ -1487,6 +1487,19 @@
 	desc = "An ammo box storing 32 magazines of BR55 ammunition"
 	overlay_ammo_type = "_ext"
 	magazine_type = /obj/item/ammo_magazine/rifle/halo/br55/extended
+
+//CE marines secondary armory boxes
+/obj/item/ammo_box/magazine/unsc/ma5c/shredder/half
+	num_of_magazines = 24
+
+/obj/item/ammo_box/magazine/unsc/ma5k/extended/half
+	num_of_magazines = 24
+
+/obj/item/ammo_box/magazine/unsc/ma5k/shredder/half
+	num_of_magazines = 30
+
+/obj/item/ammo_box/magazine/unsc/br55/extended/half
+	num_of_magazines = 16
 
 /obj/item/ammo_box/magazine/unsc/small
 	name = "UNSC magazine box"
@@ -1522,3 +1535,6 @@
 	icon_state = "base_ammosmall3"
 	magazine_type = /obj/item/ammo_magazine/pistol/halo/m6d
 	num_of_magazines = 22
+
+/obj/item/ammo_box/magazine/unsc/small/m6d/forecon
+	magazine_type = /obj/item/ammo_magazine/pistol/halo/m6d/forecon
