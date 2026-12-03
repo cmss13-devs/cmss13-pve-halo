@@ -85,3 +85,6 @@
 		/obj/item/attachable/suppressor/m7,
 	)
 
+/obj/item/weapon/gun/smg/halo/m7/socom/folded_up/unloaded
+	flags_gun_features = GUN_CAN_POINTBLANK|GUN_TRIGGER_SAFETY
+	current_mag = null

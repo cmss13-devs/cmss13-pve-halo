@@ -2537,16 +2537,6 @@
 	},
 /turf/open/floor/almayer/edge,
 /area/dark_was_the_night/dorms)
-"fS" = (
-/obj/structure/machinery/light/double/blue{
-	light_color = "#dae2ff";
-	dir = 1
-	},
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/turf/open/floor/almayer/edge/smooth/north,
-/area/dark_was_the_night/armory)
 "fT" = (
 /obj/structure/phone_base{
 	phone_category = "Dark was the Night";
@@ -2739,18 +2729,18 @@
 /area/dark_was_the_night/armory)
 "gp" = (
 /obj/structure/prop/unsc_crate/stack{
-	pixel_x = 11;
+	pixel_x = 7;
 	pixel_y = 1;
 	layer = 3.02
 	},
 /turf/open/floor/almayer/edge/smooth/west,
 /area/dark_was_the_night/armory)
 "gq" = (
-/obj/structure/gun_rack/halo/medkit{
-	dir = 1
-	},
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
+	},
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff"
 	},
 /turf/open/floor/almayer,
 /area/dark_was_the_night/armory)
@@ -2800,7 +2790,7 @@
 /area/dark_was_the_night/armory)
 "gv" = (
 /obj/structure/prop/unsc_crate/stack{
-	pixel_x = 8;
+	pixel_x = 7;
 	pixel_y = 4;
 	layer = 3.01
 	},
@@ -2809,10 +2799,6 @@
 "gw" = (
 /turf/open/floor/almayer/edge/smooth/corner/west,
 /area/dark_was_the_night/upper_hallway)
-"gx" = (
-/obj/effect/decal/cleanable/blood/oil,
-/turf/open/floor/almayer/edge/smooth/north,
-/area/dark_was_the_night/armory)
 "gy" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -3337,6 +3323,21 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/dark_was_the_night/canteen)
+"hL" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/ammo_box/magazine/misc/unsc/grenade{
+	pixel_x = 7;
+	pixel_y = -4
+	},
+/obj/item/ammo_box/magazine/misc/unsc/grenade/smoke{
+	pixel_x = -8;
+	pixel_y = 10
+	},
+/turf/open/floor/almayer/edge/smooth/southwest,
+/area/dark_was_the_night/armory)
 "hM" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "cargo"
@@ -3395,6 +3396,22 @@
 "hS" = (
 /turf/open/floor/almayer/plating_striped/north,
 /area/dark_was_the_night/hangar/ventral)
+"hT" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/ammo_box/magazine/unsc/small/m6d/forecon{
+	pixel_x = -9;
+	pixel_y = -3
+	},
+/obj/item/ammo_box/magazine/unsc/small/m6d/forecon{
+	pixel_x = 2;
+	pixel_y = 13
+	},
+/obj/item/ammo_box/magazine/misc/unsc/m6_ammo_packet{
+	pixel_x = 9;
+	pixel_y = -3
+	},
+/turf/open/floor/almayer/edge/smooth/southeast,
+/area/dark_was_the_night/armory)
 "hU" = (
 /obj/structure/barricade/handrail,
 /turf/open/floor/plating/plating_catwalk,
@@ -3416,6 +3433,18 @@
 /obj/structure/disposalpipe/segment,
 /turf/open/floor/almayer,
 /area/dark_was_the_night/canteen)
+"hX" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/ammo_box/magazine/misc/unsc/grenade/blast{
+	pixel_x = -5;
+	pixel_y = -2
+	},
+/obj/item/ammo_box/magazine/misc/unsc/grenade/blast{
+	pixel_x = 7;
+	pixel_y = 8
+	},
+/turf/open/floor/almayer/edge/smooth/west,
+/area/dark_was_the_night/armory)
 "hY" = (
 /obj/structure/barricade/handrail{
 	dir = 8
@@ -3425,6 +3454,27 @@
 	},
 /turf/open/floor/almayer,
 /area/dark_was_the_night/cryo_hall)
+"hZ" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/ammo_box/magazine/unsc/ma5c/shredder/half,
+/turf/open/floor/almayer/edge/smooth/east,
+/area/dark_was_the_night/armory)
+"ia" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff";
+	dir = 8
+	},
+/obj/item/ammo_box/magazine/unsc/small/m6c/socom{
+	pixel_x = 5;
+	pixel_y = 10
+	},
+/obj/item/ammo_box/magazine/unsc/small/m6c/socom{
+	pixel_x = -3;
+	pixel_y = -3
+	},
+/turf/open/floor/almayer/edge/smooth/west,
+/area/dark_was_the_night/armory)
 "ib" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
@@ -3441,6 +3491,74 @@
 "ic" = (
 /obj/structure/machinery/cm_vending/clothing/medic/unsc,
 /turf/open/floor/almayer/plate,
+/area/dark_was_the_night/armory)
+"id" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/closet/crate/unsc,
+/obj/item/storage/belt/gun/m7,
+/obj/item/storage/belt/gun/m7,
+/turf/open/floor/almayer,
+/area/dark_was_the_night/armory)
+"ie" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff";
+	dir = 4
+	},
+/obj/item/ammo_box/magazine/unsc/br55/extended/half,
+/turf/open/floor/almayer/edge/smooth/east,
+/area/dark_was_the_night/armory)
+"if" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/weapon/gun/pistol/halo/m6c/socom/unloaded{
+	pixel_x = -6;
+	pixel_y = 10
+	},
+/obj/item/weapon/gun/pistol/halo/m6c/socom/unloaded{
+	pixel_x = 9;
+	pixel_y = 10
+	},
+/obj/item/weapon/gun/pistol/halo/m6c/socom/unloaded{
+	pixel_x = -6;
+	pixel_y = -3
+	},
+/obj/item/weapon/gun/pistol/halo/m6c/socom/unloaded{
+	pixel_x = 10;
+	pixel_y = -3
+	},
+/turf/open/floor/almayer/edge/smooth/west,
+/area/dark_was_the_night/armory)
+"ig" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/weapon/gun/smg/halo/m7/socom/folded_up/unloaded{
+	pixel_x = 0;
+	pixel_y = -7
+	},
+/obj/item/weapon/gun/smg/halo/m7/socom/folded_up/unloaded{
+	pixel_x = 0;
+	pixel_y = -12
+	},
+/obj/item/weapon/gun/rifle/halo/ma5k/unloaded{
+	pixel_x = 0;
+	pixel_y = 3
+	},
+/obj/item/weapon/gun/rifle/halo/ma5k/unloaded{
+	pixel_x = 0;
+	pixel_y = 12
+	},
+/turf/open/floor/almayer,
+/area/dark_was_the_night/armory)
+"ih" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/ammo_box/magazine/unsc/ma5k/shredder/half{
+	pixel_x = 0;
+	pixel_y = -9
+	},
+/obj/item/ammo_box/magazine/unsc/ma5k/extended/half{
+	pixel_x = 0;
+	pixel_y = 11
+	},
+/turf/open/floor/almayer/edge/smooth/east,
 /area/dark_was_the_night/armory)
 "ii" = (
 /obj/effect/decal/warning_stripes{
@@ -3474,6 +3592,18 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/dark_was_the_night/cryo_bay/one)
+"il" = (
+/obj/item/weapon/gun/pistol/halo/m6c/socom/unloaded,
+/turf/closed/wall/unsc/reinforced/hull,
+/area/dark_was_the_night/armory)
+"im" = (
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	dir = 2;
+	id = "ship_armory3";
+	name = "\improper General Equipment"
+	},
+/turf/open/floor/almayer/pod_landing_floor,
+/area/dark_was_the_night/armory)
 "in" = (
 /obj/structure/machinery/prop/almayer/CICmap/table/horizontal/segment/one,
 /turf/open/floor/almayer/mono,
@@ -13990,11 +14120,11 @@ ID
 ID
 ID
 ID
-ID
-ID
+Tc
+Tc
 Tc
 gv
-DR
+KI
 DR
 rU
 fF
@@ -14112,10 +14242,10 @@ ID
 ID
 ID
 ID
-ID
-ID
 Tc
-gx
+nJ
+im
+mk
 nH
 Or
 gb
@@ -14234,8 +14364,8 @@ ID
 ID
 ID
 ID
-ID
-gJ
+Tc
+Tc
 Tc
 qj
 DR
@@ -14249,7 +14379,7 @@ Tc
 fk
 nH
 eK
-Tc
+il
 ek
 dY
 Fr
@@ -14356,10 +14486,10 @@ ID
 ID
 ID
 ID
-ID
-ID
 Tc
-fS
+uE
+im
+qj
 gq
 tw
 Tc
@@ -14478,8 +14608,8 @@ ID
 ID
 ID
 ID
-ID
-ID
+Tc
+Tc
 Tc
 mk
 nH
@@ -14494,10 +14624,10 @@ fo
 DR
 gT
 gQ
-em
-dZ
-Ul
-fj
+if
+ia
+hX
+hL
 Tc
 tw
 Lc
@@ -14600,7 +14730,7 @@ ID
 ID
 ID
 ID
-ID
+gJ
 ID
 gE
 gz
@@ -14860,8 +14990,8 @@ fp
 fg
 nH
 gS
-Jt
-ON
+ig
+id
 qR
 Ku
 Tc
@@ -15226,10 +15356,10 @@ fs
 ha
 gU
 eI
-hB
-ea
-lK
-ac
+ih
+ie
+hZ
+hT
 Tc
 tw
 Lc
