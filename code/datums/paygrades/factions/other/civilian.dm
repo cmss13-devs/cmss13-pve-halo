@@ -7,12 +7,6 @@
 	name = "Civilian"
 	prefix = null
 
-/datum/paygrade/civilian/paramedic
-	paygrade = PAY_SHORT_CPARA
-	name = "Paramedic"
-	prefix = "EMT-P"
-	pay_multiplier = 0.6
-
 /datum/paygrade/civilian/nurse
 	paygrade = PAY_SHORT_CNUR
 	name = "Nurse"
