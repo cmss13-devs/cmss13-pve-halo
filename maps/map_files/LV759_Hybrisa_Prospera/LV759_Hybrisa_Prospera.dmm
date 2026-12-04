@@ -24,6 +24,13 @@
 	},
 /turf/open/floor/plating,
 /area/lv759/indoors/hospital/maintenance_north)
+"aad" = (
+/obj/effect/decal/hybrisa/road/lines2,
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
+	},
+/turf/open/hybrisa/street/asphalt,
+/area/lv759/outdoors/colony_streets/north_west_street)
 "aae" = (
 /obj/structure/prop/hybrisa/boulders/wide_boulderdark/wide_boulder2{
 	name = "huge rock pileup";
@@ -711,18 +718,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/caves/sensory_tower)
-"ace" = (
-/obj/effect/decal/hybrisa/checkpoint_decal{
-	dir = 1;
-	pixel_y = -6
-	},
-/obj/structure/machinery/door/poddoor/almayer/closed{
-	id = "hybrisacheckpoint_bunker_north";
-	name = "\improper Lockdown";
-	vehicle_resistant = 1
-	},
-/turf/open/hybrisa/street/roadlines4,
-/area/lv759/bunker/checkpoint)
 "acf" = (
 /obj/effect/decal/hybrisa/road/road_stop{
 	icon_state = "stop_decal4";
@@ -5477,10 +5472,7 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/wy_research_complex/southeastexit)
 "anX" = (
-/obj/item/weapon/gun/rifle/nsg23/no_lock{
-	pixel_x = 10;
-	pixel_y = -2
-	},
+/obj/item/weapon/gun/rifle/halo/ma5b/unloaded,
 /obj/structure/barricade/deployable{
 	damage_state = 2;
 	dir = 8;
@@ -8108,7 +8100,9 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/hospital/operation)
 "aDW" = (
-/obj/item/weapon/gun/shotgun/pump/dual_tube/cmb,
+/obj/item/weapon/gun/shotgun/pump/halo/m90/police{
+	current_mag = /obj/item/ammo_magazine/internal/shotgun/m90/unloaded
+	},
 /obj/effect/decal/cleanable/blood{
 	pixel_x = -6;
 	pixel_y = -4
@@ -8641,10 +8635,6 @@
 /area/lv759/indoors/weymart)
 "aHy" = (
 /obj/structure/surface/table/almayer,
-/obj/item/tool/crew_monitor{
-	pixel_x = -6;
-	pixel_y = 6
-	},
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/caves/sensory_tower)
 "aHF" = (
@@ -9086,10 +9076,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/hospital/morgue)
-"aLb" = (
-/obj/item/device/motiondetector,
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/lv759/indoors/caves/sensory_tower)
 "aLi" = (
 /obj/structure/machinery/light,
 /turf/open/floor/kutjevo/fake_wood,
@@ -10619,8 +10605,9 @@
 /obj/structure/surface/table/reinforced/prison{
 	color = "#b7b8b2"
 	},
-/obj/structure/machinery/computer/shuttle/dropship/flight/lz2{
-	dir = 8
+/obj/structure/machinery/computer/communications/simple{
+	dir = 8;
+	pixel_y = 2
 	},
 /turf/open/floor/almayer/plate,
 /area/lv759/indoors/landing_zone_2/kmcc_hub/lz2_console)
@@ -10729,7 +10716,9 @@
 /area/lv759/indoors/bar)
 "aXS" = (
 /obj/item/ammo_magazine/shotgun/beanbag,
-/obj/item/weapon/gun/shotgun/pump/dual_tube/cmb,
+/obj/item/weapon/gun/shotgun/pump/halo/m90/police{
+	current_mag = /obj/item/ammo_magazine/internal/shotgun/m90/unloaded
+	},
 /obj/structure/surface/rack{
 	color = "#98a3ab"
 	},
@@ -11645,7 +11634,6 @@
 "bfm" = (
 /obj/structure/bed/portable_surgery,
 /obj/effect/decal/cleanable/blood,
-/obj/item/alien_embryo,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "bfn" = (
@@ -11837,9 +11825,9 @@
 /obj/structure/machinery/light{
 	dir = 4
 	},
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/weapon/gun/pistol/vp78,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/weapon/gun/pistol/halo/m6a,
 /turf/open/floor/prison/red/east,
 /area/lv759/indoors/wy_security/checkpoint_central)
 "bgt" = (
@@ -15938,9 +15926,14 @@
 /turf/open/floor/hybrisa/metal/zbrownfloor1/northwest,
 /area/lv759/indoors/meridian/meridian_showroom)
 "bMH" = (
-/obj/structure/closet/secure_closet/hybrisa/nspa,
-/obj/item/clothing/suit/storage/CMB/hybrisa/nspa_jacket,
-/obj/item/clothing/head/hybrisa/nspa_peaked_cap,
+/obj/structure/closet/secure_closet/security_empty,
+/obj/item/weapon/baton,
+/obj/item/weapon/shield/riot,
+/obj/item/storage/belt/security/MP/CMB/full,
+/obj/item/prop/helmetgarb/riot_shield,
+/obj/item/clothing/head/cmcap/corrections,
+/obj/item/clothing/suit/marine/unsc/police,
+/obj/item/clothing/head/helmet/marine/unsc/police,
 /turf/open/floor/prison/redcorner/east,
 /area/lv759/indoors/colonial_marshals/armory_foyer)
 "bML" = (
@@ -18071,7 +18064,9 @@
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "cas" = (
-/obj/item/weapon/gun/shotgun/pump/dual_tube/cmb,
+/obj/item/weapon/gun/shotgun/pump/halo/m90/police{
+	current_mag = /obj/item/ammo_magazine/internal/shotgun/m90/unloaded
+	},
 /obj/effect/decal/cleanable/blood{
 	layer = 3
 	},
@@ -21346,9 +21341,7 @@
 /area/lv759/indoors/landing_zone_2/kmcc_hub_south_office)
 "cAm" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 17
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /obj/structure/cable{
 	icon_state = "1-8";
 	level = 2;
@@ -21920,9 +21913,9 @@
 	dir = 1;
 	layer = 2
 	},
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/weapon/gun/pistol/vp78,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/weapon/gun/pistol/halo/m6a,
 /obj/structure/sign/nosmoking_1{
 	pixel_y = 30
 	},
@@ -21931,11 +21924,13 @@
 "cEd" = (
 /obj/structure/platform/metal/hybrisa/metalplatform6/north,
 /obj/structure/closet/crate/weapon,
-/obj/item/weapon/gun/shotgun/pump/dual_tube/cmb,
+/obj/item/weapon/gun/shotgun/pump/halo/m90/police{
+	current_mag = /obj/item/ammo_magazine/internal/shotgun/m90/unloaded
+	},
 /obj/item/ammo_magazine/shotgun/buckshot,
 /obj/item/weapon/shield/riot,
-/obj/item/clothing/suit/armor/vest/hybrisa/nspa_vest,
-/obj/item/clothing/suit/armor/vest/hybrisa/nspa_vest,
+/obj/item/clothing/suit/marine/unsc/police,
+/obj/item/clothing/suit/marine/unsc/police,
 /obj/item/weapon/shield/riot,
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/central_streets)
@@ -23450,7 +23445,14 @@
 /turf/open/floor/hybrisa/metal/grated/north,
 /area/lv759/outdoors/colony_streets/central_streets)
 "cOq" = (
-/obj/structure/closet/secure_closet/hybrisa/nspa,
+/obj/structure/closet/secure_closet/security_empty,
+/obj/item/weapon/baton,
+/obj/item/weapon/shield/riot,
+/obj/item/storage/belt/security/MP/CMB/full,
+/obj/item/prop/helmetgarb/riot_shield,
+/obj/item/clothing/head/cmcap/corrections,
+/obj/item/clothing/suit/marine/unsc/police,
+/obj/item/clothing/head/helmet/marine/unsc/police,
 /turf/open/floor/prison/redcorner/north,
 /area/lv759/indoors/colonial_marshals/armory_foyer)
 "cOs" = (
@@ -24260,10 +24262,7 @@
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
-/obj/item/ammo_magazine/revolver/spearhead{
-	pixel_x = 3;
-	pixel_y = -2
-	},
+/obj/item/ammo_magazine/pistol/halo/m6a,
 /turf/open/floor/prison/redfull,
 /area/lv759/indoors/colonial_marshals/armory_firingrange)
 "cUr" = (
@@ -24992,8 +24991,6 @@
 /area/lv759/outdoors/landing_zone_2/kmcc_hub_cargo_entrance_south)
 "cZA" = (
 /obj/structure/closet/crate,
-/obj/effect/spawner/random/attachment,
-/obj/effect/spawner/random/attachment,
 /obj/effect/spawner/random/supply_kit,
 /turf/open/floor/almayer/cargo,
 /area/lv759/indoors/spaceport/baggagehandling)
@@ -26861,9 +26858,7 @@
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/caves/comms_tower)
 "dmr" = (
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 17
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/caves/comms_tower)
 "dmu" = (
@@ -29992,14 +29987,8 @@
 /obj/structure/window/reinforced{
 	dir = 8
 	},
-/obj/item/ammo_magazine/pistol/highpower{
-	pixel_x = 3;
-	pixel_y = 1
-	},
-/obj/item/weapon/gun/pistol/highpower{
-	pixel_x = -1;
-	pixel_y = 4
-	},
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/weapon/gun/pistol/halo/m6a/unloaded,
 /turf/open/floor/prison/redfull,
 /area/lv759/indoors/colonial_marshals/armory_firingrange)
 "dMk" = (
@@ -33945,6 +33934,7 @@
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
+/obj/item/ammo_magazine/pistol/halo/m6a,
 /turf/open/floor/plating/kutjevo,
 /area/lv759/indoors/colonial_marshals/armory_firingrange)
 "eqW" = (
@@ -35519,8 +35509,8 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
-/obj/structure/sign/nosmoking_1{
-	pixel_y = 32
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /turf/open/floor/hybrisa/carpet/carpetbeige,
 /area/lv759/indoors/spaceport/cuppajoes)
@@ -35932,7 +35922,7 @@
 /turf/open/shuttle/dropship/can_surgery/light_grey_single_wide_up_to_down,
 /area/lv759/indoors/spaceport/starglider)
 "eHC" = (
-/obj/item/ammo_magazine/pistol/vp70,
+/obj/item/ammo_magazine/pistol/halo/m6a,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/strata_decals/grime/grime4{
 	dir = 4;
@@ -38602,10 +38592,6 @@
 	icon_state = "5-8";
 	color = "#550d0d"
 	},
-/obj/item/storage/xeno_tag_case{
-	pixel_x = -2;
-	pixel_y = 5
-	},
 /obj/item/clothing/glasses/regular/hipster{
 	pixel_x = -2;
 	pixel_y = 6
@@ -39543,7 +39529,6 @@
 	layer = 3.3
 	},
 /obj/structure/closet/crate/weapon,
-/obj/item/attachable/heavy_barrel,
 /turf/open/floor/strata/red4/east,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "fjA" = (
@@ -40928,9 +40913,7 @@
 "fup" = (
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 17
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /turf/open/shuttle/dropship/can_surgery/light_grey_single_wide_up_to_down,
 /area/lv759/indoors/wy_research_complex/hangarbayshuttle)
 "fuu" = (
@@ -41175,11 +41158,11 @@
 /area/lv759/indoors/hospital/medical_storage)
 "fvX" = (
 /obj/structure/closet/secure_closet/security,
-/obj/item/clothing/suit/armor/vest/hybrisa/nspa_vest,
-/obj/item/ammo_magazine/pistol/vp70,
-/obj/item/ammo_magazine/pistol/vp70,
-/obj/item/ammo_magazine/pistol/vp70,
-/obj/item/ammo_magazine/pistol/vp70,
+/obj/item/clothing/suit/marine/unsc/police,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
 /turf/open/floor/prison/red/southeast,
 /area/lv759/indoors/colonial_marshals/reception)
 "fvZ" = (
@@ -41331,15 +41314,6 @@
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/hybrisa/street/sidewalkcenter/east,
 /area/lv759/outdoors/colony_streets/south_west_street)
-"fxd" = (
-/obj/effect/decal/hybrisa/checkpoint_decal{
-	pixel_y = 6
-	},
-/obj/effect/decal/hybrisa/road/road_stop{
-	icon_state = "stop_decal5"
-	},
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/bunker/checkpoint)
 "fxf" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N"
@@ -45320,10 +45294,7 @@
 /obj/item/restraint/handcuffs{
 	pixel_y = 2
 	},
-/obj/item/weapon/gun/pistol/vp78{
-	pixel_x = -10;
-	pixel_y = 3
-	},
+/obj/item/weapon/gun/pistol/halo/m6a,
 /obj/structure/pipes/vents/pump_hybrisa,
 /turf/open/floor/prison/red,
 /area/lv759/indoors/wy_security/checkpoint_northeast)
@@ -46206,7 +46177,6 @@
 /obj/structure/surface/table/almayer{
 	color = "#848484"
 	},
-/obj/effect/spawner/random/attachment,
 /turf/open/hybrisa/dropship/dropship4,
 /area/lv759/indoors/wy_research_complex/changingroom)
 "gjs" = (
@@ -46438,7 +46408,6 @@
 /obj/structure/window/reinforced{
 	layer = 3.3
 	},
-/obj/effect/spawner/random/gun/special/highchance,
 /turf/open/floor/strata/red3/west,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "glH" = (
@@ -47767,7 +47736,7 @@
 "gwr" = (
 /obj/structure/surface/table/reinforced,
 /obj/item/clothing/accessory/stethoscope,
-/obj/item/storage/pill_bottle/alkysine,
+/obj/item/reagent_container/hypospray/autoinjector/primeable/biofoam,
 /turf/open/floor/prison/red/north,
 /area/lv759/indoors/hospital/icu)
 "gws" = (
@@ -49900,8 +49869,14 @@
 /turf/open/floor/kutjevo/grey,
 /area/lv759/indoors/recycling_plant/garage)
 "gOn" = (
-/obj/structure/closet/secure_closet/hybrisa/nspa,
-/obj/structure/machinery/light/double/blue,
+/obj/structure/closet/secure_closet/security_empty,
+/obj/item/weapon/baton,
+/obj/item/weapon/shield/riot,
+/obj/item/storage/belt/security/MP/CMB/full,
+/obj/item/prop/helmetgarb/riot_shield,
+/obj/item/clothing/head/cmcap/corrections,
+/obj/item/clothing/suit/marine/unsc/police,
+/obj/item/clothing/head/helmet/marine/unsc/police,
 /turf/open/floor/prison/red/north,
 /area/lv759/indoors/colonial_marshals/armory_foyer)
 "gOu" = (
@@ -50728,7 +50703,9 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "gTM" = (
-/obj/structure/machinery/cm_vending/sorted/medical/no_access,
+/obj/structure/machinery/cm_vending/sorted/medical/unsc{
+	req_access = null
+	},
 /obj/structure/sign/nosmoking_1{
 	pixel_y = 32;
 	layer = 2.8
@@ -51542,9 +51519,16 @@
 "haR" = (
 /obj/structure/machinery/door/window/brigdoor/eastleft,
 /obj/structure/machinery/door/window/brigdoor/westleft,
-/obj/item/clothing/head/hybrisa/nspa_peaked_cap,
 /obj/structure/surface/table/reinforced/prison{
 	color = "#98a3ab"
+	},
+/obj/item/clothing/head/cmcap/corrections{
+	pixel_x = -2;
+	pixel_y = -2
+	},
+/obj/item/clothing/head/helmet/marine/unsc/police{
+	pixel_y = 8;
+	pixel_x = 6
 	},
 /turf/open/floor/plating/kutjevo,
 /area/lv759/indoors/colonial_marshals/armory)
@@ -52450,7 +52434,6 @@
 	name = "Broken B8 Smart-Scope"
 	},
 /obj/item/attachable/suppressor,
-/obj/effect/spawner/random/attachment,
 /obj/item/prop/helmetgarb/netting,
 /obj/item/attachable/scope/mini,
 /obj/structure/machinery/light{
@@ -52945,7 +52928,6 @@
 /obj/structure/surface/rack{
 	color = "#98a3ab"
 	},
-/obj/effect/spawner/random/sentry/midchance,
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/casino/casino_vault)
 "hmy" = (
@@ -53093,7 +53075,6 @@
 	},
 /obj/item/storage/box/mre/wy,
 /obj/item/storage/box/mre/wy,
-/obj/effect/spawner/random/attachment,
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/outdoors/caveplateau)
 "hnA" = (
@@ -56878,11 +56859,7 @@
 /turf/open/floor/prison/cell_stripe/west,
 /area/lv759/indoors/wy_security/checkpoint_west)
 "hQc" = (
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 17;
-	pixel_x = 7;
-	pixel_y = -7
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/platform_decoration/metal/almayer/east,
 /turf/open/floor/plating/plating_catwalk/prison,
@@ -58847,11 +58824,13 @@
 /area/lv759/indoors/derelict_ship)
 "ifb" = (
 /obj/structure/machinery/light/double/blue,
-/obj/item/ammo_magazine/pistol/highpower,
-/obj/item/ammo_box/magazine/mk45,
+/obj/item/ammo_box/magazine/unsc/small/m6c,
 /obj/structure/surface/rack{
 	color = "#98a3ab"
 	},
+/obj/item/weapon/gun/pistol/halo/m6c,
+/obj/item/weapon/gun/pistol/halo/m6c,
+/obj/item/weapon/gun/pistol/halo/m6c,
 /turf/open/floor/prison/red/north,
 /area/lv759/indoors/colonial_marshals/armory)
 "ife" = (
@@ -58989,24 +58968,20 @@
 /area/lv759/indoors/caves/west_caves)
 "igh" = (
 /obj/structure/closet/crate/ammo/alt,
-/obj/item/weapon/gun/pistol/m4a3{
-	pixel_y = -3
-	},
-/obj/item/weapon/gun/pistol/m4a3{
-	pixel_y = -3
-	},
-/obj/item/ammo_magazine/pistol,
-/obj/item/ammo_magazine/pistol,
-/obj/item/ammo_magazine/pistol,
-/obj/item/ammo_magazine/pistol,
-/obj/item/ammo_magazine/pistol,
-/obj/item/ammo_magazine/pistol,
-/obj/item/ammo_magazine/pistol/ap,
-/obj/item/ammo_magazine/pistol/ap,
-/obj/item/ammo_magazine/pistol/ap,
-/obj/item/ammo_magazine/pistol/ap,
-/obj/item/ammo_magazine/pistol/ap,
-/obj/item/ammo_magazine/pistol/ap,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/ammo_magazine/pistol/halo/m6c,
+/obj/item/weapon/gun/pistol/halo/m6c,
+/obj/item/weapon/gun/pistol/halo/m6c,
 /turf/open/floor/almayer/cargo,
 /area/lv759/indoors/landing_zone_2/kmcc_hub_cargo)
 "igo" = (
@@ -61396,12 +61371,12 @@
 	pixel_y = 28;
 	pixel_x = 20
 	},
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/weapon/gun/smg/mp5,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/weapon/gun/smg/halo/m7,
 /obj/structure/machinery/power/apc/no_power/north,
 /obj/structure/surface/rack{
 	color = "#98a3ab"
@@ -65637,7 +65612,6 @@
 /obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
-/obj/item/ammo_magazine/revolver/spearhead,
 /turf/open/floor/prison/redfull,
 /area/lv759/indoors/colonial_marshals/armory_firingrange)
 "jfJ" = (
@@ -66227,7 +66201,7 @@
 	dir = 4;
 	health = 80
 	},
-/obj/item/weapon/gun/revolver/spearhead,
+/obj/item/weapon/gun/pistol/halo/m6a/unloaded,
 /obj/item/clothing/suit/storage/CMB/hybrisa/nspa_jacket,
 /obj/structure/surface/table/reinforced/prison{
 	color = "#98a3ab"
@@ -67900,7 +67874,7 @@
 /area/lv759/indoors/jacks_surplus)
 "jwI" = (
 /obj/structure/closet,
-/obj/item/clothing/suit/armor/vest/hybrisa/nspa_vest,
+/obj/item/clothing/suit/marine/unsc/police,
 /obj/item/clothing/accessory/black,
 /obj/item/clothing/suit/storage/CMB/hybrisa/nspa_formal_jacket,
 /turf/open/floor/hybrisa/tile/cementflat,
@@ -70718,6 +70692,10 @@
 /obj/structure/surface/table/reinforced/prison{
 	color = "#98a3ab"
 	},
+/obj/item/clothing/head/cmcap/corrections{
+	pixel_x = -6;
+	pixel_y = -5
+	},
 /turf/open/floor/prison/red/northwest,
 /area/lv759/indoors/colonial_marshals/reception)
 "jTP" = (
@@ -73452,9 +73430,9 @@
 	layer = 3.33;
 	pixel_y = 2
 	},
-/obj/item/weapon/gun/pistol/vp78,
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/ammo_magazine/pistol/vp78,
+/obj/item/weapon/gun/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
 /obj/structure/sign/poster/corporate{
 	layer = 2.9;
 	pixel_y = 32
@@ -73864,7 +73842,9 @@
 /area/lv759/outdoors/landing_zone_2/kmcc_hub_cargo_entrance_south)
 "kru" = (
 /obj/structure/closet/cabinet,
-/obj/item/weapon/gun/shotgun/pump/dual_tube/cmb,
+/obj/item/weapon/gun/shotgun/pump/halo/m90/police{
+	current_mag = /obj/item/ammo_magazine/internal/shotgun/m90/unloaded
+	},
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/lv759/indoors/meridian/meridian_managersoffice)
 "krw" = (
@@ -75788,14 +75768,6 @@
 	},
 /turf/open/floor/almayer/cargo,
 /area/lv759/indoors/spaceport/baggagehandling)
-"kET" = (
-/obj/structure/closet/secure_closet/hybrisa/nspa{
-	pixel_x = -6;
-	pixel_y = 4
-	},
-/obj/item/clothing/suit/storage/CMB/hybrisa/nspa_jacket,
-/turf/open/floor/prison/red/southeast,
-/area/lv759/indoors/colonial_marshals/hallway_north_locker)
 "kEZ" = (
 /obj/item/stack/rods,
 /obj/effect/decal/cleanable/hybrisa/dirt,
@@ -76263,11 +76235,11 @@
 /turf/open/floor/hybrisa/engineership/pillars/north/pillar2,
 /area/lv759/oob)
 "kIM" = (
-/obj/item/clothing/suit/armor/riot,
-/obj/item/clothing/suit/armor/riot,
 /obj/item/clothing/mask/gas/swat,
 /obj/item/clothing/mask/gas/swat,
 /obj/structure/closet/cabinet/hybrisa/metal,
+/obj/item/clothing/suit/armor/riot,
+/obj/item/clothing/suit/armor/riot,
 /turf/open/floor/prison/red/north,
 /area/lv759/indoors/colonial_marshals/armory)
 "kIX" = (
@@ -78658,9 +78630,7 @@
 /turf/open/floor/hybrisa/carpet/carpetgreendeco,
 /area/lv759/indoors/meridian/meridian_managersoffice)
 "lbs" = (
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 17
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /obj/effect/decal/cleanable/blood{
 	pixel_x = 4;
 	pixel_y = 7
@@ -78774,7 +78744,6 @@
 /obj/effect/decal/cleanable/blood{
 	icon_state = "mgibbl4"
 	},
-/obj/item/alien_embryo,
 /turf/open/floor/almayer/research/containment/floor2/north,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "lcf" = (
@@ -79562,9 +79531,7 @@
 /turf/open/floor/prison/cell_stripe,
 /area/lv759/outdoors/colony_streets/east_central_street_left)
 "liV" = (
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 17
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /turf/open/shuttle/dropship/can_surgery/light_grey_single_wide_up_to_down,
 /area/lv759/indoors/wy_research_complex/hangarbayshuttle)
 "liX" = (
@@ -86127,7 +86094,7 @@
 "mfC" = (
 /obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/item/weapon/gun/pistol/vp70,
+/obj/item/weapon/gun/pistol/halo/m6a/unloaded,
 /turf/open/hybrisa/street/NSPA_2x2_emblem/west,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "mfD" = (
@@ -87321,7 +87288,6 @@
 /turf/open/floor/prison/darkbrown2/north,
 /area/lv759/indoors/mining_outpost/processing)
 "moO" = (
-/obj/effect/spawner/random/sentry/highchance,
 /obj/structure/machinery/light/small{
 	dir = 8;
 	pixel_x = -11;
@@ -87538,10 +87504,8 @@
 	},
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
-/obj/item/ammo_magazine/pistol/highpower,
-/obj/item/weapon/gun/pistol/highpower{
-	pixel_y = 5
-	},
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/weapon/gun/pistol/halo/m6a/unloaded,
 /turf/open/floor/prison/redfull,
 /area/lv759/indoors/colonial_marshals/armory_firingrange)
 "mqu" = (
@@ -87630,12 +87594,6 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
-"mqN" = (
-/obj/structure/closet/secure_closet/hybrisa/nspa,
-/obj/item/clothing/suit/storage/CMB/hybrisa/nspa_formal_jacket,
-/obj/item/clothing/head/hybrisa/nspa_peaked_cap_goldandsilver,
-/turf/open/floor/prison/red/north,
-/area/lv759/indoors/colonial_marshals/armory_foyer)
 "mqO" = (
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/lv759/indoors/colonial_marshals/office)
@@ -87767,13 +87725,9 @@
 /obj/structure/surface/table/reinforced/prison{
 	color = "#b7b8b2"
 	},
-/obj/structure/machinery/computer/shuttle/dropship/flight/lz1{
-	dir = 4;
-	layer = 4
-	},
 /obj/structure/machinery/computer/communications/simple{
 	dir = 4;
-	pixel_y = 16
+	pixel_y = 1
 	},
 /turf/open/floor/hybrisa/metal/bluemetal1/west,
 /area/lv759/indoors/landing_zone_1/lz1_console)
@@ -89939,7 +89893,9 @@
 /area/lv759/indoors/mining_outpost/northeast)
 "mJb" = (
 /obj/item/ammo_magazine/shotgun/buckshot,
-/obj/item/weapon/gun/shotgun/pump/dual_tube/cmb,
+/obj/item/weapon/gun/shotgun/pump/halo/m90/police{
+	current_mag = /obj/item/ammo_magazine/internal/shotgun/m90/unloaded
+	},
 /obj/structure/prop/hybrisa/misc/redmeter{
 	pixel_y = 32
 	},
@@ -92794,9 +92750,7 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 2
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /turf/open/floor/prison,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "nhz" = (
@@ -94216,9 +94170,7 @@
 /obj/effect/decal/hybrisa/road/road_edge{
 	icon_state = "road_edge_decal3"
 	},
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 2
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "nsH" = (
@@ -94292,9 +94244,7 @@
 	dir = 4;
 	health = 80
 	},
-/obj/item/weapon/gun/revolver/spearhead{
-	pixel_y = 5
-	},
+/obj/item/weapon/gun/pistol/halo/m6a,
 /obj/item/clothing/ears/earmuffs{
 	pixel_x = 3;
 	pixel_y = 1
@@ -97425,9 +97375,7 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "nRi" = (
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 2
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "nRp" = (
@@ -98494,13 +98442,8 @@
 /obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot{
 	pixel_y = 5
 	},
-/obj/item/ammo_magazine/pistol/vp78{
-	pixel_y = 8
-	},
-/obj/item/ammo_magazine/pistol/vp78{
-	pixel_x = -3;
-	pixel_y = 12
-	},
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
 /obj/structure/machinery/power/apc/no_power/east,
 /turf/open/floor/prison/red/northeast,
 /area/lv759/indoors/wy_security/checkpoint_northeast)
@@ -98619,18 +98562,14 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/indoors/caves/south_east_caves)
 "nZh" = (
-/obj/item/storage/firstaid/fire{
+/obj/item/storage/firstaid/unsc{
 	pixel_x = 6;
-	pixel_y = 6
+	pixel_y = 7
 	},
-/obj/item/storage/firstaid/o2{
-	pixel_x = 3;
-	pixel_y = 3
-	},
-/obj/item/storage/firstaid/adv,
 /obj/structure/surface/table/reinforced/prison{
 	color = "#b7b8b2"
 	},
+/obj/item/storage/firstaid/unsc,
 /turf/open/floor/prison/blue_plate,
 /area/lv759/indoors/hospital/outgoing)
 "nZi" = (
@@ -98662,10 +98601,7 @@
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "nZz" = (
-/obj/item/clothing/suit/armor/vest/hybrisa/nspa_vest{
-	pixel_x = 3;
-	pixel_y = 2
-	},
+/obj/item/clothing/suit/marine/unsc/police,
 /obj/item/explosive/grenade/smokebomb{
 	pixel_x = 11;
 	pixel_y = 2
@@ -101359,7 +101295,7 @@
 /area/lv759/indoors/hospital/central_hallway)
 "ouw" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/item/device/healthanalyzer,
+/obj/item/device/healthanalyzer/halo,
 /obj/structure/pipes/standard/manifold/hidden/dark{
 	dir = 1
 	},
@@ -102852,9 +102788,7 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "oHi" = (
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 2
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/indoors/caves/central_caves)
 "oHl" = (
@@ -103072,7 +103006,6 @@
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/weaponresearchlab)
 "oJc" = (
-/obj/item/alien_embryo,
 /obj/effect/decal/cleanable/blood{
 	layer = 3
 	},
@@ -103242,7 +103175,7 @@
 /area/lv759/outdoors/colony_streets/north_street)
 "oKw" = (
 /obj/structure/surface/table,
-/obj/item/device/healthanalyzer,
+/obj/item/device/healthanalyzer/halo,
 /obj/structure/machinery/light,
 /obj/structure/curtain/medical{
 	pixel_x = -32
@@ -104465,28 +104398,19 @@
 /area/lv759/indoors/wy_research_complex/hangarbay)
 "oTH" = (
 /obj/structure/closet/crate/ammo/alt,
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/ammo_magazine/pistol/vp78{
-	pixel_x = -5;
-	pixel_y = 4
-	},
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/ammo_magazine/pistol/vp78{
-	pixel_x = -5;
-	pixel_y = 4
-	},
-/obj/item/weapon/gun/pistol/vp78{
-	pixel_y = -4
-	},
-/obj/item/weapon/gun/pistol/vp78{
-	pixel_y = -4
-	},
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/ammo_magazine/pistol/vp78/penetrating,
-/obj/item/ammo_magazine/pistol/vp78/penetrating,
-/obj/item/ammo_magazine/pistol/vp78/penetrating,
-/obj/item/ammo_magazine/pistol/vp78/penetrating,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/weapon/gun/pistol/halo/m6a,
+/obj/item/weapon/gun/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/weapon/gun/pistol/halo/m6a,
 /turf/open/floor/almayer/cargo,
 /area/lv759/indoors/landing_zone_2/kmcc_hub_cargo)
 "oTQ" = (
@@ -105507,10 +105431,6 @@
 	},
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/lv759/indoors/hospital/virology)
-"pbO" = (
-/obj/structure/prop/hybrisa/xenobiology/small/egg,
-/turf/open/floor/bluegrid,
-/area/lv759/indoors/wy_research_complex/xenobiology)
 "pbQ" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N"
@@ -112191,7 +112111,6 @@
 /obj/item/ammo_magazine/smg/uzi/extended,
 /obj/item/ammo_magazine/smg/uzi/extended,
 /obj/item/ammo_magazine/smg/uzi/extended,
-/obj/effect/spawner/random/attachment,
 /obj/structure/pipes/vents/pump_hybrisa,
 /turf/open/floor/plating/platingdmg3,
 /area/lv759/indoors/jacks_surplus)
@@ -112616,11 +112535,14 @@
 /turf/open/floor/kutjevo/grey,
 /area/lv759/indoors/meridian/meridian_office)
 "qgm" = (
-/obj/structure/closet/secure_closet/hybrisa/nspa{
-	pixel_x = 3;
-	pixel_y = 4
-	},
-/obj/item/clothing/suit/storage/CMB/hybrisa/nspa_formal_jacket,
+/obj/structure/closet/secure_closet/security_empty,
+/obj/item/weapon/baton,
+/obj/item/weapon/shield/riot,
+/obj/item/storage/belt/security/MP/CMB/full,
+/obj/item/prop/helmetgarb/riot_shield,
+/obj/item/clothing/head/cmcap/corrections,
+/obj/item/clothing/suit/marine/unsc/police,
+/obj/item/clothing/head/helmet/marine/unsc/police,
 /turf/open/floor/prison/redcorner,
 /area/lv759/indoors/colonial_marshals/hallway_north_locker)
 "qgn" = (
@@ -117334,7 +117256,6 @@
 /area/lv759/indoors/landing_zone_2/kmcc_hub_maintenance_north)
 "qQK" = (
 /obj/structure/surface/rack,
-/obj/effect/spawner/random/sentry/highchance,
 /obj/structure/machinery/light/double/blue{
 	dir = 4
 	},
@@ -117357,9 +117278,7 @@
 /turf/open/floor/hybrisa/metal/bluemetalfull,
 /area/lv759/indoors/wy_research_complex/reception)
 "qQS" = (
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 17
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /turf/open/floor/almayer/plate,
 /area/lv759/indoors/wy_research_complex/hangarbayshuttle)
 "qQU" = (
@@ -118959,12 +118878,15 @@
 /area/lv759/indoors/caves/south_east_caves)
 "rdw" = (
 /obj/structure/surface/rack,
-/obj/item/storage/firstaid/o2,
-/obj/item/storage/firstaid/o2,
+/obj/item/storage/firstaid/unsc,
+/obj/item/storage/firstaid/unsc,
 /obj/structure/curtain/colorable_transparent{
 	color = "#8bafa4";
 	layer = 3.2;
 	pixel_x = -32
+	},
+/obj/item/reagent_container/hypospray/autoinjector/primeable/biofoam/antidote{
+	pixel_y = -4
 	},
 /turf/open/floor/prison/red/southeast,
 /area/lv759/indoors/hospital/icu)
@@ -119616,7 +119538,7 @@
 	pixel_x = 4;
 	pixel_y = -4
 	},
-/obj/item/ammo_magazine/pistol/vp70,
+/obj/item/ammo_magazine/pistol/halo/m6a,
 /turf/open/hybrisa/street/cement3,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "riA" = (
@@ -119792,9 +119714,9 @@
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
 	},
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/weapon/gun/pistol/vp78,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/weapon/gun/pistol/halo/m6a,
 /turf/open/floor/prison/red,
 /area/lv759/indoors/wy_security/checkpoint_west)
 "rjW" = (
@@ -121259,7 +121181,7 @@
 /obj/structure/surface/table/reinforced,
 /obj/item/storage/pill_bottle/bicaridine,
 /obj/item/roller,
-/obj/item/storage/belt/medical/lifesaver,
+/obj/item/storage/belt/medical/lifesaver/unsc,
 /obj/structure/sign/safety/med_life_support{
 	desc = "Semiotic Standard denoting the nearby presence of a  intensive care ward for a medbay.";
 	name = "intensive care ward semiotic";
@@ -122330,9 +122252,7 @@
 	layer = 4;
 	pixel_y = 4
 	},
-/obj/item/ammo_magazine/rifle/nsg23{
-	current_rounds = 2
-	},
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "rDY" = (
@@ -122918,7 +122838,6 @@
 "rHE" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/surface/table,
-/obj/effect/spawner/random/attachment,
 /obj/item/clothing/glasses/welding{
 	layer = 3.6;
 	pixel_x = 2;
@@ -125593,9 +125512,6 @@
 	pixel_x = -4
 	},
 /obj/structure/blocker/invisible_wall,
-/obj/structure/prop/hybrisa/xenobiology/giant_cryo{
-	pixel_y = 10
-	},
 /turf/open/floor/corsat,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "saD" = (
@@ -125937,7 +125853,6 @@
 	icon_state = "E";
 	layer = 3.33
 	},
-/obj/item/alien_embryo,
 /obj/effect/decal/cleanable/blood/xeno,
 /obj/effect/decal/warning_stripes{
 	icon_state = "NW-out";
@@ -127928,8 +127843,8 @@
 	pixel_x = -1;
 	pixel_y = 2
 	},
-/obj/structure/machinery/cm_vending/sorted/medical/no_access{
-	pixel_y = 16;
+/obj/structure/machinery/cm_vending/sorted/medical/unsc{
+	pixel_y = 19;
 	density = 0
 	},
 /turf/open/floor/hybrisa/metal/greenmetal1/northeast,
@@ -128212,13 +128127,6 @@
 /obj/structure/blocker/forcefield/vehicles,
 /turf/closed/wall/hybrisa/research/reinforced,
 /area/lv759/indoors/wy_research_complex/hallwaynorthexit)
-"sub" = (
-/obj/effect/decal/cleanable/vomit,
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/turf/open/floor/prison/whitegreenfull,
-/area/lv759/indoors/hospital/reception)
 "sue" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "E"
@@ -129608,11 +129516,11 @@
 /turf/open/floor/hybrisa/carpet/carpetgreendeco,
 /area/lv759/indoors/jacks_surplus)
 "sFr" = (
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/weapon/gun/smg/mp5,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/weapon/gun/smg/halo/m7,
 /obj/structure/surface/rack{
 	color = "#98a3ab"
 	},
@@ -130430,7 +130338,6 @@
 	dir = 1;
 	pixel_y = 20
 	},
-/obj/effect/spawner/random/attachment,
 /obj/item/storage/toolbox/electrical{
 	pixel_y = 14
 	},
@@ -131262,14 +131169,6 @@
 "sSG" = (
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/north)
-"sSI" = (
-/obj/structure/window/reinforced{
-	dir = 4;
-	pixel_y = 4
-	},
-/obj/structure/prop/hybrisa/xenobiology/small/egg,
-/turf/open/floor/bluegrid,
-/area/lv759/indoors/wy_research_complex/xenobiology)
 "sSK" = (
 /obj/item/trash/cigbutt,
 /obj/item/stack/sheet/cardboard{
@@ -132260,7 +132159,7 @@
 	dir = 8;
 	color = "#7e7d72"
 	},
-/obj/item/ammo_magazine/pistol/vp70,
+/obj/item/ammo_magazine/pistol/halo/m6a,
 /turf/open/hybrisa/street/sidewalkfull,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "taA" = (
@@ -135116,9 +135015,9 @@
 	pixel_y = 2
 	},
 /obj/structure/surface/rack,
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/ammo_magazine/pistol/vp78,
-/obj/item/weapon/gun/pistol/vp78,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/weapon/gun/pistol/halo/m6a,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -136005,7 +135904,6 @@
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/spaceport/starglider)
 "tBj" = (
-/obj/item/device/motiondetector,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
@@ -137290,12 +137188,12 @@
 /area/lv759/indoors/spaceport/docking_bay_2)
 "tLM" = (
 /obj/structure/surface/table,
-/obj/item/storage/firstaid/o2,
-/obj/item/storage/firstaid/regular{
-	pixel_x = 5;
-	pixel_y = 3
+/obj/item/storage/firstaid/unsc{
+	pixel_x = 4;
+	pixel_y = 6
 	},
 /obj/structure/machinery/light,
+/obj/item/storage/firstaid/unsc,
 /turf/open/floor/prison/whitered,
 /area/lv759/indoors/hospital/medical_storage)
 "tLP" = (
@@ -137325,7 +137223,7 @@
 /turf/open/floor/prison,
 /area/lv759/indoors/garage_workshop_storage)
 "tMh" = (
-/obj/item/ammo_magazine/rifle/nsg23,
+/obj/item/ammo_magazine/rifle/halo/ma5b,
 /turf/open/floor/prison,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "tMl" = (
@@ -138868,7 +138766,7 @@
 /turf/open/hybrisa/street/sidewalk/east,
 /area/lv759/outdoors/landing_zone_2)
 "tYn" = (
-/obj/item/weapon/gun/rifle/nsg23/no_lock,
+/obj/item/weapon/gun/rifle/halo/ma5b/unloaded,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/shuttle/dropship/can_surgery/light_grey_single_wide_up_to_down,
@@ -139175,7 +139073,6 @@
 	pixel_x = -27
 	},
 /obj/structure/surface/rack,
-/obj/effect/spawner/random/attachment,
 /obj/effect/spawner/random/tool,
 /obj/structure/prop/hybrisa/misc/buildinggreebliessmall/smallvent3{
 	pixel_y = 28
@@ -141051,6 +140948,9 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
+	},
 /turf/open/floor/plating,
 /area/lv759/indoors/apartment/eastbedrooms)
 "uqd" = (
@@ -141110,9 +141010,7 @@
 /area/lv759/indoors/caves/north_east_caves_comms)
 "uqz" = (
 /obj/structure/surface/table/reinforced,
-/obj/item/device/healthanalyzer{
-	layer = 2.8
-	},
+/obj/item/device/healthanalyzer/halo,
 /obj/effect/decal/medical_decals{
 	icon_state = "triagedecaltopright";
 	color = "#d3d3d3"
@@ -144254,13 +144152,14 @@
 /area/lv759/indoors/apartment/northfoyer)
 "uMr" = (
 /obj/structure/surface/table,
-/obj/item/storage/pouch/autoinjector/full{
-	pixel_x = 1;
-	pixel_y = 5
-	},
 /obj/structure/machinery/light{
 	dir = 1
 	},
+/obj/item/reagent_container/hypospray/autoinjector/primeable/biofoam{
+	pixel_x = 4;
+	pixel_y = 8
+	},
+/obj/item/storage/syringe_case/unsc/burnguard,
 /turf/open/floor/hybrisa/tile/tilewhitecheckered,
 /area/lv759/indoors/wy_research_complex/medical_annex)
 "uMu" = (
@@ -145452,17 +145351,10 @@
 /area/lv759/outdoors/colony_streets/north_west_street)
 "uUE" = (
 /obj/structure/surface/table/almayer,
-/obj/effect/spawner/random/attachment,
 /obj/structure/prop/hybrisa/misc/buildinggreebliessmall/smallvent3{
 	pixel_y = 28
 	},
-/obj/item/storage/pouch/magazine/pistol/pmc_vp78{
-	pixel_x = 1
-	},
-/obj/item/weapon/gun/pistol/vp78{
-	pixel_x = -4;
-	pixel_y = 5
-	},
+/obj/item/weapon/gun/pistol/halo/m6a,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "uUH" = (
@@ -146883,12 +146775,12 @@
 /obj/structure/prop/hybrisa/misc/buildinggreebliessmall/smallvent3{
 	pixel_y = 28
 	},
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/ammo_magazine/smg/mp5,
-/obj/item/weapon/gun/smg/mp5,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/ammo_magazine/smg/halo/m7,
+/obj/item/weapon/gun/smg/halo/m7,
 /obj/structure/surface/rack{
 	color = "#98a3ab"
 	},
@@ -148345,11 +148237,11 @@
 /obj/structure/window/reinforced{
 	dir = 8
 	},
-/obj/item/ammo_box/magazine/spearhead,
-/obj/item/ammo_magazine/revolver/spearhead,
-/obj/item/ammo_magazine/revolver/spearhead,
-/obj/item/ammo_magazine/revolver/spearhead,
-/obj/item/ammo_magazine/revolver/spearhead,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
+/obj/item/ammo_magazine/pistol/halo/m6a,
 /obj/item/ammo_magazine/shotgun/buckshot,
 /turf/open/floor/prison/red/north,
 /area/lv759/indoors/colonial_marshals/armory_foyer)
@@ -149081,8 +148973,8 @@
 "vxr" = (
 /obj/structure/surface/rack,
 /obj/item/storage/firstaid/regular,
-/obj/item/storage/belt/medical/lifesaver/full,
-/obj/item/device/healthanalyzer,
+/obj/item/storage/belt/medical/lifesaver/unsc/full,
+/obj/item/device/healthanalyzer/halo,
 /turf/open/floor/almayer/plate,
 /area/lv759/indoors/wy_research_complex/hangarbayshuttle)
 "vxs" = (
@@ -151632,7 +151524,9 @@
 	dir = 1
 	},
 /obj/item/ammo_magazine/shotgun/beanbag,
-/obj/item/weapon/gun/shotgun/pump/dual_tube/cmb,
+/obj/item/weapon/gun/shotgun/pump/halo/m90/police{
+	current_mag = /obj/item/ammo_magazine/internal/shotgun/m90/unloaded
+	},
 /obj/structure/surface/rack{
 	color = "#98a3ab"
 	},
@@ -153389,7 +153283,9 @@
 "weu" = (
 /obj/item/storage/pouch/shotgun/large/beanbag/riot,
 /obj/item/ammo_magazine/handful/shotgun/beanbag/riot,
-/obj/item/weapon/gun/shotgun/pump/dual_tube/cmb/m3717,
+/obj/item/weapon/gun/shotgun/pump/halo/m90/police{
+	current_mag = /obj/item/ammo_magazine/internal/shotgun/m90/unloaded
+	},
 /obj/structure/surface/table/reinforced/prison{
 	color = "#98a3ab"
 	},
@@ -154359,7 +154255,6 @@
 /area/lv759/indoors/hospital/reception)
 "wlK" = (
 /obj/structure/surface/table/reinforced,
-/obj/item/bodybag/cryobag,
 /obj/item/tank/oxygen/yellow,
 /obj/effect/decal/medical_decals{
 	icon_state = "triagedecalbottomleft";
@@ -158970,7 +158865,6 @@
 /turf/open/hybrisa/street/sidewalk/west,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "wXD" = (
-/obj/effect/spawner/random/attachment,
 /obj/item/clothing/mask/gas/swat{
 	pixel_y = 11
 	},
@@ -159695,8 +159589,8 @@
 	pixel_x = 4;
 	pixel_y = 9
 	},
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /turf/open/floor/prison/red/southwest,
 /area/lv759/indoors/colonial_marshals/armory_foyer)
@@ -165038,12 +164932,8 @@
 /area/lv759/indoors/wy_research_complex/cargo)
 "xRa" = (
 /obj/structure/surface/rack,
-/obj/item/storage/firstaid/o2{
-	pixel_y = -3
-	},
-/obj/item/storage/firstaid/fire{
-	pixel_y = 1
-	},
+/obj/item/storage/firstaid/unsc,
+/obj/item/storage/firstaid/unsc,
 /turf/open/floor/prison/whitegreen/northwest,
 /area/lv759/indoors/hospital/cryo_room)
 "xRb" = (
@@ -165209,7 +165099,6 @@
 /turf/open/floor/hybrisa/tile/tileblackcheckered,
 /area/lv759/indoors/casino)
 "xSs" = (
-/obj/effect/spawner/random/sentry/midchance,
 /turf/open/floor/almayer/orange2/north,
 /area/lv759/indoors/landing_zone_2/kmcc_hub_cargo)
 "xSu" = (
@@ -166036,14 +165925,13 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_street)
 "xZg" = (
-/obj/structure/machinery/cm_vending/sorted/medical/no_access{
-	pixel_x = -1;
-	pixel_y = 1
-	},
 /obj/structure/curtain/medical{
 	pixel_y = 32
 	},
 /obj/structure/medical_supply_link/green,
+/obj/structure/machinery/cm_vending/sorted/medical/unsc{
+	req_access = null
+	},
 /turf/open/floor/hybrisa/tile/tilewhitecheckered,
 /area/lv759/indoors/wy_research_complex/medical_annex)
 "xZi" = (
@@ -166589,11 +166477,6 @@
 /obj/item/trash/cigbutt,
 /turf/open/floor/hybrisa/tile/tilewhitecheckered/biege,
 /area/lv759/indoors/hotel/hotel_hallway)
-"ycH" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/spawner/random/sentry/highchance,
-/turf/open/floor/plating,
-/area/lv759/indoors/mining_outpost/south)
 "ycJ" = (
 /obj/structure/window/framed/hybrisa/spaceport,
 /turf/open/floor/plating,
@@ -167651,9 +167534,6 @@
 	icon_state = "3"
 	},
 /obj/structure/bed/roller,
-/obj/item/alien_embryo{
-	layer = 4
-	},
 /obj/effect/decal/cleanable/blood,
 /obj/structure/closet/bodybag{
 	icon_state = "bodybag_open"
@@ -178625,7 +178505,7 @@ xKj
 nqh
 sHu
 iHN
-pbO
+xKj
 nRN
 ylQ
 hQZ
@@ -179125,7 +179005,7 @@ iXX
 dlT
 nRN
 nRN
-sSI
+tVy
 nFv
 tVy
 ley
@@ -181288,7 +181168,7 @@ xfO
 xfO
 oAk
 xJb
-iRs
+aad
 ilM
 ilM
 kVa
@@ -196547,7 +196427,7 @@ tpY
 fck
 bep
 jdu
-aLb
+apx
 weX
 bKg
 aCK
@@ -202026,7 +201906,7 @@ smN
 bXV
 nTc
 nTc
-mqN
+gOn
 eJh
 myK
 wQh
@@ -203265,7 +203145,7 @@ nRy
 nRy
 nRy
 hcf
-kET
+qgm
 amz
 dlF
 cqm
@@ -208743,7 +208623,7 @@ arp
 oCP
 rkU
 wlG
-sub
+lEO
 bYY
 pRr
 qQp
@@ -222762,7 +222642,7 @@ hcI
 aNQ
 oSe
 oSe
-ycH
+oSe
 aMW
 tob
 rTs
@@ -223540,14 +223420,14 @@ uTO
 uTO
 iPM
 acg
-ace
+acb
 xtQ
 xtQ
 xtQ
 xtQ
 xtQ
 phV
-fxd
+wai
 lth
 xVF
 iPM
