@@ -418,6 +418,12 @@
 	},
 /turf/open/floor/plating,
 /area/lv759/indoors/hospital/cryo_room)
+"abr" = (
+/obj/docking_port/stationary/marine_dropship/pelican_lz{
+	name = "Hospital LZ"
+	},
+/turf/open/floor/plating/hybrisa/darkredfull2,
+/area/lv759/outdoors/landing_zone_1)
 "abu" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/prop/hybrisa/fakeplatforms/platform4/deco{
@@ -41572,7 +41578,9 @@
 /turf/open/floor/prison/sterile_white,
 /area/lv759/indoors/hospital/reception)
 "gKH" = (
-/obj/docking_port/stationary/marine_dropship/lz2,
+/obj/docking_port/stationary/marine_dropship/pelican_lz{
+	name = "Space Port LZ"
+	},
 /turf/open/floor/plating,
 /area/lv759/indoors/spaceport/docking_bay_1)
 "gKK" = (
@@ -203210,7 +203218,7 @@ lPC
 msR
 lPC
 lPC
-lPC
+abr
 lPC
 lPC
 msR
