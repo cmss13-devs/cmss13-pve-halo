@@ -2273,7 +2273,6 @@
 /area/lv759/outdoors/colony_streets/south_east_street)
 "arp" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/prison/sterile_white,
 /area/lv759/indoors/hospital/reception)
 "arx" = (
@@ -10584,11 +10583,6 @@
 /obj/structure/platform/metal/stair_cut/hybrisa_metal_right,
 /turf/open/hybrisa/street/cement1,
 /area/lv759/outdoors/colony_streets/central_streets)
-"bKa" = (
-/obj/structure/pipes/standard/simple/hidden/dark,
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/tile/tilebeige,
-/area/lv759/indoors/apartment/eastbedrooms)
 "bKc" = (
 /obj/structure/pipes/vents/pump_hybrisa,
 /turf/open/floor/hybrisa/carpet/carpetfadedred,
@@ -14731,7 +14725,6 @@
 /area/lv759/indoors/wy_research_complex/mainlabs)
 "crM" = (
 /obj/item/trash/cigbutt,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/carpet/rug_colorable/pink,
 /area/lv759/indoors/hotel/hotel_rooms)
 "crO" = (
@@ -15124,10 +15117,6 @@
 	},
 /turf/open/hybrisa/street/cement3,
 /area/lv759/outdoors/colony_streets/south_east_street)
-"cvm" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/strata/multi_tiles,
-/area/lv759/indoors/weymart)
 "cvp" = (
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/hybrisa/tile/tilebeigecheckered,
@@ -16569,15 +16558,6 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
-"cHq" = (
-/obj/effect/decal/cleanable/hybrisa/dirt_2,
-/obj/item/trash/cigbutt{
-	pixel_x = 1;
-	pixel_y = 8
-	},
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/tile/tilewhite,
-/area/lv759/indoors/southwest_public_restroom)
 "cHt" = (
 /obj/structure/platform/metal/hybrisa/metalplatform1/north,
 /obj/effect/hybrisa/misc/fake/wire/yellow{
@@ -17503,7 +17483,6 @@
 	dir = 8
 	},
 /obj/effect/decal/strata_decals/grime/grime1,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/lv759/indoors/southwest_public_restroom)
 "cNW" = (
@@ -18558,7 +18537,6 @@
 	pixel_y = 14;
 	layer = 4
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/tilewhitecheckered,
 /area/lv759/indoors/meridian/meridian_restroom)
 "cWF" = (
@@ -20476,7 +20454,6 @@
 /turf/open/floor/hybrisa/metal/bluemetalfull,
 /area/lv759/indoors/spaceport/communications_office)
 "dkb" = (
-/obj/effect/landmark/survivor_spawner,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -21829,8 +21806,8 @@
 	pixel_y = 20;
 	dir = 1
 	},
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /turf/open/floor/prison/blue_plate,
 /area/lv759/indoors/hospital/outgoing)
@@ -24443,7 +24420,6 @@
 /obj/effect/decal/cleanable/hybrisa/trash{
 	icon_state = "trash_11"
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "dTi" = (
@@ -27884,7 +27860,6 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/outdoors/colony_streets/north_street)
 "evz" = (
-/obj/effect/landmark/survivor_spawner,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/carpet/carpetgreen,
 /area/lv759/indoors/apartment/westbedrooms)
@@ -28051,10 +28026,6 @@
 	},
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/outdoors/colony_streets/central_streets)
-"exf" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/east_central_street)
 "exg" = (
 /obj/structure/platform/metal/strata/east,
 /obj/item/fuel_cell,
@@ -29015,11 +28986,6 @@
 	},
 /obj/structure/surface/table/almayer,
 /obj/structure/window/reinforced,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_box/magazine/p90,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "eGI" = (
@@ -29822,7 +29788,6 @@
 /obj/structure/extinguisher_cabinet/alt{
 	pixel_y = 32
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/darkgrey_bigtile,
 /area/lv759/indoors/hospital/morgue)
 "eMU" = (
@@ -30018,10 +29983,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/hybrisa/tile/tilewhitecheckered/biege,
 /area/lv759/indoors/hotel/hotel_hallway)
-"ePv" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/prison/bright_clean2/southwest,
-/area/lv759/indoors/hospital/operation)
 "ePw" = (
 /obj/structure/platform/metal/hybrisa/metalplatform6/east,
 /obj/structure/prop/invuln/lattice_prop{
@@ -32388,15 +32349,6 @@
 	},
 /obj/structure/closet/crate/weapon,
 /obj/item/attachable/heavy_barrel,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/weapon/gun/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
 /turf/open/floor/strata/red4/east,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "fjA" = (
@@ -33863,10 +33815,7 @@
 /turf/open/hybrisa/street/cement3,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "fvO" = (
-/obj/structure/machinery/cm_vending/sorted/medical/no_access{
-	req_access = null;
-	req_one_access = null
-	},
+/obj/structure/machinery/cm_vending/sorted/medical/unsc,
 /obj/structure/machinery/light{
 	dir = 4
 	},
@@ -34055,16 +34004,6 @@
 "fxl" = (
 /turf/closed/wall/hybrisa/spaceport,
 /area/lv759/indoors/spaceport/communications_office)
-"fxs" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/hybrisa/road/road_stop{
-	dir = 4;
-	icon_state = "stop_decal5";
-	pixel_x = 2
-	},
-/obj/effect/landmark/survivor_spawner,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/central_streets)
 "fxt" = (
 /obj/structure/curtain/colorable_transparent{
 	color = "#887362";
@@ -34288,10 +34227,6 @@
 	},
 /turf/open/floor/plating,
 /area/lv759/indoors/colonial_marshals/garage)
-"fzq" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/almayer/plating/northeast,
-/area/lv759/indoors/power_plant/equipment_east)
 "fzr" = (
 /obj/item/tool/warning_cone{
 	pixel_x = -10;
@@ -36060,10 +35995,6 @@
 	},
 /turf/open/floor/hybrisa/carpet/carpetdarkerblue,
 /area/lv759/indoors/spaceport/docking_bay_1)
-"fPD" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/carpet/carpetfadedred,
-/area/lv759/indoors/apartment/westentertainment)
 "fPE" = (
 /turf/closed/wall/hybrisa/colony,
 /area/lv759/indoors/mining_outpost/north_maint)
@@ -37141,19 +37072,18 @@
 /area/lv759/indoors/landing_zone_2/kmcc_hub_cargo)
 "fYr" = (
 /obj/structure/surface/table/reinforced,
-/obj/item/stack/medical/advanced/bruise_pack/upgraded{
-	amount = 1;
-	pixel_x = -3;
-	pixel_y = 11
-	},
 /obj/item/stack/medical/advanced/ointment/upgraded{
 	amount = 2;
 	pixel_x = 4;
 	pixel_y = 1
 	},
-/obj/item/device/healthanalyzer,
 /obj/structure/machinery/light{
 	dir = 4
+	},
+/obj/item/device/healthanalyzer/halo,
+/obj/item/stack/medical/advanced/bruise_pack{
+	pixel_x = -6;
+	pixel_y = 8
 	},
 /turf/open/floor/prison/whitegreen/east,
 /area/lv759/indoors/hospital/emergency_room)
@@ -38161,10 +38091,6 @@
 	},
 /turf/open/hybrisa/metal/underground_unweedable,
 /area/lv759/indoors/wy_research_complex/xenobiology)
-"ggk" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/tile/tileblue,
-/area/lv759/indoors/mining_outpost/east_dorms)
 "ggm" = (
 /obj/structure/largecrate/random/barrel/purewhite,
 /turf/open/floor/hybrisa/metal/grated/north,
@@ -39252,13 +39178,6 @@
 	},
 /turf/open/floor/prison/ramptop,
 /area/lv759/outdoors/colony_streets/central_streets)
-"gqA" = (
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/obj/effect/landmark/survivor_spawner,
-/turf/open/hybrisa/street/cement3,
-/area/lv759/indoors/recycling_plant/garage)
 "gqI" = (
 /obj/structure/machinery/power/apc/power/west,
 /obj/structure/prop/hybrisa/misc/cabinet{
@@ -39739,11 +39658,6 @@
 	},
 /turf/open/floor/plating,
 /area/lv759/indoors/caves/central_caves)
-"guH" = (
-/obj/structure/pipes/standard/simple/hidden/dark,
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/prison/ramptop,
-/area/lv759/indoors/meridian/meridian_factory)
 "guI" = (
 /obj/structure/disposalpipe/segment,
 /obj/structure/pipes/standard/simple/hidden/dark,
@@ -39812,10 +39726,6 @@
 /obj/structure/window/framed/hybrisa/colony/engineering/reinforced,
 /turf/open/floor/plating,
 /area/lv759/indoors/garage_reception)
-"gvq" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/wood,
-/area/lv759/indoors/bar)
 "gvs" = (
 /obj/effect/decal/hybrisa/road/roadmiddle{
 	dir = 1;
@@ -40566,7 +40476,6 @@
 	icon_state = "S";
 	layer = 3.3
 	},
-/obj/item/ammo_box/magazine/p90,
 /turf/open/floor/strata/red3,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "gCE" = (
@@ -41416,7 +41325,6 @@
 /obj/structure/sign/safety/maint{
 	pixel_x = -17
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/tilebeige,
 /area/lv759/indoors/mining_outpost/east_command)
 "gJt" = (
@@ -42092,7 +42000,6 @@
 /obj/item/ammo_magazine/rifle/ap,
 /obj/item/ammo_magazine/rifle/ap,
 /obj/item/ammo_magazine/rifle/ap,
-/obj/item/weapon/gun/rifle/m41a/corporate/no_lock,
 /turf/open/floor/almayer/test_floor5,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "gOW" = (
@@ -46043,7 +45950,6 @@
 /turf/open/floor/strata/floor3,
 /area/lv759/indoors/spaceport/hallway_east)
 "hwN" = (
-/obj/effect/landmark/survivor_spawner,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/tile/tilebeigecheckered,
@@ -46142,15 +46048,6 @@
 	},
 /turf/open/floor/hybrisa/misc/wysmallleft,
 /area/lv759/indoors/wy_research_complex/hallwaysouthwest)
-"hxX" = (
-/obj/structure/disposalpipe/segment{
-	dir = 8
-	},
-/obj/structure/surface/table/almayer,
-/obj/structure/window/reinforced,
-/obj/item/weapon/gun/smg/p90,
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/lv759/indoors/wy_research_complex/securityarmory)
 "hxZ" = (
 /obj/structure/cargo_container/hybrisa/containersextended/greenright{
 	layer = 4
@@ -49309,10 +49206,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt_2,
 /turf/open/floor/hybrisa/tile/tilered,
 /area/lv759/indoors/pizzaria)
-"hYa" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/prison/sterile_white,
-/area/lv759/indoors/hospital/cryo_room)
 "hYb" = (
 /obj/structure/machinery/door/airlock/multi_tile/hybrisa/generic/autoname{
 	dir = 1
@@ -49428,10 +49321,6 @@
 /obj/effect/decal/hybrisa/road/lines1,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/east_central_street_left)
-"hYY" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/tile/tilebeigecheckered,
-/area/lv759/indoors/colonial_marshals/north_office)
 "hYZ" = (
 /obj/structure/machinery/computer/cameras{
 	dir = 4;
@@ -49876,7 +49765,6 @@
 /obj/structure/pipes/standard/manifold/hidden/dark{
 	dir = 4
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/carpet/carpetblack,
 /area/lv759/indoors/wy_research_complex/changingroom)
 "icR" = (
@@ -50543,7 +50431,6 @@
 	pixel_y = 32
 	},
 /obj/item/ammo_magazine/rifle/ap,
-/obj/item/weapon/gun/rifle/m41a/corporate,
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/weaponresearchlabtesting)
 "iht" = (
@@ -51730,7 +51617,6 @@
 	pixel_y = 32;
 	pixel_x = 16
 	},
-/obj/effect/landmark/survivor_spawner,
 /obj/item/reagent_container/glass/bucket{
 	pixel_x = -11;
 	pixel_y = 12
@@ -53410,10 +53296,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/wy_research_complex/vehicledeploymentbay)
-"iEe" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/carpet/carpetblack,
-/area/lv759/indoors/weyyu_office/pressroom)
 "iEh" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/stack/sheet/cardboard,
@@ -53762,7 +53644,6 @@
 /area/lv759/outdoors/colony_streets/north_street)
 "iHv" = (
 /obj/structure/machinery/light,
-/obj/effect/landmark/survivor_spawner,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -55266,7 +55147,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/landing_zone_2)
 "iUN" = (
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/carpet/rug_colorable/pink/north,
 /area/lv759/indoors/apartment/westbedrooms)
 "iUP" = (
@@ -55911,10 +55791,7 @@
 /turf/open/floor/hybrisa/metal/grated/north,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "jay" = (
-/obj/structure/machinery/cm_vending/sorted/medical/no_access{
-	req_access = null;
-	req_one_access = null
-	},
+/obj/structure/machinery/cm_vending/sorted/medical/unsc,
 /turf/open/floor/prison/whitered/northeast,
 /area/lv759/indoors/hospital/medical_storage)
 "jaA" = (
@@ -56373,7 +56250,6 @@
 	pixel_x = 9
 	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/carpet/carpet_colorable/pink,
 /area/lv759/indoors/hospital/storage)
 "jff" = (
@@ -58246,10 +58122,6 @@
 	},
 /turf/open/floor/wood,
 /area/lv759/indoors/apartment/eastfoyer)
-"juK" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/carpet7_3/west,
-/area/lv759/indoors/bar)
 "juN" = (
 /obj/effect/decal/hybrisa/road/road_edge{
 	icon_state = "road_edge_decal9"
@@ -58557,7 +58429,6 @@
 /turf/open/floor/plating/platingdmg1,
 /area/lv759/indoors/electical_systems/substation3)
 "jxK" = (
-/obj/effect/landmark/survivor_spawner,
 /obj/effect/decal/hybrisa/gold/line3{
 	pixel_y = 1
 	},
@@ -60622,7 +60493,6 @@
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/mainlabs)
 "jPz" = (
-/obj/effect/landmark/survivor_spawner,
 /obj/effect/hybrisa/misc/fake/wire/blue{
 	pixel_x = -4;
 	level = 1
@@ -61637,7 +61507,6 @@
 	pixel_x = 6;
 	pixel_y = 25
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/lv759/indoors/hospital/maintenance_south)
 "jXm" = (
@@ -63495,7 +63364,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt{
 	layer = 3
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/prison,
 /area/lv759/indoors/meridian/meridian_foyer)
 "knY" = (
@@ -63528,10 +63396,6 @@
 /obj/item/stack/sheet/cardboard,
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/east_central_street)
-"kok" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/tile/tilebeigecheckered,
-/area/lv759/indoors/apartment/westfoyer)
 "kon" = (
 /turf/closed/shuttle/dropship2/WY/HorizonRunner{
 	icon_state = "64"
@@ -63827,7 +63691,6 @@
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/wy_research_complex/hangarbay)
 "kpF" = (
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/prison/cell_stripe/north,
 /area/lv759/indoors/recycling_plant/synthetic_storage)
 "kpJ" = (
@@ -63917,7 +63780,6 @@
 /obj/item/ammo_magazine/rifle/ap,
 /obj/item/ammo_magazine/rifle/ap,
 /obj/item/ammo_magazine/rifle/ap,
-/obj/item/weapon/gun/rifle/m41a/corporate/no_lock,
 /obj/structure/sign/poster/corporate{
 	pixel_y = 32
 	},
@@ -65187,7 +65049,6 @@
 /obj/structure/sign/poster/corporate{
 	pixel_y = 32
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/blacktileshiny,
 /area/lv759/indoors/casino/casino_restroom)
 "kzj" = (
@@ -65751,8 +65612,8 @@
 	icon_state = "triagedecaldir";
 	color = "#d3d3d3"
 	},
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /obj/structure/dispenser/oxygen,
 /obj/structure/pipes/standard/simple/visible{
@@ -66753,8 +66614,8 @@
 /turf/open/floor/strata/blue1,
 /area/lv759/indoors/spaceport/docking_bay_2)
 "kMZ" = (
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/northeast)
@@ -71446,8 +71307,8 @@
 "lzO" = (
 /obj/structure/surface/table/reinforced,
 /obj/item/reagent_container/spray/cleaner,
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /turf/open/floor/prison/whitegreen/north,
 /area/lv759/indoors/hospital/central_hallway)
@@ -72354,15 +72215,6 @@
 	pixel_y = 28;
 	pixel_x = 20
 	},
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/weapon/gun/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/weapon/gun/smg/p90,
-/obj/item/weapon/gun/smg/p90,
 /turf/open/floor/almayer/test_floor5,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "lHc" = (
@@ -73979,10 +73831,6 @@
 /obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco1/east,
 /turf/open/hybrisa/street/cement1,
 /area/lv759/outdoors/colony_streets/central_streets)
-"lUD" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/carpet/carpetgreendeco,
-/area/lv759/indoors/hospital/break_room)
 "lUF" = (
 /obj/structure/disposalpipe/segment{
 	dir = 8
@@ -74725,8 +74573,8 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "maK" = (
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /obj/structure/machinery/light/spot{
 	dir = 1;
@@ -76119,7 +75967,6 @@
 	pixel_x = 1;
 	pixel_y = 8
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/lv759/indoors/hospital/maintenance_south)
 "mmD" = (
@@ -80962,7 +80809,6 @@
 /obj/effect/decal/warning_stripes{
 	icon_state = "W"
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/prison,
 /area/lv759/indoors/weymart/backrooms)
 "ncQ" = (
@@ -81024,7 +80870,6 @@
 	pixel_x = -7
 	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/prison/ramptop/east,
 /area/lv759/indoors/meridian/meridian_factory)
 "ndj" = (
@@ -81324,7 +81169,6 @@
 /obj/item/ammo_magazine/rifle/ap,
 /obj/item/ammo_magazine/rifle/ap,
 /obj/item/ammo_magazine/rifle/ap,
-/obj/item/weapon/gun/rifle/m41a/corporate/no_lock,
 /obj/structure/machinery/door/window/brigdoor/eastleft{
 	req_access = null;
 	req_one_access = list(103,104,106,200,201,206,207,210,211,213)
@@ -81496,10 +81340,6 @@
 "nhT" = (
 /turf/open/hybrisa/street/sidewalk/west,
 /area/lv759/outdoors/colony_streets/central_streets)
-"nhU" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/tile/tileblackcheckered,
-/area/lv759/indoors/casino)
 "nhV" = (
 /obj/structure/bed/roller/hospital_empty/bigrollerempty{
 	icon_state = "bigrollerempty_up"
@@ -82672,7 +82512,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 9
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/lv759/indoors/bar/bathroom)
 "nqV" = (
@@ -83015,13 +82854,6 @@
 /obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco1,
 /turf/open/hybrisa/street/sidewalk/east,
 /area/lv759/outdoors/colony_streets/central_streets)
-"nuj" = (
-/obj/effect/landmark/survivor_spawner,
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/turf/open/floor/hybrisa/tile/tilered,
-/area/lv759/indoors/pizzaria)
 "nuk" = (
 /obj/structure/largecrate/random/mini/small_case{
 	layer = 6;
@@ -83818,7 +83650,6 @@
 	pixel_y = 7
 	},
 /obj/effect/decal/cleanable/hybrisa/dirt_2,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/lv759/indoors/south_public_restroom)
 "nBn" = (
@@ -85157,11 +84988,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/prison/cell_stripe,
 /area/lv759/indoors/caves/wy_research_complex_entrance)
-"nMS" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/survivor_spawner,
-/turf/open/hybrisa/street/sidewalk/north,
-/area/lv759/outdoors/colony_streets/south_east_street)
 "nMV" = (
 /obj/structure/prop/invuln/overhead_pipe{
 	icon_state = "intact";
@@ -85636,10 +85462,6 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_west_street)
-"nPS" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/wood/redwood,
-/area/lv759/indoors/weyyu_office/floor)
 "nPU" = (
 /obj/item/reagent_container/food/snacks/mre_pack/meal1{
 	desc = "A tray of standard UA food. Stale cornbread, tomato paste and some green goop fill this tray.";
@@ -85953,10 +85775,6 @@
 	},
 /turf/closed/wall/hybrisa/colony/engineering/ribbed,
 /area/lv759/indoors/power_plant/south_hallway)
-"nSU" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/tile/tilebeigecheckered,
-/area/lv759/indoors/apartment/northfoyer)
 "nSV" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/hybrisa/misc/fake/wire/blue{
@@ -87631,7 +87449,6 @@
 /area/lv759/indoors/wy_research_complex/hallwaysoutheast)
 "ofp" = (
 /obj/structure/pipes/standard/simple/hidden/dark,
-/obj/effect/landmark/survivor_spawner,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/carpet/carpetbluedeco,
 /area/lv759/indoors/hotel/hotel_rooms)
@@ -88150,7 +87967,6 @@
 /obj/structure/prop/hybrisa/misc/machinery/screens/telescreen{
 	pixel_y = 32
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/yellow_bigtile,
 /area/lv759/indoors/power_plant/workers_canteen)
 "ojJ" = (
@@ -88284,8 +88100,8 @@
 	pixel_x = -8;
 	pixel_y = 7
 	},
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /obj/structure/sign/safety/med_cryo{
 	pixel_x = 32
@@ -89810,7 +89626,6 @@
 	pixel_y = -36;
 	pixel_x = 9
 	},
-/obj/effect/landmark/survivor_spawner,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -93171,8 +92986,8 @@
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "pcx" = (
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /turf/open/floor/prison/whitegreen/north,
 /area/lv759/indoors/hospital/east_hallway)
@@ -94938,10 +94753,6 @@
 	},
 /turf/open/floor/strata/multi_tiles/west,
 /area/lv759/indoors/wy_research_complex/hallwaynorthexit)
-"prC" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/metal/zbrownfloor1/east,
-/area/lv759/indoors/meridian/meridian_office)
 "prD" = (
 /obj/structure/platform_decoration/metal/strata,
 /obj/effect/decal/warning_stripes{
@@ -96727,7 +96538,6 @@
 	},
 /obj/structure/machinery/power/apc/power/west,
 /obj/structure/pipes/standard/simple/hidden/dark,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/plating,
 /area/lv759/indoors/meridian/meridian_maintenance_east)
 "pGL" = (
@@ -96922,7 +96732,6 @@
 /area/lv759/indoors/weyyu_office/pressroom)
 "pIe" = (
 /obj/structure/pipes/standard/simple/hidden/dark,
-/obj/effect/landmark/survivor_spawner,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/dirt/greenglow{
 	color = "#140400";
@@ -99452,11 +99261,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/metal/red_warning_floor,
 /area/lv759/indoors/weymart/backrooms)
-"qfD" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/prison/bright_clean/southwest,
-/area/lv759/indoors/hospital/outgoing)
 "qfF" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/stack/sandbags_empty,
@@ -100323,10 +100127,6 @@
 	},
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/researchanddevelopment)
-"qmS" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/metal/zbrownfloor1/north,
-/area/lv759/indoors/meridian/meridian_factory)
 "qmU" = (
 /obj/structure/cable/white{
 	color = "#550d0d";
@@ -105688,8 +105488,8 @@
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/mining_outpost/vehicledeployment)
 "rfK" = (
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /turf/open/floor/prison/red/east,
 /area/lv759/indoors/colonial_marshals/hallway_central)
@@ -106333,10 +106133,6 @@
 /obj/structure/machinery/light,
 /turf/open/floor/prison/darkbrown2/north,
 /area/lv759/indoors/power_plant/south_hallway)
-"rlU" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/hybrisa/carpet/carpetbeige,
-/area/lv759/indoors/garage_reception)
 "rmg" = (
 /obj/structure/platform/metal/almayer/north,
 /obj/structure/platform/stone/hybrisa/rockdark/west,
@@ -108362,7 +108158,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/carpet/rug_colorable/blue/southeast,
 /area/lv759/indoors/bar/entertainment)
 "rDv" = (
@@ -110716,7 +110511,6 @@
 /obj/item/ammo_magazine/rifle/ap,
 /obj/item/ammo_magazine/rifle/ap,
 /obj/item/ammo_magazine/rifle/ap,
-/obj/item/weapon/gun/rifle/m41a/corporate/no_lock,
 /turf/open/floor/almayer/test_floor5,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "rUr" = (
@@ -113364,7 +113158,6 @@
 	dir = 1;
 	pixel_y = 20
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/tile/tilewhitecheckered/blue,
 /area/lv759/indoors/weyyu_office/breakroom)
 "srh" = (
@@ -113826,13 +113619,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/caves/north_west_caves)
-"sub" = (
-/obj/effect/decal/cleanable/vomit,
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/turf/open/floor/prison/whitegreenfull,
-/area/lv759/indoors/hospital/reception)
 "sue" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "E"
@@ -114733,7 +114519,6 @@
 /obj/item/trash/cigbutt,
 /obj/item/trash/cigbutt,
 /obj/item/trash/hybrisa/cuppa_joes/empty_cup,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "sBC" = (
@@ -115869,8 +115654,8 @@
 /area/lv759/indoors/spaceport/maintenance_east)
 "sMs" = (
 /obj/structure/machinery/body_scanconsole,
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /obj/structure/bed/stool{
 	buckling_y = 14;
@@ -116140,7 +115925,6 @@
 	color = "#a6aeab";
 	dir = 8
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/north_maint)
 "sOf" = (
@@ -116310,7 +116094,6 @@
 	pixel_x = -9;
 	pixel_y = -6
 	},
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/carpet/carpetgreen,
 /area/lv759/indoors/recycling_plant_office)
 "sPO" = (
@@ -117543,7 +117326,6 @@
 /area/lv759/indoors/hospital/emergency_room)
 "taI" = (
 /obj/structure/platform_decoration/metal/hybrisa/metalplatformdeco3,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/kutjevo/grey,
 /area/lv759/indoors/meridian/meridian_showroom)
 "taK" = (
@@ -118581,11 +118363,6 @@
 /obj/structure/machinery/light,
 /turf/open/floor/prison/whitegreen,
 /area/lv759/indoors/hospital/central_hallway)
-"thE" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/plating,
-/area/lv759/indoors/mining_outpost/south)
 "thL" = (
 /obj/structure/stairs{
 	color = "#a6aeab";
@@ -120150,7 +119927,6 @@
 	dir = 1
 	},
 /obj/structure/machinery/light/small,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/plating/prison,
 /area/lv759/indoors/colonial_marshals/restroom)
 "tuG" = (
@@ -121561,10 +121337,6 @@
 	},
 /turf/open/floor/hybrisa/carpet/carpetred,
 /area/lv759/indoors/casino)
-"tGP" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/prison/darkredfull2,
-/area/lv759/outdoors/colony_streets/east_central_street)
 "tGQ" = (
 /obj/structure/machinery/light{
 	dir = 1
@@ -121865,7 +121637,6 @@
 /turf/open/floor/corsat,
 /area/lv759/oob)
 "tJd" = (
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/carpet/pink,
 /area/lv759/indoors/apartment/westbedrooms)
 "tJg" = (
@@ -123050,11 +122821,6 @@
 	},
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/indoors/wy_research_complex/hallwaynorth)
-"tTY" = (
-/obj/effect/landmark/survivor_spawner,
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/turf/open/floor/prison,
-/area/lv759/indoors/pizzaria)
 "tTZ" = (
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -133801,7 +133567,6 @@
 /turf/open/floor/hybrisa/metal/greenmetal1/north,
 /area/lv759/indoors/colonial_marshals/prisoners_recreation_area)
 "vFH" = (
-/obj/effect/landmark/survivor_spawner,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/carpet/rug_colorable/biege/east,
 /area/lv759/indoors/hotel/hotel_hallway)
@@ -137539,10 +137304,6 @@
 	},
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/colonial_marshals/interrogation)
-"wjw" = (
-/obj/effect/landmark/survivor_spawner,
-/turf/open/hybrisa/street/sidewalkfull,
-/area/lv759/outdoors/colony_streets/central_streets)
 "wjx" = (
 /obj/effect/decal/hybrisa/gold/line4{
 	pixel_x = -1
@@ -139406,15 +139167,6 @@
 /obj/structure/machinery/light/double/blue{
 	dir = 1
 	},
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/weapon/gun/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/weapon/gun/smg/p90,
-/obj/item/weapon/gun/smg/p90,
 /turf/open/floor/almayer/test_floor5,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "wAc" = (
@@ -142744,8 +142496,8 @@
 /obj/structure/flora/pottedplant{
 	icon_state = "pottedplant_2"
 	},
-/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
-	pixel_y = 28
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /turf/open/floor/prison/red/southwest,
 /area/lv759/indoors/colonial_marshals/armory_foyer)
@@ -143323,7 +143075,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
-/obj/effect/landmark/survivor_spawner,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/tile/tilebeigecheckered,
 /area/lv759/indoors/apartment/northhallway)
@@ -144553,7 +144304,6 @@
 /area/lv759/indoors/landing_zone_2/kmcc_hub_lounge_south)
 "xrI" = (
 /obj/structure/disposalpipe/tagger,
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/colonial_marshals/holding_cells)
 "xrN" = (
@@ -145097,11 +144847,6 @@
 /obj/effect/decal/hybrisa/road/lines2,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_east_street_LZ)
-"xvH" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/survivor_spawner,
-/turf/open/floor/plating/warnplate/east,
-/area/lv759/indoors/hospital/paramedics_garage)
 "xvO" = (
 /obj/effect/decal/hybrisa/road/lines3,
 /obj/effect/decal/hybrisa/road/road_edge{
@@ -145792,7 +145537,6 @@
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/hospital/morgue)
 "xAt" = (
-/obj/effect/landmark/survivor_spawner,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/carpet/rug_colorable/blue/west,
 /area/lv759/indoors/apartment/westbedrooms)
@@ -146183,7 +145927,6 @@
 /obj/item/ammo_magazine/rifle/ap,
 /obj/item/ammo_magazine/rifle/ap,
 /obj/item/ammo_magazine/rifle/ap,
-/obj/item/weapon/gun/rifle/m41a/corporate/no_lock,
 /turf/open/floor/almayer/test_floor5,
 /area/lv759/indoors/wy_research_complex/securityarmory)
 "xDE" = (
@@ -147345,9 +147088,6 @@
 /obj/structure/machinery/light/blue{
 	dir = 1
 	},
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/ammo_magazine/smg/p90,
-/obj/item/weapon/gun/smg/p90,
 /turf/open/floor/strata/floor3,
 /area/lv759/indoors/spaceport/security_office)
 "xOm" = (
@@ -149606,7 +149346,6 @@
 /turf/open/hybrisa/street/sidewalk/southwest,
 /area/lv759/outdoors/colony_streets/central_streets)
 "ygN" = (
-/obj/effect/landmark/survivor_spawner,
 /obj/structure/pipes/standard/manifold/hidden/dark{
 	dir = 8
 	},
@@ -149689,7 +149428,6 @@
 /turf/closed/wall/hybrisa/colony/engineering,
 /area/lv759/indoors/recycling_plant/garage)
 "yhH" = (
-/obj/effect/landmark/survivor_spawner,
 /turf/open/floor/hybrisa/carpet/rug_colorable/biege/east,
 /area/lv759/indoors/apartment/westbedrooms)
 "yhN" = (
@@ -149782,12 +149520,6 @@
 	},
 /turf/open/floor/hybrisa/tile/darkgrey_bigtile,
 /area/lv759/indoors/hospital/morgue)
-"yiF" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/survivor_spawner,
-/obj/structure/pipes/standard/simple/hidden/dark,
-/turf/open/floor/hybrisa/tile/tileblackcheckered,
-/area/lv759/indoors/casino)
 "yiG" = (
 /obj/structure/machinery/floodlight,
 /turf/open/floor/plating,
@@ -151735,7 +151467,7 @@ rnh
 qqk
 uUE
 wTV
-hxX
+eGH
 aWh
 gOS
 jIq
@@ -162965,7 +162697,7 @@ rki
 mYn
 hvK
 aik
-nhU
+kIX
 kDk
 xFl
 qJp
@@ -163462,7 +163194,7 @@ wDD
 wUq
 duN
 iKA
-yiF
+hud
 rcI
 nzY
 diA
@@ -165505,7 +165237,7 @@ aOW
 kNS
 kVM
 tvB
-fxs
+tvB
 sNo
 cTL
 mkj
@@ -166720,7 +166452,7 @@ lME
 kEb
 kEb
 kEb
-iEe
+kEb
 kEb
 pyf
 oUF
@@ -167460,7 +167192,7 @@ jYU
 jDG
 geO
 xEA
-nPS
+xEA
 xEA
 wQB
 vRS
@@ -168757,7 +168489,7 @@ qjp
 iTs
 bHS
 sIa
-fPD
+hJF
 iVl
 hJF
 iVl
@@ -169038,7 +168770,7 @@ dBo
 vzr
 aui
 mFU
-cvm
+mFU
 mzB
 uEm
 rYZ
@@ -169480,7 +169212,7 @@ eCh
 nQO
 cWU
 xEA
-nPS
+xEA
 geO
 xEA
 yjc
@@ -171024,7 +170756,7 @@ ueQ
 quz
 eTZ
 aMy
-kok
+gRU
 qRP
 ije
 ije
@@ -171220,7 +170952,7 @@ kwK
 kwK
 xar
 cIu
-rlU
+aCq
 heR
 hLN
 eFh
@@ -171525,7 +171257,7 @@ pno
 ije
 ije
 wBf
-kok
+gRU
 gRU
 gRU
 gRU
@@ -173025,7 +172757,7 @@ xak
 sGs
 raD
 raD
-wjw
+raD
 raD
 raD
 sGs
@@ -174767,7 +174499,7 @@ tZH
 iZn
 wPM
 xMR
-nuj
+onU
 jzF
 ldj
 eaG
@@ -174797,7 +174529,7 @@ jBM
 ioZ
 yky
 uxE
-nSU
+bHc
 xef
 ocC
 ltP
@@ -176028,7 +175760,7 @@ svx
 jrY
 scL
 naJ
-tTY
+naJ
 tIH
 jiD
 wYu
@@ -176091,7 +175823,7 @@ mPz
 nOk
 jnH
 hGn
-prC
+hGn
 nex
 qzM
 aFW
@@ -177077,7 +176809,7 @@ ejo
 nZN
 xxw
 bFA
-bKa
+eJv
 bFA
 bFA
 eJv
@@ -180635,7 +180367,7 @@ lht
 lht
 lht
 lht
-guH
+lht
 eVW
 iHZ
 eGS
@@ -180797,7 +180529,7 @@ hbq
 qXh
 xGJ
 uFa
-gvq
+iEk
 ktH
 pEI
 qzu
@@ -181061,7 +180793,7 @@ fUY
 uuz
 qVU
 qFL
-juK
+qFL
 qFL
 rQD
 gsl
@@ -182318,7 +182050,7 @@ uLl
 jbW
 uJZ
 pPC
-gvq
+iEk
 uuz
 iEk
 pMc
@@ -182392,7 +182124,7 @@ rgW
 qhr
 iHZ
 urd
-qmS
+jNZ
 gck
 tEA
 qSt
@@ -186856,7 +186588,7 @@ eKx
 cJO
 uGj
 ihH
-xvH
+ihH
 sXl
 lkp
 mHh
@@ -188234,7 +187966,7 @@ kVy
 irB
 aCU
 wPE
-cHq
+hsO
 gkU
 hcI
 unn
@@ -188885,7 +188617,7 @@ eGl
 jEy
 dwT
 iXJ
-tGP
+izQ
 izQ
 pMz
 kht
@@ -188935,7 +188667,7 @@ lyz
 hbb
 rFi
 jxy
-fzq
+nsJ
 nsJ
 qOI
 prm
@@ -189876,7 +189608,7 @@ oOQ
 sWl
 vsF
 ahm
-hYa
+xmU
 rYE
 xHe
 xmU
@@ -190660,7 +190392,7 @@ git
 wAQ
 jnG
 uHI
-qfD
+pXm
 uHI
 isK
 pRr
@@ -191157,7 +190889,7 @@ arp
 oCP
 rkU
 wlG
-sub
+lEO
 bYY
 pRr
 qQp
@@ -191480,7 +191212,7 @@ rJo
 cnk
 enP
 gDa
-hYY
+gDa
 vpA
 tkl
 gDa
@@ -193981,7 +193713,7 @@ bLt
 gEk
 mmD
 arm
-nMS
+gRS
 esX
 kJn
 xfm
@@ -194923,7 +194655,7 @@ cYR
 uuO
 uJW
 gtn
-ePv
+dVe
 oAH
 uJW
 nfp
@@ -195449,7 +195181,7 @@ dSk
 bKO
 iow
 kvv
-exf
+pow
 pow
 lQs
 nwk
@@ -199284,7 +199016,7 @@ acm
 gni
 rNm
 cEe
-ggk
+cEe
 sKB
 acm
 uxu
@@ -199456,7 +199188,7 @@ xSu
 jSH
 hLl
 qFS
-lUD
+bsk
 bsk
 kKq
 kBk
@@ -200502,7 +200234,7 @@ rFD
 rdR
 tij
 gny
-gqA
+lnH
 ycw
 kdC
 pzc
@@ -204419,7 +204151,7 @@ unn
 hcI
 uHK
 dyi
-thE
+oSe
 wKt
 cEf
 oSe

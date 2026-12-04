@@ -139,18 +139,6 @@
 /area/lv759/indoors/twe_souter_outpost/armoury)
 "bw" = (
 /obj/structure/surface/rack,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/weapon/gun/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/weapon/gun/smg/p90/twe,
 /turf/open/floor/strata/red2,
 /area/lv759/indoors/twe_souter_outpost/armoury)
 "bB" = (
@@ -903,10 +891,6 @@
 /area/lv759/indoors/twe_souter_outpost/hallway)
 "ki" = (
 /obj/structure/closet/secure_closet/security,
-/obj/item/weapon/gun/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
-/obj/item/ammo_magazine/smg/p90/twe,
 /obj/structure/machinery/power/apc/no_power/east,
 /turf/open/floor/prison/red/southeast,
 /area/lv759/indoors/twe_souter_outpost/reception)
@@ -3036,7 +3020,6 @@
 "Xq" = (
 /obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/core,
-/obj/effect/landmark/corpsespawner/hybrisa/nspa_constable,
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "Xy" = (
@@ -3087,11 +3070,6 @@
 /obj/structure/pipes/standard/manifold/hidden/dark,
 /turf/open/floor/prison/darkpurple2/north,
 /area/lv759/indoors/twe_souter_outpost/dorm)
-"YL" = (
-/obj/effect/decal/cleanable/vomit,
-/obj/structure/pipes/standard/simple/hidden/dark,
-/turf/open/floor/strata/multi_tiles/southeast,
-/area/lv759/indoors/twe_souter_outpost/hallway)
 "YN" = (
 /turf/open/floor/prison/darkred2/west,
 /area/lv759/indoors/twe_souter_outpost/hallway)
@@ -3543,7 +3521,7 @@ mD
 mD
 mD
 Nb
-YL
+mD
 mD
 dN
 mD
