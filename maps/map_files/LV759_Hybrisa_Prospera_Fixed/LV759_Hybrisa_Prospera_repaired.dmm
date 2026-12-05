@@ -1822,11 +1822,6 @@
 	},
 /turf/open/hybrisa/street/cement3,
 /area/lv759/outdoors/colony_streets/north_street)
-"alX" = (
-/obj/structure/prop/hybrisa/cavedecor/stalagmite0,
-/obj/effect/landmark/xeno_spawn,
-/turf/open/auto_turf/hybrisa_auto_turf/layer2,
-/area/lv759/indoors/caves/south_west_caves)
 "ama" = (
 /obj/structure/platform/stone/hybrisa/rockdark/north,
 /obj/structure/prop/hybrisa/cavedecor/stalagmite2,
@@ -11309,11 +11304,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/lv759/indoors/wy_research_complex/securitycommand)
-"bPc" = (
-/obj/item/lightstick/planted,
-/obj/effect/landmark/xeno_spawn,
-/turf/open/auto_turf/hybrisa_auto_turf/layer3,
-/area/lv759/indoors/caves/central_caves)
 "bPd" = (
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 9
@@ -46382,8 +46372,10 @@
 	icon_state = "E";
 	layer = 3.33
 	},
-/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_on{
-	dir = 8;
+/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_off{
+	light_color = "#efa531";
+	light_on = 1;
+	light_range = 2;
 	pixel_y = 32
 	},
 /turf/open/floor/hybrisa/metal/orangelinecorner/west,
@@ -50083,13 +50075,13 @@
 /area/lv759/indoors/bar/entertainment)
 "idW" = (
 /obj/structure/surface/table/almayer,
-/obj/item/storage/xeno_tag_case/full,
-/obj/item/storage/xeno_tag_case/full{
-	pixel_y = 8
-	},
 /obj/item/device/reagent_scanner{
-	pixel_x = -8;
-	pixel_y = 4
+	pixel_x = -6;
+	pixel_y = 1
+	},
+/obj/item/tool/extinguisher{
+	pixel_x = 7;
+	pixel_y = 7
 	},
 /turf/open/floor/corsat/spiralplate,
 /area/lv759/indoors/wy_research_complex/xenobiology)
@@ -61958,10 +61950,6 @@
 	},
 /turf/open/floor/strata/orange_edge/west,
 /area/lv759/indoors/weymart)
-"jZM" = (
-/obj/effect/landmark/xeno_spawn,
-/turf/open/auto_turf/hybrisa_auto_turf/layer1,
-/area/lv759/indoors/caves/south_west_caves)
 "jZO" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/hybrisa/road/lines3,
@@ -64037,10 +64025,6 @@
 	},
 /turf/open/floor/prison/darkbrown2,
 /area/lv759/indoors/power_plant)
-"kqz" = (
-/obj/effect/landmark/xeno_spawn,
-/turf/open/auto_turf/hybrisa_auto_turf/layer2,
-/area/lv759/indoors/caves/south_west_caves)
 "kqB" = (
 /obj/effect/decal/hybrisa/road/lines2,
 /obj/effect/decal/hybrisa/road/road_stop{
@@ -69186,10 +69170,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/prison/ramptop,
 /area/lv759/indoors/meridian/meridian_factory)
-"lhA" = (
-/obj/effect/landmark/xeno_spawn,
-/turf/open/auto_turf/hybrisa_auto_turf/layer3,
-/area/lv759/indoors/caves/central_caves)
 "lhG" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
@@ -72368,8 +72348,7 @@
 	layer = 3.33;
 	pixel_y = 2
 	},
-/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_on{
-	dir = 4;
+/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_off{
 	light_color = "#efa531";
 	light_on = 1;
 	light_range = 2;
@@ -80214,10 +80193,6 @@
 /obj/effect/spawner/random/pills/highchance,
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/lv759/indoors/wy_research_complex/mainlabs)
-"mVX" = (
-/obj/effect/landmark/xeno_spawn,
-/turf/open/auto_turf/hybrisa_auto_turf/layer2,
-/area/lv759/indoors/caves/central_caves)
 "mVZ" = (
 /obj/structure/machinery/light/spot/blue{
 	dir = 4;
@@ -95028,21 +95003,6 @@
 /obj/structure/closet/secure_closet/freezer/fridge/full,
 /turf/open/floor/hybrisa/tile/tilewhitecheckered/blue,
 /area/lv759/indoors/weyyu_office/breakroom)
-"psm" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "N";
-	layer = 3.33;
-	pixel_y = 2
-	},
-/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_on{
-	dir = 1;
-	light_color = "#efa531";
-	light_on = 1;
-	light_range = 2;
-	pixel_y = 32
-	},
-/turf/open/floor/hybrisa/metal/orangeline,
-/area/lv759/indoors/wy_research_complex/xenobiology)
 "psn" = (
 /obj/structure/prop/hybrisa/fakeplatforms/platform4/deco,
 /turf/open/floor/prison/darkyellow2/northwest,
@@ -96167,11 +96127,6 @@
 /obj/structure/machinery/light/small,
 /turf/open/floor/wood,
 /area/lv759/indoors/apartment/northapartments)
-"pBp" = (
-/obj/item/lightstick/planted,
-/obj/effect/landmark/xeno_spawn,
-/turf/open/auto_turf/hybrisa_auto_turf/layer2,
-/area/lv759/indoors/caves/central_caves)
 "pBq" = (
 /obj/effect/decal/hybrisa/road/lines1,
 /obj/effect/decal/medical_decals{
@@ -123291,13 +123246,6 @@
 /obj/structure/prop/hybrisa/fakeplatforms/platform4/deco,
 /turf/open/floor/prison/darkbrown3/southeast,
 /area/lv759/indoors/caves/south_west_caves)
-"tWr" = (
-/obj/item/tool/extinguisher{
-	pixel_x = 7;
-	pixel_y = 7
-	},
-/turf/open/floor/hybrisa/metal/stripe_red/east,
-/area/lv759/indoors/wy_research_complex/xenobiology)
 "tWs" = (
 /turf/open/floor/hybrisa/metal/zbrownfloor1/east,
 /area/lv759/indoors/meridian/meridian_showroom)
@@ -128276,7 +128224,7 @@
 	layer = 3.33;
 	pixel_y = 2
 	},
-/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_on{
+/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_off{
 	light_color = "#efa531";
 	light_on = 1;
 	light_range = 2;
@@ -129919,10 +129867,6 @@
 /obj/item/defenses/handheld/sentry/flamer/wy,
 /turf/open/floor/almayer/cargo,
 /area/lv759/indoors/wy_research_complex/cargo)
-"uXJ" = (
-/obj/effect/landmark/xeno_spawn,
-/turf/open/auto_turf/hybrisa_auto_turf/layer3,
-/area/lv759/indoors/caves/south_west_caves)
 "uXQ" = (
 /obj/structure/platform_decoration/metal/almayer,
 /obj/structure/window/framed/hybrisa/colony/engineering/reinforced,
@@ -132924,10 +132868,6 @@
 /obj/structure/fence/dark,
 /turf/open/hybrisa/street/sidewalk/northwest,
 /area/lv759/outdoors/colony_streets/north_west_street)
-"vyO" = (
-/obj/effect/landmark/xeno_spawn,
-/turf/open/auto_turf/hybrisa_auto_turf/layer0,
-/area/lv759/indoors/caves/central_caves)
 "vyP" = (
 /obj/structure/roof/hybrisa/lattice_prop/lattice_3{
 	pixel_x = -26;
@@ -148720,11 +148660,8 @@
 /turf/open/hybrisa/street/sidewalk/west,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "yaY" = (
-/obj/item/device/radio/intercom{
-	freerange = 1;
-	frequency = 1469;
-	name = "General Listening Channel";
-	pixel_y = 30
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /turf/open/floor/prison/red/southeast,
 /area/lv759/indoors/colonial_marshals/hallway_central)
@@ -151685,9 +151622,9 @@ unn
 vuP
 unn
 wKx
-alX
+hIE
 wKx
-kqz
+vuP
 gbg
 vuP
 vuP
@@ -151933,7 +151870,7 @@ pvc
 odA
 vuP
 wKx
-kqz
+vuP
 vuP
 vuP
 gbg
@@ -152703,7 +152640,7 @@ gbg
 gbg
 gbg
 gbg
-kqz
+vuP
 unn
 unn
 unn
@@ -153446,7 +153383,7 @@ gSv
 vuP
 vuP
 vuP
-uXJ
+wKx
 unn
 unn
 sOa
@@ -153700,7 +153637,7 @@ vuP
 gbg
 gbg
 gbg
-kqz
+vuP
 wKx
 gbg
 gbg
@@ -153709,7 +153646,7 @@ vuP
 unn
 unn
 unn
-kqz
+vuP
 vuP
 vuP
 gbg
@@ -154213,7 +154150,7 @@ mrS
 unn
 unn
 unn
-kqz
+vuP
 gbg
 gbg
 gbg
@@ -154709,7 +154646,7 @@ vuP
 gbg
 vuP
 vuP
-jZM
+gbg
 unn
 unn
 unn
@@ -155220,7 +155157,7 @@ unn
 unn
 unn
 unn
-jZM
+gbg
 gbg
 gbg
 gbg
@@ -155717,7 +155654,7 @@ gbg
 wKx
 gbg
 gbg
-kqz
+vuP
 unn
 unn
 unn
@@ -155969,7 +155906,7 @@ gbg
 gbg
 gbg
 gbg
-kqz
+vuP
 unn
 unn
 unn
@@ -156481,7 +156418,7 @@ unn
 unn
 unn
 unn
-kqz
+vuP
 gbg
 gbg
 gbg
@@ -159176,7 +159113,7 @@ lGi
 mPK
 tuO
 nRN
-psm
+uLw
 oOS
 uWk
 jAV
@@ -160189,7 +160126,7 @@ bER
 wOa
 wOa
 wOa
-tWr
+wOa
 idW
 nRN
 msO
@@ -163259,9 +163196,9 @@ gbg
 vuP
 wKx
 vuP
-kqz
+vuP
 gbg
-uXJ
+wKx
 vuP
 gbg
 gbg
@@ -165034,7 +164971,7 @@ unn
 unn
 unn
 unn
-kqz
+vuP
 gbg
 gbg
 gbg
@@ -165234,7 +165171,7 @@ unn
 ohF
 oYd
 oYd
-lhA
+rHL
 oYd
 prc
 unn
@@ -165250,9 +165187,9 @@ cAb
 unn
 unn
 unn
-uXJ
+wKx
 vuP
-kqz
+vuP
 vuP
 vuP
 vuP
@@ -165286,7 +165223,7 @@ unn
 unn
 unn
 unn
-jZM
+gbg
 gbg
 gbg
 gbg
@@ -165482,7 +165419,7 @@ cAb
 unn
 unn
 unn
-mVX
+oYd
 prc
 prc
 oYd
@@ -165530,7 +165467,7 @@ gbg
 gbg
 gbg
 gbg
-kqz
+vuP
 unn
 unn
 unn
@@ -166546,7 +166483,7 @@ unn
 unn
 unn
 unn
-uXJ
+wKx
 gbg
 gbg
 gbg
@@ -166743,7 +166680,7 @@ prc
 prc
 prc
 rHL
-mVX
+oYd
 unn
 rHL
 unn
@@ -167246,7 +167183,7 @@ prc
 oYd
 oYd
 prc
-bPc
+rDz
 unn
 unn
 unn
@@ -168490,7 +168427,7 @@ unn
 unn
 unn
 unn
-mVX
+oYd
 prc
 smq
 smq
@@ -168768,7 +168705,7 @@ prc
 smq
 smq
 prc
-lhA
+rHL
 ohF
 oYd
 smq
@@ -169247,7 +169184,7 @@ unn
 unn
 unn
 unn
-lhA
+rHL
 oYd
 oYd
 prc
@@ -169260,7 +169197,7 @@ prc
 smq
 smq
 prc
-vyO
+prc
 prc
 oYd
 unn
@@ -169518,7 +169455,7 @@ lxe
 emK
 rHL
 unn
-lhA
+rHL
 prc
 prc
 prc
@@ -169774,7 +169711,7 @@ ohF
 mNA
 gBx
 oYd
-mVX
+oYd
 unn
 unn
 unn
@@ -170031,7 +169968,7 @@ rHL
 unn
 unn
 unn
-pBp
+ohF
 smq
 smq
 rHL
@@ -170778,7 +170715,7 @@ aVs
 iqa
 unn
 unn
-mVX
+oYd
 smq
 smq
 prc
@@ -171024,7 +170961,7 @@ jmf
 gBx
 oYd
 rHL
-lhA
+rHL
 epv
 sPZ
 unn
@@ -171282,7 +171219,7 @@ unn
 unn
 unn
 unn
-lhA
+rHL
 prc
 prc
 oYd
@@ -172032,7 +171969,7 @@ rHL
 prc
 smq
 smq
-vyO
+prc
 oYd
 ohF
 oYd

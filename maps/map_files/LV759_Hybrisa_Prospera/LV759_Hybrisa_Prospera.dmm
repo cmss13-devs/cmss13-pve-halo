@@ -24,6 +24,13 @@
 	},
 /turf/open/floor/plating,
 /area/lv759/indoors/hospital/maintenance_north)
+"aad" = (
+/obj/item/device/reagent_scanner{
+	pixel_x = -6;
+	pixel_y = 1
+	},
+/turf/closed/wall/hybrisa/research/reinforced,
+/area/lv759/indoors/wy_research_complex/hallwayeast)
 "aae" = (
 /obj/structure/prop/hybrisa/boulders/wide_boulderdark/wide_boulder2{
 	name = "huge rock pileup";
@@ -54575,8 +54582,10 @@
 	icon_state = "E";
 	layer = 3.33
 	},
-/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_on{
-	dir = 8;
+/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_off{
+	light_color = "#efa531";
+	light_on = 1;
+	light_range = 2;
 	pixel_y = 32
 	},
 /turf/open/floor/hybrisa/metal/orangelinecorner/west,
@@ -58649,16 +58658,13 @@
 /area/lv759/indoors/caves/south_caves/derelict_ship)
 "idW" = (
 /obj/structure/surface/table/almayer,
-/obj/item/storage/xeno_tag_case/full{
-	pixel_x = 6
-	},
-/obj/item/storage/xeno_tag_case/full{
-	pixel_y = 8;
-	pixel_x = 6
-	},
 /obj/item/device/reagent_scanner{
-	pixel_x = -10;
-	pixel_y = 4
+	pixel_x = -7;
+	pixel_y = 1
+	},
+/obj/item/tool/extinguisher{
+	pixel_x = 4;
+	pixel_y = -1
 	},
 /turf/open/floor/corsat/spiralplate,
 /area/lv759/indoors/wy_research_complex/xenobiology)
@@ -82882,8 +82888,7 @@
 	layer = 3.33;
 	pixel_y = 2
 	},
-/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_on{
-	dir = 4;
+/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_off{
 	light_color = "#efa531";
 	light_on = 1;
 	light_range = 2;
@@ -107527,21 +107532,6 @@
 	},
 /turf/open/floor/hybrisa/tile/tilewhitecheckered/blue,
 /area/lv759/indoors/weyyu_office/breakroom)
-"psm" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "N";
-	layer = 3.33;
-	pixel_y = 2
-	},
-/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_on{
-	dir = 1;
-	light_color = "#efa531";
-	light_on = 1;
-	light_range = 2;
-	pixel_y = 32
-	},
-/turf/open/floor/hybrisa/metal/orangeline,
-/area/lv759/indoors/wy_research_complex/xenobiology)
 "psn" = (
 /obj/structure/prop/hybrisa/fakeplatforms/platform4/deco,
 /turf/open/floor/prison/darkyellow2/northwest,
@@ -138434,13 +138424,6 @@
 /obj/structure/prop/hybrisa/fakeplatforms/platform4/deco,
 /turf/open/floor/prison/darkbrown3/southeast,
 /area/lv759/indoors/caves/south_west_caves)
-"tWr" = (
-/obj/item/tool/extinguisher{
-	pixel_x = 4;
-	pixel_y = -1
-	},
-/turf/open/floor/hybrisa/metal/stripe_red/east,
-/area/lv759/indoors/wy_research_complex/xenobiology)
 "tWs" = (
 /turf/open/floor/hybrisa/metal/zbrownfloor1/east,
 /area/lv759/indoors/meridian/meridian_showroom)
@@ -143951,7 +143934,7 @@
 	layer = 3.33;
 	pixel_y = 2
 	},
-/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_on{
+/obj/structure/prop/hybrisa/misc/machinery/screens/wallegg_off{
 	light_color = "#efa531";
 	light_on = 1;
 	light_range = 2;
@@ -166070,11 +166053,8 @@
 /turf/open/hybrisa/street/sidewalk/west,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "yaY" = (
-/obj/item/device/radio/intercom{
-	freerange = 1;
-	frequency = 1469;
-	name = "General Listening Channel";
-	pixel_y = 30
+/obj/structure/gun_rack/halo/medkit{
+	pixel_y = 25
 	},
 /turf/open/floor/prison/red/southeast,
 /area/lv759/indoors/colonial_marshals/hallway_central)
@@ -176646,7 +176626,7 @@ lGi
 mPK
 tuO
 nRN
-psm
+uLw
 oOS
 uWk
 jAV
@@ -177659,7 +177639,7 @@ bER
 wOa
 wOa
 wOa
-tWr
+wOa
 idW
 nRN
 msO
@@ -179682,7 +179662,7 @@ cse
 cse
 cse
 cse
-cse
+aad
 cse
 ylQ
 feZ
