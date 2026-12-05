@@ -431,3 +431,11 @@
 	name = "plastic cup"
 	icon_state = "plasticcup"
 	desc = "A decent sized plastic cup, perfect aboard starships for it's capacity to deal with careless handling by roughnecks."
+
+// Hybrisa
+
+/obj/item/reagent_container/food/drinks/coffee/cuppa_joes
+	name = "\improper Cuppa Joe's coffee"
+	desc = "Have you got the CuppaJoe Smile? Stay perky! Freeze-dried CuppaJoe's Coffee."
+	icon_state = "coffeecuppajoe"
+	center_of_mass = "x=15;y=10"
