@@ -1,155 +1,16 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
 "a" = (
-/obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "2,0,1";
-	layer = 4.1;
-	climbable = 1
-	},
-/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
-	icon_state = "2,0"
-	},
 /turf/template_noop,
-/area/shuttle/unsc_dingo)
+/area/template_noop)
 "e" = (
 /obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "0,2"
+	icon_state = "2,2";
+	climbable = 1;
+	name = "CB9-Dingo Fast Attack Boat"
 	},
 /turf/template_noop,
 /area/shuttle/unsc_dingo)
 "h" = (
-/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
-	icon_state = "1,1"
-	},
-/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
-	icon_state = "1,1,1";
-	layer = 4.1
-	},
-/obj/structure/bed/chair/vehicle{
-	dir = 8
-	},
-/obj/structure/machinery/computer/shuttle/dropship/flight/small{
-	pixel_x = -32;
-	icon = 'icons/halo/obj/structures/machinery/bumblebee_computer.dmi';
-	icon_state = "console_on";
-	layer = 4.11
-	},
-/turf/open/shuttle/escapepod/floor4,
-/area/shuttle/unsc_dingo)
-"o" = (
-/obj/structure/shuttle/part/bumblebee/opacity_false,
-/obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "0,1,1";
-	layer = 4.1
-	},
-/turf/template_noop,
-/area/shuttle/unsc_dingo)
-"p" = (
-/obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "2,2";
-	climbable = 1
-	},
-/turf/template_noop,
-/area/shuttle/unsc_dingo)
-"q" = (
-/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
-	icon_state = "3,1"
-	},
-/obj/structure/bed/chair/vehicle/bumblebee{
-	pixel_x = -8;
-	pixel_y = 16
-	},
-/obj/structure/bed/chair/vehicle/bumblebee{
-	pixel_x = 8;
-	pixel_y = 16
-	},
-/obj/structure/bed/chair/vehicle/bumblebee{
-	dir = 1;
-	pixel_x = -8;
-	pixel_y = -16
-	},
-/obj/structure/bed/chair/vehicle/bumblebee{
-	dir = 1;
-	pixel_x = 8;
-	pixel_y = -16
-	},
-/turf/open/shuttle/escapepod/floor4,
-/area/shuttle/unsc_dingo)
-"s" = (
-/obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "1,2";
-	climbable = 1
-	},
-/turf/template_noop,
-/area/shuttle/unsc_dingo)
-"t" = (
-/obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "3,2";
-	climbable = 1
-	},
-/turf/template_noop,
-/area/shuttle/unsc_dingo)
-"w" = (
-/obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "1,0,1";
-	layer = 4.1;
-	climbable = 1
-	},
-/turf/template_noop,
-/area/shuttle/unsc_dingo)
-"y" = (
-/obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "4,2";
-	climbable = 1
-	},
-/turf/template_noop,
-/area/shuttle/unsc_dingo)
-"A" = (
-/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
-	icon_state = "2,1"
-	},
-/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
-	icon_state = "2,1,1";
-	layer = 4.1
-	},
-/obj/structure/extinguisher_cabinet/lifeboat{
-	pixel_x = 5;
-	pixel_y = 13
-	},
-/turf/open/shuttle/escapepod/floor4,
-/area/shuttle/unsc_dingo)
-"C" = (
-/obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "3,0,1";
-	layer = 4.1;
-	climbable = 1
-	},
-/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
-	icon_state = "3,0"
-	},
-/turf/template_noop,
-/area/shuttle/unsc_dingo)
-"D" = (
-/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
-	icon_state = "5,1"
-	},
-/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
-	icon_state = "5,1,1";
-	layer = 4.1
-	},
-/obj/structure/machinery/door/airlock/evacuation/bumblebee{
-	start_locked = 0
-	},
-/turf/template_noop,
-/area/shuttle/unsc_dingo)
-"I" = (
-/obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "0,0,1";
-	layer = 4.1
-	},
-/obj/docking_port/mobile/marine_dropship/unsc_dingo,
-/turf/template_noop,
-/area/shuttle/unsc_dingo)
-"K" = (
 /obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
 	icon_state = "4,1"
 	},
@@ -173,68 +34,755 @@
 	},
 /turf/open/shuttle/escapepod/floor4,
 /area/shuttle/unsc_dingo)
-"L" = (
+"k" = (
 /obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "5,0,1";
-	layer = 4.1;
-	climbable = 1
-	},
-/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
-	icon_state = "5,0"
+	icon_state = "5,2";
+	climbable = 1;
+	name = "CB9-Dingo Fast Attack Boat"
 	},
 /turf/template_noop,
 /area/shuttle/unsc_dingo)
-"S" = (
+"o" = (
 /obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
 	icon_state = "4,0"
 	},
 /obj/structure/shuttle/part/bumblebee/opacity_false{
 	icon_state = "4,0,1";
 	layer = 4.1;
-	climbable = 1
+	climbable = 1;
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"p" = (
+/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
+	icon_state = "5,1"
+	},
+/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
+	icon_state = "5,1,1";
+	layer = 4.1
+	},
+/obj/structure/machinery/door/airlock/evacuation/bumblebee{
+	start_locked = 0;
+	name = "\improper Dingo Door"
+	},
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"q" = (
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	icon_state = "1,2";
+	climbable = 1;
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"s" = (
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	icon_state = "2,0,1";
+	layer = 4.1;
+	climbable = 1;
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
+	icon_state = "2,0"
+	},
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"t" = (
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	icon_state = "0,2";
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"w" = (
+/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
+	icon_state = "1,1"
+	},
+/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
+	icon_state = "1,1,1";
+	layer = 4.1
+	},
+/obj/structure/bed/chair/vehicle{
+	dir = 8
+	},
+/obj/structure/machinery/computer/shuttle/dropship/flight/dingo{
+	layer = 4.11;
+	pixel_x = -34
+	},
+/turf/open/shuttle/escapepod/floor4,
+/area/shuttle/unsc_dingo)
+"y" = (
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	icon_state = "0,1,1";
+	layer = 4.1;
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"A" = (
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	icon_state = "1,0,1";
+	layer = 4.1;
+	climbable = 1;
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"C" = (
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	icon_state = "5,0,1";
+	layer = 4.1;
+	climbable = 1;
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
+	icon_state = "5,0"
+	},
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"D" = (
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	icon_state = "3,2";
+	climbable = 1;
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"I" = (
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	icon_state = "0,0,1";
+	layer = 4.1
+	},
+/obj/docking_port/mobile/marine_dropship/unsc_dingo,
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"K" = (
+/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
+	icon_state = "2,1"
+	},
+/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
+	icon_state = "2,1,1";
+	layer = 4.1
+	},
+/obj/structure/extinguisher_cabinet/lifeboat{
+	pixel_x = 5;
+	pixel_y = 13
+	},
+/turf/open/shuttle/escapepod/floor4,
+/area/shuttle/unsc_dingo)
+"L" = (
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	icon_state = "4,2";
+	climbable = 1;
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/turf/template_noop,
+/area/shuttle/unsc_dingo)
+"S" = (
+/obj/structure/shuttle/part/bumblebee/opacity_false{
+	icon_state = "3,0,1";
+	layer = 4.1;
+	climbable = 1;
+	name = "CB9-Dingo Fast Attack Boat"
+	},
+/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
+	icon_state = "3,0"
 	},
 /turf/template_noop,
 /area/shuttle/unsc_dingo)
 "T" = (
-/obj/structure/shuttle/part/bumblebee/opacity_false{
-	icon_state = "5,2";
-	climbable = 1
+/obj/structure/shuttle/part/bumblebee/no_dense/opacity_false{
+	icon_state = "3,1"
 	},
-/turf/template_noop,
+/obj/structure/bed/chair/vehicle/bumblebee{
+	pixel_x = -8;
+	pixel_y = 16
+	},
+/obj/structure/bed/chair/vehicle/bumblebee{
+	pixel_x = 8;
+	pixel_y = 16
+	},
+/obj/structure/bed/chair/vehicle/bumblebee{
+	dir = 1;
+	pixel_x = -8;
+	pixel_y = -16
+	},
+/obj/structure/bed/chair/vehicle/bumblebee{
+	dir = 1;
+	pixel_x = 8;
+	pixel_y = -16
+	},
+/turf/open/shuttle/escapepod/floor4,
 /area/shuttle/unsc_dingo)
 
 (1,1,1) = {"
-e
-o
-I
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
 "}
 (2,1,1) = {"
-s
-h
-w
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
 "}
 (3,1,1) = {"
-p
-A
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
 a
 "}
 (4,1,1) = {"
-t
-q
-C
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
 "}
 (5,1,1) = {"
-y
-K
-S
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
 "}
 (6,1,1) = {"
-y
-K
-S
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
 "}
 (7,1,1) = {"
-T
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(8,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+t
+y
+I
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(9,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+q
+w
+A
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(10,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+e
+K
+s
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(11,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
 D
+T
+S
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(12,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
 L
+h
+o
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(13,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+L
+h
+o
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(14,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+k
+p
+C
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(15,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(16,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(17,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(18,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(19,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(20,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+"}
+(21,1,1) = {"
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
 "}

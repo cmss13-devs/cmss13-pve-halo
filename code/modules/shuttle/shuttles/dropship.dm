@@ -171,11 +171,11 @@
 /obj/docking_port/mobile/marine_dropship/unsc_dingo
 	name = "\improper CB9-Dingo Fast Attack Boat"
 	id = DROPSHIP_DINGO
-	width = 7
-	height = 3
+	width = 21
+	height = 25
 
-	dwidth = 4
-	dheight = 8
+	dwidth = 10
+	dheight = 12
 
 	movement_force = list("KNOCKDOWN" = 0, "THROW" = 0)
 
@@ -434,8 +434,8 @@
 	name = "Dark Was The Night Hangar Bay"
 	roundstart_template = /datum/map_template/shuttle/pelican
 
-/obj/docking_port/stationary/marine_dropship/unsc_dingo
-	name = "LZ1 Landing Zone"
+/obj/docking_port/stationary/marine_dropship/pelican_lz/unsc_dingo
+	name = "Dingo Waters"
 	roundstart_template = /datum/map_template/shuttle/unsc_dingo
 
 /obj/docking_port/stationary/marine_dropship/crash_site
