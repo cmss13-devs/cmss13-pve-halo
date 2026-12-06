@@ -287,6 +287,12 @@
 	shuttle_tag = DROPSHIP_PELICAN
 	dir = SOUTH
 
+/turf/open/space/transit/dropship/unsc_dingo
+	shuttle_tag = DROPSHIP_DINGO
+	icon = 'icons/turf/ground_map.dmi'
+	icon_state = "seashallow"
+	dir = EAST
+
 /turf/open/space/transit/dropship/tornado
 	shuttle_tag = DROPSHIP_TORNADO
 	dir = SOUTH

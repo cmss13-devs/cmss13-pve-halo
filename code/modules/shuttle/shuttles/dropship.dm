@@ -168,6 +168,20 @@
 /obj/docking_port/mobile/marine_dropship/pelican/get_transit_path_type()
 	return /turf/open/space/transit/dropship/pelican
 
+/obj/docking_port/mobile/marine_dropship/unsc_dingo
+	name = "\improper CB9-Dingo Fast Attack Boat"
+	id = DROPSHIP_DINGO
+	width = 7
+	height = 3
+
+	dwidth = 4
+	dheight = 8
+
+	movement_force = list("KNOCKDOWN" = 0, "THROW" = 0)
+
+/obj/docking_port/mobile/marine_dropship/unsc_dingo/get_transit_path_type()
+	return /turf/open/space/transit/dropship/unsc_dingo
+
 /obj/docking_port/mobile/marine_dropship/tornado
 	name = "HLD-Tornado"
 	id = DROPSHIP_TORNADO
@@ -420,6 +434,10 @@
 	name = "Dark Was The Night Hangar Bay"
 	roundstart_template = /datum/map_template/shuttle/pelican
 
+/obj/docking_port/stationary/marine_dropship/unsc_dingo
+	name = "LZ1 Landing Zone"
+	roundstart_template = /datum/map_template/shuttle/unsc_dingo
+
 /obj/docking_port/stationary/marine_dropship/crash_site
 	auto_open = TRUE
 
@@ -473,6 +491,10 @@
 /datum/map_template/shuttle/pelican
 	name = "D77H-TCE \"Pelican\" dropship"
 	shuttle_id = DROPSHIP_PELICAN
+
+/datum/map_template/shuttle/unsc_dingo
+	name = "CB9-Dingo Fast Attack Boat"
+	shuttle_id = DROPSHIP_DINGO
 
 /datum/map_template/shuttle/pmc
 	name = "Cash Flow"
