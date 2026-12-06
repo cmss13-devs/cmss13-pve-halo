@@ -282,7 +282,7 @@
 	heat_per_shot = 3
 	charge_cost = 10
 	ammo = /datum/ammo/energy/halo_plasma/plasma_rifle
-	has_heat_overlay = FALSE // temporary change until i rework the overlay code...
+	has_heat_overlay = FALSE // temporary fix for mega death lag
 	has_overheat_icon_state = TRUE
 	fire_sound = 'sound/weapons/halo/gun_plasmarifle_1.ogg'
 	start_automatic = TRUE

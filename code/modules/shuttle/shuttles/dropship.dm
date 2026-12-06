@@ -163,6 +163,8 @@
 	dwidth = 10
 	dheight = 12
 
+	movement_force = list("KNOCKDOWN" = 0, "THROW" = 0)
+
 /obj/docking_port/mobile/marine_dropship/pelican/get_transit_path_type()
 	return /turf/open/space/transit/dropship/pelican
 
