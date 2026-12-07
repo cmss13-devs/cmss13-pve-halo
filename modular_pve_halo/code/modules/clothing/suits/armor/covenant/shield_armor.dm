@@ -27,6 +27,8 @@
 
 	var/mob/living/carbon/human/user
 
+	var/shield_overlay_icon
+
 // ------------------ PROCS ------------------
 
 /obj/item/clothing/suit/marine/shielded/Initialize()
@@ -71,7 +73,7 @@
 		if(damage_taken)
 			playsound(src, "shield_hit")
 			if(!shield_effect)
-				flick_overlay(user, image('icons/halo/mob/humans/onmob/clothing/sangheili/armor.dmi', null, "+flicker"), 22)
+				flick_overlay(user, image(shield_overlay_icon, null, "+flicker"), 22)
 				user.add_filter("shield", 2, list("type" = "outline", "color" = "#bce0ff9a", "size" = 1))
 				shield_effect = TRUE
 				addtimer(CALLBACK(src, PROC_REF(remove_shield_effect)), 22)
@@ -141,6 +143,7 @@
 	icon = 'icons/halo/obj/items/clothing/covenant/armor.dmi'
 	icon_state = "sang_minor"
 	item_state = "sang_minor"
+	shield_overlay_icon = 'icons/halo/mob/humans/onmob/shield_overlay_sang.dmi'
 
 	item_icons = list(
 		WEAR_JACKET = 'icons/halo/mob/humans/onmob/clothing/sangheili/armor.dmi'
