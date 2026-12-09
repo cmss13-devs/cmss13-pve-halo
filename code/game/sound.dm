@@ -442,6 +442,8 @@
 			// halo guns unsc
 			if("gun_ma5c")
 				sound = pick('sound/weapons/halo/gun_ma5c_1.ogg','sound/weapons/halo/gun_ma5c_2.ogg','sound/weapons/halo/gun_ma5c_3.ogg')
+			if("gun_ma5k")
+				sound = pick('sound/weapons/halo/ma5k/gun_ma5k_full_1.ogg','sound/weapons/halo/ma5k/gun_ma5k_full_2.ogg')
 			if("gun_ma5b")
 				sound = pick('sound/weapons/halo/ma5b/gun_ma5b_full_1.ogg', 'sound/weapons/halo/ma5b/gun_ma5b_full_2.ogg')
 			if("gun_m6c")
@@ -452,6 +454,8 @@
 				sound = pick('sound/weapons/halo/m6d/gun_m6d_1.ogg', 'sound/weapons/halo/m6d/gun_m6d_2.ogg', 'sound/weapons/halo/m6d/gun_m6d_3.ogg' ,'sound/weapons/halo/m6d/gun_m6d_4.ogg' ,'sound/weapons/halo/m6d/gun_m6d_5.ogg')
 			if("gun_srs99")
 				sound = pick('sound/weapons/halo/gun_srs99_1.ogg','sound/weapons/halo/gun_srs99_2.ogg','sound/weapons/halo/gun_srs99_3.ogg','sound/weapons/halo/gun_srs99_4.ogg')
+			if("gun_srs99_suppressed")
+				sound = pick('sound/weapons/halo/gun_srs99_suppressed.ogg')
 			if("gun_br55")
 				sound = pick('sound/weapons/halo/gun_br55_1.ogg','sound/weapons/halo/gun_br55_2.ogg','sound/weapons/halo/gun_br55_3.ogg','sound/weapons/halo/gun_br55_4.ogg')
 			if("gun_m90")

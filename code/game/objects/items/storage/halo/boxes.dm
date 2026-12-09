@@ -46,11 +46,12 @@
 		/obj/item/stack/medical/ointment,
 		/obj/item/stack/medical/splint,
 		/obj/item/storage/syringe_case/unsc,
+		/obj/item/reagent_container/hypospray/autoinjector/primeable/burnguard,
 	)
 
 /obj/item/storage/box/tear_packet/medical_packet/fill_preset_inventory()
 	new /obj/item/reagent_container/hypospray/autoinjector/primeable/biofoam/small(src)
-	new /obj/item/stack/medical/advanced/bruise_pack(src)
+	new /obj/item/reagent_container/hypospray/autoinjector/primeable/burnguard(src)
 	new /obj/item/stack/medical/advanced/bruise_pack(src)
 	new /obj/item/stack/medical/advanced/ointment(src)
 	new /obj/item/stack/medical/splint(src)
