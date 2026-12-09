@@ -2832,6 +2832,7 @@
 #include "modular_pve_halo\code\game\objects\structures\shower.dm"
 #include "modular_pve_halo\code\game\objects\structures\signs.dm"
 #include "modular_pve_halo\code\game\objects\structures\crates_lockers\closets\secure\marine_personal.dm"
+#include "modular_pve_halo\code\modules\admin\admin_verbs.dm"
 #include "modular_pve_halo\code\modules\admin\game_master\drop_pod_menu.dm"
 #include "modular_pve_halo\code\modules\almayer\machinery.dm"
 #include "modular_pve_halo\code\modules\client\preferences_gear.dm"
