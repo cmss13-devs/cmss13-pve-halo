@@ -148,6 +148,7 @@
 #define DROPSHIP_TRIPOLI "dropship_tripoli"
 #define DROPSHIP_GIBRALTAR "dropship_gibraltar"
 #define DROPSHIP_PELICAN "dropship_pelican"
+#define DROPSHIP_DINGO "dropship_dingo"
 
 #define ALMAYER_DROPSHIP_LZ1 "almayer-hangar-lz1"
 #define ALMAYER_DROPSHIP_LZ2 "almayer-hangar-lz2"

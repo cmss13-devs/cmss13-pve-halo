@@ -142,6 +142,18 @@
 		return FALSE
 	return TRUE
 
+/area/shuttle/unsc_dingo
+	name = "\improper CB9-Dingo Fast Attack Boat"
+	icon_state = "shuttlered"
+	soundscape_interval = 30
+	is_landing_zone = TRUE
+	ceiling = CEILING_NONE
+
+/area/shuttle/unsc_dingo/Enter(atom/movable/O, atom/oldloc)
+	if(istype(O, /obj/structure/barricade))
+		return FALSE
+	return TRUE
+
 /area/shuttle/ds_upp
 	name = "dropship Akademia Nauk"
 	icon_state = "shuttlered"
