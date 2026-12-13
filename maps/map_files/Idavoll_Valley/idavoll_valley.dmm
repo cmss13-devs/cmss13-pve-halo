@@ -5007,6 +5007,9 @@
 	},
 /turf/open/floor/almayer/dark_sterile,
 /area/space)
+"uY" = (
+/turf/open/auto_turf/strata_grass/layer1/grass_0_alt,
+/area/space)
 "vc" = (
 /obj/structure/prop/server_equipment/broken,
 /turf/open/floor/prison/floor_plate,
@@ -9755,6 +9758,12 @@
 "PW" = (
 /obj/structure/window/framed/hangar,
 /turf/open/floor/almayer/mono,
+/area/space)
+"PX" = (
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "fullgrass_1"
+	},
+/turf/open/auto_turf/strata_grass/layer1/grass_0_alt,
 /area/space)
 "PY" = (
 /obj/structure/largecrate/supply/floodlights,
@@ -104292,7 +104301,7 @@ to
 to
 to
 oM
-oM
+uY
 AB
 AB
 AB
@@ -104594,7 +104603,7 @@ to
 to
 to
 oM
-Gg
+PX
 AB
 AB
 AB
@@ -104896,7 +104905,7 @@ to
 to
 to
 oM
-oM
+uY
 AB
 AB
 AB
@@ -105198,7 +105207,7 @@ to
 to
 to
 YG
-oM
+uY
 AB
 AB
 AB
