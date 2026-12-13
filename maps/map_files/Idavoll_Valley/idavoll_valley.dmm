@@ -5008,7 +5008,7 @@
 /turf/open/floor/almayer/dark_sterile,
 /area/space)
 "uY" = (
-/turf/open/auto_turf/strata_grass/layer1/grass_0_alt,
+/turf/open/auto_turf/snow/brown_base/layer2_alt,
 /area/space)
 "vc" = (
 /obj/structure/prop/server_equipment/broken,
@@ -6593,6 +6593,9 @@
 /obj/structure/bed/chair/comfy/bench/south,
 /turf/open/auto_turf/strata_grass/layer0_mud,
 /area/space)
+"BS" = (
+/turf/open/auto_turf/strata_grass/layer1_alt,
+/area/space)
 "BT" = (
 /obj/structure/flora/tree/dead/tree_2{
 	mouse_opacity = 0
@@ -8099,6 +8102,12 @@
 /obj/item/bedsheet/hos,
 /turf/open/floor/wood,
 /area/space)
+"Ih" = (
+/obj/structure/flora/tree/tyrargo{
+	mouse_opacity = 0
+	},
+/turf/open/auto_turf/snow/brown_base/layer3_alt,
+/area/space)
 "Ii" = (
 /obj/structure/surface/table/woodentable{
 	color = "#8B7B5B"
@@ -8997,6 +9006,10 @@
 /obj/item/storage/box/flare/chemlight,
 /turf/open/floor/strata/floor3,
 /area/space)
+"MF" = (
+/obj/structure/flora/bush,
+/turf/open/auto_turf/snow/brown_base/layer3_alt,
+/area/space)
 "MH" = (
 /obj/structure/bed/chair/comfy/bench/north,
 /turf/open/auto_turf/strata_grass/layer0_mud,
@@ -9479,6 +9492,12 @@
 	},
 /turf/open/floor/strata/floor3,
 /area/space)
+"OK" = (
+/obj/structure/flora/tree/dead/tree_5{
+	mouse_opacity = 0
+	},
+/turf/open/auto_turf/snow/brown_base/layer3_alt,
+/area/space)
 "OM" = (
 /obj/structure/platform_decoration{
 	dir = 4
@@ -9760,10 +9779,7 @@
 /turf/open/floor/almayer/mono,
 /area/space)
 "PX" = (
-/obj/structure/flora/bush/ausbushes/grassybush{
-	icon_state = "fullgrass_1"
-	},
-/turf/open/auto_turf/strata_grass/layer1/grass_0_alt,
+/turf/open/auto_turf/snow/brown_base/layer3_alt,
 /area/space)
 "PY" = (
 /obj/structure/largecrate/supply/floodlights,
@@ -104301,7 +104317,7 @@ to
 to
 to
 oM
-uY
+oM
 AB
 AB
 AB
@@ -104603,7 +104619,7 @@ to
 to
 to
 oM
-PX
+Gg
 AB
 AB
 AB
@@ -104905,7 +104921,7 @@ to
 to
 to
 oM
-uY
+oM
 AB
 AB
 AB
@@ -105207,7 +105223,7 @@ to
 to
 to
 YG
-uY
+oM
 AB
 AB
 AB
@@ -111245,7 +111261,7 @@ kX
 kX
 kX
 kX
-oM
+BS
 oM
 AB
 AB
@@ -111546,9 +111562,9 @@ kX
 kX
 kX
 kX
-VP
-oM
-oM
+uY
+BS
+BS
 AB
 AB
 AB
@@ -111846,11 +111862,11 @@ kX
 kX
 kX
 kX
-vI
-vI
-Ot
-vI
-oM
+PX
+PX
+MF
+PX
+BS
 AB
 AB
 AB
@@ -112147,11 +112163,11 @@ kX
 kX
 kX
 kX
-vI
-vI
-og
-vI
-VP
+PX
+PX
+Ih
+PX
+uY
 AB
 AB
 AB
@@ -112447,13 +112463,13 @@ kX
 kX
 kX
 kX
-Ot
-vI
-vI
-VP
-vI
-vI
-VP
+MF
+PX
+PX
+uY
+PX
+PX
+uY
 AB
 AB
 AB
@@ -112748,13 +112764,13 @@ oM
 oM
 EO
 Qk
-vI
-VP
-vI
-vI
-lI
-vI
-vI
+PX
+uY
+PX
+PX
+OK
+PX
+PX
 AB
 AB
 AB
@@ -113050,12 +113066,12 @@ Gg
 Jk
 NP
 WK
-vI
-vI
-og
-vI
-vI
-VP
+PX
+PX
+Ih
+PX
+PX
+uY
 AB
 AB
 AB
@@ -113353,9 +113369,9 @@ oM
 NP
 Qk
 oM
-vI
-VP
-VP
+PX
+uY
+uY
 AB
 AB
 AB
