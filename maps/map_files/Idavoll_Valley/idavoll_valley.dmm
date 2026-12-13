@@ -886,6 +886,12 @@
 /obj/item/reagent_container/food/snacks/carpmeat,
 /turf/open/floor/prison/trim,
 /area/space)
+"eb" = (
+/obj/structure/flora/bush/ausbushes/grassybush{
+	icon_state = "fullgrass_1"
+	},
+/turf/open/auto_turf/strata_grass/layer1/alt,
+/area/space)
 "ef" = (
 /obj/structure/prop/unsc_crate/standard/medical{
 	pixel_x = -12;
@@ -1786,6 +1792,9 @@
 	pixel_y = -4
 	},
 /turf/open/auto_turf/strata_grass/layer1,
+/area/space)
+"hJ" = (
+/turf/open/auto_turf/strata_grass/layer1/alt,
 /area/space)
 "hK" = (
 /obj/structure/surface/table/reinforced/almayer_B,
@@ -5008,7 +5017,9 @@
 /turf/open/floor/almayer/dark_sterile,
 /area/space)
 "uY" = (
-/turf/open/auto_turf/snow/brown_base/layer2_alt,
+/turf/open/auto_turf/strata_grass/layer1{
+	color = "#C0C0C0"
+	},
 /area/space)
 "vc" = (
 /obj/structure/prop/server_equipment/broken,
@@ -6593,9 +6604,6 @@
 /obj/structure/bed/chair/comfy/bench/south,
 /turf/open/auto_turf/strata_grass/layer0_mud,
 /area/space)
-"BS" = (
-/turf/open/auto_turf/strata_grass/layer1_alt,
-/area/space)
 "BT" = (
 /obj/structure/flora/tree/dead/tree_2{
 	mouse_opacity = 0
@@ -8102,12 +8110,6 @@
 /obj/item/bedsheet/hos,
 /turf/open/floor/wood,
 /area/space)
-"Ih" = (
-/obj/structure/flora/tree/tyrargo{
-	mouse_opacity = 0
-	},
-/turf/open/auto_turf/snow/brown_base/layer3_alt,
-/area/space)
 "Ii" = (
 /obj/structure/surface/table/woodentable{
 	color = "#8B7B5B"
@@ -8843,6 +8845,12 @@
 	},
 /turf/open/floor/strata,
 /area/space)
+"LV" = (
+/obj/structure/prop/rock/brown{
+	dir = 1
+	},
+/turf/open/auto_turf/strata_grass/layer1/alt,
+/area/space)
 "LW" = (
 /obj/structure/barricade/handrail{
 	dir = 8
@@ -9005,10 +9013,6 @@
 /obj/structure/surface/table/reinforced/almayer_B,
 /obj/item/storage/box/flare/chemlight,
 /turf/open/floor/strata/floor3,
-/area/space)
-"MF" = (
-/obj/structure/flora/bush,
-/turf/open/auto_turf/snow/brown_base/layer3_alt,
 /area/space)
 "MH" = (
 /obj/structure/bed/chair/comfy/bench/north,
@@ -9492,12 +9496,6 @@
 	},
 /turf/open/floor/strata/floor3,
 /area/space)
-"OK" = (
-/obj/structure/flora/tree/dead/tree_5{
-	mouse_opacity = 0
-	},
-/turf/open/auto_turf/snow/brown_base/layer3_alt,
-/area/space)
 "OM" = (
 /obj/structure/platform_decoration{
 	dir = 4
@@ -9779,7 +9777,10 @@
 /turf/open/floor/almayer/mono,
 /area/space)
 "PX" = (
-/turf/open/auto_turf/snow/brown_base/layer3_alt,
+/obj/structure/flora/tree/tyrargo/tree_2{
+	mouse_opacity = 0
+	},
+/turf/open/auto_turf/strata_grass/layer1/alt,
 /area/space)
 "PY" = (
 /obj/structure/largecrate/supply/floodlights,
@@ -11874,6 +11875,12 @@
 	pixel_y = -4
 	},
 /turf/open/floor/asteroid,
+/area/space)
+"Yv" = (
+/obj/structure/prop/rock/brown{
+	dir = 4
+	},
+/turf/open/auto_turf/strata_grass/layer1/alt,
 /area/space)
 "Yy" = (
 /obj/structure/platform{
@@ -109450,7 +109457,7 @@ kX
 kX
 kX
 kX
-oM
+hJ
 AB
 AB
 AB
@@ -109752,8 +109759,8 @@ kX
 kX
 kX
 kX
-oM
-oM
+hJ
+hJ
 AB
 AB
 AB
@@ -110054,8 +110061,8 @@ kX
 kX
 kX
 kX
-oM
-oM
+LV
+hJ
 AB
 AB
 AB
@@ -110356,8 +110363,8 @@ kX
 kX
 kX
 kX
-oM
-qa
+hJ
+PX
 AB
 AB
 AB
@@ -110658,8 +110665,8 @@ kX
 kX
 kX
 kX
-oM
-oM
+hJ
+hJ
 AB
 AB
 AB
@@ -110959,9 +110966,9 @@ kX
 kX
 kX
 kX
-Gg
-oM
-oM
+hJ
+hJ
+eb
 AB
 AB
 AB
@@ -111261,8 +111268,8 @@ kX
 kX
 kX
 kX
-BS
-oM
+Yv
+hJ
 AB
 AB
 AB
@@ -111562,9 +111569,9 @@ kX
 kX
 kX
 kX
-uY
-BS
-BS
+vI
+hJ
+hJ
 AB
 AB
 AB
@@ -111862,11 +111869,11 @@ kX
 kX
 kX
 kX
-PX
-PX
-MF
-PX
-BS
+vI
+VP
+Ot
+vI
+hJ
 AB
 AB
 AB
@@ -112163,11 +112170,11 @@ kX
 kX
 kX
 kX
-PX
-PX
-Ih
-PX
-uY
+vI
+vI
+og
+vI
+VP
 AB
 AB
 AB
@@ -112463,13 +112470,13 @@ kX
 kX
 kX
 kX
-MF
-PX
-PX
-uY
-PX
-PX
-uY
+Ot
+vI
+vI
+VP
+vI
+vI
+VP
 AB
 AB
 AB
@@ -112764,13 +112771,13 @@ oM
 oM
 EO
 Qk
-PX
-uY
-PX
-PX
-OK
-PX
-PX
+vI
+VP
+vI
+vI
+lI
+vI
+vI
 AB
 AB
 AB
@@ -113066,12 +113073,12 @@ Gg
 Jk
 NP
 WK
-PX
-PX
-Ih
-PX
-PX
-uY
+vI
+vI
+og
+vI
+vI
+VP
 AB
 AB
 AB
@@ -113368,10 +113375,10 @@ oM
 oM
 NP
 Qk
-oM
-PX
 uY
-uY
+vI
+VP
+VP
 AB
 AB
 AB
@@ -113670,7 +113677,7 @@ oM
 Jk
 NP
 WK
-oM
+uY
 AB
 AB
 AB
