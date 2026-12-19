@@ -1490,15 +1490,23 @@
 
 //CE marines secondary armory boxes
 /obj/item/ammo_box/magazine/unsc/ma5c/shredder/half
+	name = "UNSC magazine box (MA5C x 24, shredder)"
+	desc = "A lighter-than-usual ammo box storing 24 magazines of MA5C ammunition"
 	num_of_magazines = 24
 
 /obj/item/ammo_box/magazine/unsc/ma5k/extended/half
+	name = "UNSC magazine box (MA5K x 24, extended)"
+	desc = "A lighter-than-usual ammo box storing 24 extended magazines of MA5K ammunition"
 	num_of_magazines = 24
 
 /obj/item/ammo_box/magazine/unsc/ma5k/shredder/half
+	name = "UNSC magazine box (MA5K x 30, shredder)"
+	desc = "A lighter-than-usual ammo box storing 30 magazines of MA5K shredder ammunition"
 	num_of_magazines = 30
 
 /obj/item/ammo_box/magazine/unsc/br55/extended/half
+	name = "UNSC magazine box (BR55 x 16, extended)"
+	desc = "A lighter-than-usual ammo box storing 16 magazines of BR55 ammunition"
 	num_of_magazines = 16
 
 /obj/item/ammo_box/magazine/unsc/small

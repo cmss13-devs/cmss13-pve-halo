@@ -289,7 +289,9 @@
 /turf/open/floor/almayer,
 /area/dark_was_the_night/armory)
 "aJ" = (
-/obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door/glass,
+/obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door/glass{
+	name = "\improper elevator blast door"
+	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/armory)
 "aK" = (
@@ -410,7 +412,9 @@
 /obj/structure/machinery/door/firedoor/border_only/almayer{
 	dir = 2
 	},
-/obj/structure/machinery/door/airlock/multi_tile/unsc,
+/obj/structure/machinery/door/airlock/multi_tile/unsc{
+	autoname = 1
+	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/cryo_bay/two)
 "aY" = (
@@ -564,7 +568,9 @@
 /obj/structure/machinery/door/firedoor/border_only/almayer{
 	dir = 2
 	},
-/obj/structure/machinery/door/airlock/multi_tile/unsc,
+/obj/structure/machinery/door/airlock/multi_tile/unsc{
+	autoname = 1
+	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/cryo_bay/one)
 "br" = (
@@ -580,7 +586,7 @@
 	},
 /obj/structure/machinery/door/airlock/unsc/glass{
 	dir = 1;
-	req_one_access_txt = "8"
+	autoname = 1
 	},
 /turf/open/floor/almayer/test_floor4,
 /area/dark_was_the_night/medical)
@@ -608,14 +614,18 @@
 /turf/closed/wall/unsc/reinforced/hull,
 /area/dark_was_the_night/hangar/ventral)
 "bx" = (
-/obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door/glass,
+/obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door/glass{
+	name = "\improper elevator blast door"
+	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/hangar/ventral)
 "by" = (
 /turf/closed/shuttle/elevator/gears,
 /area/dark_was_the_night/hangar/ventral)
 "bz" = (
-/obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door,
+/obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door{
+	name = "\improper elevator blast door"
+	},
 /turf/open/floor/almayer/test_floor4,
 /area/dark_was_the_night/hangar/ventral)
 "bA" = (
@@ -676,9 +686,11 @@
 /area/dark_was_the_night/hangar/ventral)
 "bH" = (
 /obj/structure/machinery/door/firedoor/border_only/almayer,
-/obj/structure/machinery/door/airlock/unsc,
+/obj/structure/machinery/door/airlock/unsc{
+	name = "Aft Briefing Room"
+	},
 /turf/open/floor/almayer/pod_landing_floor,
-/area/dark_was_the_night/upper_hallway)
+/area/dark_was_the_night/briefing)
 "bI" = (
 /obj/structure/machinery/light/small/blue{
 	dir = 8;
@@ -858,7 +870,8 @@
 	dir = 2
 	},
 /obj/structure/machinery/door/airlock/unsc{
-	dir = 1
+	dir = 1;
+	name = "Starboard Armory airlock"
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/upper_hallway)
@@ -1561,6 +1574,12 @@
 	icon_state = "SE-out";
 	pixel_x = 1
 	},
+/obj/structure/machinery/light/double/blue,
+/obj/structure/barricade/handrail{
+	dir = 4;
+	pixel_x = 3;
+	pixel_y = 0
+	},
 /turf/open/floor/almayer/sterile_green_corner/east,
 /area/dark_was_the_night/armory)
 "dI" = (
@@ -1799,7 +1818,12 @@
 	pixel_y = 24;
 	pixel_x = -6;
 	density = 0;
-	name = "\improper Squad Two Optican Military Supply"
+	name = "\improper Fireteam Two Optican Military Supply";
+	req_access = list(8, 40)
+	},
+/obj/structure/sign/safety/two{
+	pixel_x = 17;
+	pixel_y = 28
 	},
 /turf/open/floor/almayer/plate,
 /area/dark_was_the_night/armory)
@@ -2009,7 +2033,7 @@
 	},
 /obj/structure/machinery/door/poddoor/shutters/almayer{
 	dir = 2;
-	id = "ship_armory3";
+	id = "full 12 man squad";
 	name = "\improper Small Arms Storage"
 	},
 /turf/open/floor/almayer/pod_landing_floor,
@@ -2017,7 +2041,7 @@
 "eA" = (
 /obj/structure/machinery/door/poddoor/shutters/almayer{
 	dir = 2;
-	id = "ship_armory3";
+	id = "full 12 man squad";
 	name = "\improper Small Arms Storage"
 	},
 /turf/open/floor/almayer/pod_landing_floor,
@@ -2124,7 +2148,9 @@
 /turf/closed/wall/unsc,
 /area/dark_was_the_night/engineering)
 "eO" = (
-/obj/structure/machinery/door/airlock/multi_tile/unsc,
+/obj/structure/machinery/door/airlock/multi_tile/unsc{
+	name = "Ventral Hangar access"
+	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/dorms)
 "eP" = (
@@ -2169,13 +2195,14 @@
 /turf/open/shuttle/escapepod/floor4,
 /area/dark_was_the_night/cryo_bay/one)
 "eW" = (
-/obj/structure/machinery/door/airlock/multi_tile/unsc{
-	dir = 2
-	},
 /obj/effect/decal/unsc/hangar{
 	dir = 8;
 	pixel_x = 0;
 	pixel_y = 0
+	},
+/obj/structure/machinery/door/airlock/multi_tile/unsc{
+	dir = 2;
+	name = "Ventral Hangar access"
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/armory)
@@ -2439,7 +2466,9 @@
 /turf/open/floor/almayer/mono,
 /area/dark_was_the_night/dorms)
 "fE" = (
-/obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door/glass/prop,
+/obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door/glass/prop{
+	name = "\improper elevator blast door"
+	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/dorms)
 "fF" = (
@@ -2467,7 +2496,7 @@
 "fH" = (
 /obj/structure/machinery/door/poddoor/shutters/almayer{
 	dir = 8;
-	id = "ship_armory3";
+	id = "full 12 man squad";
 	name = "\improper Small Arms Storage"
 	},
 /turf/open/floor/almayer/pod_landing_floor,
@@ -2536,6 +2565,12 @@
 	icon_state = "cargo_arrow"
 	},
 /turf/open/floor/almayer/edge,
+/area/dark_was_the_night/dorms)
+"fS" = (
+/obj/structure/platform{
+	dir = 8
+	},
+/turf/open/shuttle/escapepod/north,
 /area/dark_was_the_night/dorms)
 "fT" = (
 /obj/structure/phone_base{
@@ -2799,6 +2834,15 @@
 "gw" = (
 /turf/open/floor/almayer/edge/smooth/corner/west,
 /area/dark_was_the_night/upper_hallway)
+"gx" = (
+/obj/structure/platform{
+	dir = 8
+	},
+/obj/structure/machinery/camera/autoname/golden_arrow{
+	dir = 8
+	},
+/turf/open/shuttle/escapepod/north,
+/area/dark_was_the_night/dorms)
 "gy" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -2806,7 +2850,6 @@
 /turf/open/floor/almayer/edge/smooth/east,
 /area/dark_was_the_night/upper_hallway)
 "gz" = (
-/obj/effect/decal/unsc/cryo/a,
 /obj/effect/decal/unsc/cryo/a{
 	dir = 1
 	},
@@ -2854,22 +2897,25 @@
 /turf/open/floor/almayer,
 /area/dark_was_the_night/armory)
 "gE" = (
-/obj/structure/machinery/door/airlock/multi_tile/unsc/prop,
-/turf/closed/wall/unsc/reinforced/hull,
+/obj/structure/machinery/door/airlock/multi_tile/unsc/prop{
+	autoname = 1
+	},
+/turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/armory)
 "gF" = (
 /obj/structure/machinery/door/firedoor/border_only/almayer{
 	dir = 2
 	},
 /obj/structure/machinery/door/airlock/unsc{
-	dir = 1;
-	req_one_access_txt = "8"
+	dir = 2;
+	autoname = 1
 	},
 /turf/open/floor/almayer/test_floor4,
 /area/dark_was_the_night/office/medical)
 "gG" = (
 /obj/structure/machinery/door/airlock/unsc/glass{
-	dir = 1
+	dir = 1;
+	autoname = 1
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/dorms)
@@ -2889,21 +2935,6 @@
 	},
 /turf/closed/wall/unsc/reinforced/hull,
 /area/dark_was_the_night/hangar/ventral)
-"gJ" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "cargo_arrow";
-	color = "#E10600";
-	dir = 1
-	},
-/obj/structure/machinery/door_control/brbutton{
-	pixel_y = 20;
-	id = "ship_armory3";
-	name = "secondary armory shutters control";
-	req_one_access_txt = "19;12";
-	pixel_x = 0
-	},
-/turf/open/space/basic,
-/area/dark_was_the_night)
 "gK" = (
 /obj/structure/prop/almayer/whiteboard{
 	pixel_x = 9;
@@ -3592,14 +3623,10 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/dark_was_the_night/cryo_bay/one)
-"il" = (
-/obj/item/weapon/gun/pistol/halo/m6c/socom/unloaded,
-/turf/closed/wall/unsc/reinforced/hull,
-/area/dark_was_the_night/armory)
 "im" = (
 /obj/structure/machinery/door/poddoor/shutters/almayer{
 	dir = 2;
-	id = "ship_armory3";
+	id = "full 12 man squad";
 	name = "\improper General Equipment"
 	},
 /turf/open/floor/almayer/pod_landing_floor,
@@ -3608,6 +3635,49 @@
 /obj/structure/machinery/prop/almayer/CICmap/table/horizontal/segment/one,
 /turf/open/floor/almayer/mono,
 /area/dark_was_the_night/briefing)
+"io" = (
+/obj/structure/bed/roller/hospital_empty/bigrollerempty2,
+/obj/structure/barricade/handrail{
+	dir = 4;
+	pixel_x = 4;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/sterile_green_side/east,
+/area/dark_was_the_night/armory)
+"ip" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	color = "#E10600";
+	dir = 1
+	},
+/obj/structure/machinery/door_control/brbutton{
+	pixel_y = 20;
+	id = "full 12 man squad";
+	name = "full-squad spare equipment shutters control";
+	req_one_access_txt = "19;12";
+	pixel_x = 0
+	},
+/turf/open/space/basic,
+/area/dark_was_the_night)
+"iq" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	color = "#E10600";
+	dir = 1
+	},
+/obj/structure/machinery/door_control/brbutton{
+	pixel_y = 20;
+	id = "ship_armory3";
+	name = "special-issue armory shutters control";
+	req_one_access_txt = "19;12";
+	pixel_x = 0
+	},
+/obj/item/weapon/gun/smg/halo/m7/socom/folded_up/unloaded{
+	pixel_x = 0;
+	pixel_y = -12
+	},
+/turf/open/space/basic,
+/area/dark_was_the_night)
 "ir" = (
 /obj/item/reagent_container/food/condiment/peppermill{
 	pixel_x = -2;
@@ -3616,6 +3686,12 @@
 /obj/structure/surface/table/reinforced/prison,
 /turf/open/floor/almayer,
 /area/dark_was_the_night/canteen)
+"is" = (
+/obj/structure/platform{
+	dir = 4
+	},
+/turf/open/shuttle/escapepod,
+/area/dark_was_the_night/armory)
 "it" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "cargo_arrow"
@@ -3625,15 +3701,116 @@
 	},
 /turf/open/floor/almayer/edge,
 /area/dark_was_the_night/cargo_shuttle/ventral/elevator/lower)
+"iu" = (
+/obj/structure/platform{
+	dir = 4
+	},
+/obj/structure/machinery/camera/autoname/golden_arrow{
+	dir = 4
+	},
+/turf/open/shuttle/escapepod,
+/area/dark_was_the_night/armory)
+"iv" = (
+/obj/structure/platform{
+	dir = 8
+	},
+/turf/open/shuttle/escapepod/north,
+/area/dark_was_the_night/briefing)
+"iw" = (
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	dir = 2;
+	id = "second_rto";
+	name = "\improper General Equipment"
+	},
+/turf/open/floor/almayer/pod_landing_floor,
+/area/dark_was_the_night/armory)
+"ix" = (
+/obj/structure/closet/secure_closet/halo/job_locker/weapons_spec/ft1{
+	name = "Fireteam Two Weapons Specialist locker"
+	},
+/turf/open/floor/almayer/plating_striped,
+/area/dark_was_the_night/armory)
 "iy" = (
 /turf/open/floor/almayer/plating/northeast,
 /area/dark_was_the_night/engineering)
+"iz" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	color = "#E10600";
+	dir = 1
+	},
+/obj/structure/machinery/door_control/brbutton{
+	pixel_y = 20;
+	id = "second_rto";
+	name = "secondary RTO locker shutters control";
+	req_one_access_txt = "19;12";
+	pixel_x = 0
+	},
+/turf/open/space/basic,
+/area/dark_was_the_night)
 "iA" = (
 /obj/structure/platform{
 	dir = 8
 	},
 /turf/open/shuttle/escapepod/north,
 /area/dark_was_the_night/upper_hallway)
+"iB" = (
+/obj/structure/platform{
+	dir = 8
+	},
+/obj/structure/machinery/light/double/blue{
+	light_color = "#dae2ff";
+	dir = 4
+	},
+/turf/open/shuttle/escapepod/north,
+/area/dark_was_the_night/briefing)
+"iC" = (
+/obj/structure/machinery/door/firedoor/border_only/almayer{
+	dir = 2
+	},
+/obj/structure/machinery/door/airlock/unsc{
+	dir = 2;
+	autoname = 1
+	},
+/turf/open/floor/strata/white_cyan2/west,
+/area/dark_was_the_night/bathroom)
+"iD" = (
+/obj/structure/machinery/door/airlock/unsc{
+	autoname = 1
+	},
+/turf/open/floor/almayer/pod_landing_floor,
+/area/dark_was_the_night/engineering)
+"iE" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/door/airlock/multi_tile/unsc/prop{
+	dir = 1;
+	name = "Evacuation Access airlock"
+	},
+/turf/open/floor/almayer,
+/area/dark_was_the_night/upper_hallway)
+"iF" = (
+/obj/structure/machinery/door/firedoor/border_only/almayer,
+/obj/structure/machinery/door/airlock/multi_tile/unsc{
+	dir = 2;
+	autoname = 1
+	},
+/turf/open/floor/almayer/pod_landing_floor,
+/area/dark_was_the_night/cryo_hall)
+"iG" = (
+/obj/structure/machinery/door/firedoor/border_only/almayer,
+/obj/structure/machinery/door/airlock/unsc/prop{
+	name = "Fore Briefing Room"
+	},
+/turf/open/floor/almayer/pod_landing_floor,
+/area/dark_was_the_night/upper_hallway)
+"iH" = (
+/obj/structure/platform{
+	dir = 4
+	},
+/turf/open/shuttle/escapepod,
+/area/dark_was_the_night/canteen)
 "iI" = (
 /turf/open/floor/almayer,
 /area/dark_was_the_night/hangar/ventral)
@@ -3647,7 +3824,8 @@
 /area/dark_was_the_night/hangar/ventral)
 "iM" = (
 /obj/structure/machinery/door/airlock/unsc/glass/prop{
-	dir = 1
+	dir = 1;
+	autoname = 1
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/dorms)
@@ -4085,7 +4263,9 @@
 /turf/open/floor/almayer,
 /area/dark_was_the_night/canteen)
 "lx" = (
-/obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door/prop,
+/obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door/prop{
+	autoname = 1
+	},
 /turf/open/floor/almayer/plating/northeast,
 /area/dark_was_the_night/engineering)
 "lB" = (
@@ -4357,7 +4537,8 @@
 "mU" = (
 /obj/structure/machinery/door/firedoor/border_only/almayer,
 /obj/structure/machinery/door/airlock/multi_tile/unsc/prop{
-	dir = 1
+	dir = 1;
+	name = "Evacuation Access airlock"
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/cryo_hall)
@@ -4471,7 +4652,8 @@
 "nz" = (
 /obj/structure/machinery/door/firedoor/border_only/almayer,
 /obj/structure/machinery/door/airlock/multi_tile/unsc{
-	dir = 2
+	dir = 2;
+	name = "Evacuation Access airlock"
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/cryo_hall)
@@ -4534,8 +4716,7 @@
 /area/dark_was_the_night/hangar/ventral)
 "nJ" = (
 /obj/structure/closet/secure_closet/halo/job_locker/weapons_spec/ft1{
-	name = "Weapons Specialist locker";
-	req_access = list(13)
+	name = "Fireteam One Weapons Specialist locker"
 	},
 /turf/open/floor/almayer/plating_striped,
 /area/dark_was_the_night/armory)
@@ -4778,7 +4959,8 @@
 /area/dark_was_the_night/cryo_bay/two)
 "oW" = (
 /obj/structure/machinery/door/airlock/multi_tile/unsc{
-	dir = 2
+	dir = 2;
+	autoname = 1
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/dorms)
@@ -5194,9 +5376,6 @@
 	},
 /turf/open/floor/almayer/plating,
 /area/dark_was_the_night/medical)
-"qW" = (
-/turf/open/floor/almayer/pod_landing_floor,
-/area/dark_was_the_night/upper_hallway)
 "qY" = (
 /turf/open/floor/almayer/plate,
 /area/dark_was_the_night/hangar/ventral)
@@ -5478,11 +5657,16 @@
 	pixel_y = 24;
 	pixel_x = -6;
 	density = 0;
-	name = "\improper Squad Two Optican Military Supply"
+	name = "\improper Fireteam One Optican Military Supply";
+	req_access = list(8, 39)
 	},
 /obj/effect/decal/warning_stripes{
 	icon_state = "E";
 	pixel_x = 1
+	},
+/obj/structure/sign/safety/one{
+	pixel_x = 17;
+	pixel_y = 28
 	},
 /turf/open/floor/almayer/plate,
 /area/dark_was_the_night/armory)
@@ -6244,13 +6428,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/dark_was_the_night/hangar/ventral)
-"wy" = (
-/obj/structure/machinery/door/firedoor/border_only/almayer,
-/obj/structure/machinery/door/airlock/multi_tile/unsc{
-	dir = 2
-	},
-/turf/open/floor/almayer/pod_landing_floor,
-/area/dark_was_the_night/upper_hallway)
 "wA" = (
 /obj/structure/bed/chair/comfy/bench/south/east,
 /turf/open/floor/almayer/edge/smooth/west,
@@ -6533,14 +6710,19 @@
 	name = "Armory Blastdoor";
 	id = "ship_armory"
 	},
+/obj/structure/machinery/door/poddoor/two_tile/four_tile/vertical/halo{
+	name = "Armory Blastdoor";
+	id = "ship_armory"
+	},
 /turf/open/floor/almayer/pod_landing_floor,
-/area/dark_was_the_night/upper_hallway)
+/area/dark_was_the_night/armory)
 "yl" = (
 /obj/structure/machinery/door/firedoor/border_only/almayer{
 	dir = 2
 	},
 /obj/structure/machinery/door/airlock/unsc/glass{
-	dir = 1
+	dir = 1;
+	autoname = 1
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/dorms)
@@ -6948,7 +7130,7 @@
 /area/dark_was_the_night/hangar/ventral)
 "Ad" = (
 /obj/structure/machinery/door/airlock/multi_tile/unsc/blast_door/glass/prop{
-	name = "\improper blast door"
+	name = "\improper elevator blast door"
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/hangar/ventral)
@@ -7123,10 +7305,11 @@
 /area/dark_was_the_night/cryo_hall)
 "AK" = (
 /obj/structure/machinery/door/airlock/multi_tile/unsc{
-	dir = 2
+	dir = 2;
+	autoname = 1
 	},
 /turf/open/floor/almayer/pod_landing_floor,
-/area/dark_was_the_night/upper_hallway)
+/area/dark_was_the_night/medical)
 "AL" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "NW-out";
@@ -7377,7 +7560,8 @@
 	},
 /obj/structure/pipes/standard/simple/hidden/supply,
 /obj/structure/machinery/door/airlock/unsc{
-	dir = 2
+	dir = 2;
+	autoname = 1
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/engineering)
@@ -7493,24 +7677,26 @@
 /turf/open/shuttle/escapepod/floor4,
 /area/dark_was_the_night/dorms)
 "Dp" = (
-/obj/structure/machinery/door/airlock/unsc{
-	dir = 1
-	},
 /obj/structure/machinery/door/poddoor/shutters/almayer{
 	dir = 2;
 	id = "kitchen";
 	name = "\improper Kitchen"
+	},
+/obj/structure/machinery/door/airlock/unsc{
+	dir = 2;
+	autoname = 1
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/kitchen)
 "Ds" = (
-/obj/structure/machinery/door/airlock/unsc{
-	dir = 1
-	},
 /obj/structure/machinery/door/poddoor/shutters/almayer{
 	dir = 2;
 	id = "kitchen";
 	name = "\improper Kitchen"
+	},
+/obj/structure/machinery/door/airlock/unsc{
+	dir = 2;
+	autoname = 1
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/kitchen/freezer)
@@ -7651,7 +7837,9 @@
 /obj/structure/machinery/door/firedoor/border_only/almayer{
 	dir = 2
 	},
-/obj/structure/machinery/door/airlock/multi_tile/unsc/prop,
+/obj/structure/machinery/door/airlock/multi_tile/unsc/prop{
+	autoname = 1
+	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/cryo_bay/one)
 "Ef" = (
@@ -8675,7 +8863,7 @@
 	pixel_y = -32
 	},
 /turf/open/floor/almayer/pod_landing_floor,
-/area/dark_was_the_night/upper_hallway)
+/area/dark_was_the_night/medical)
 "JX" = (
 /obj/structure/prop/unsc_crate/big,
 /turf/open/floor/almayer/plate,
@@ -9035,9 +9223,11 @@
 /area/dark_was_the_night/armory)
 "LR" = (
 /obj/structure/machinery/door/firedoor/border_only/almayer,
-/obj/structure/machinery/door/airlock/unsc,
+/obj/structure/machinery/door/airlock/unsc{
+	autoname = 1
+	},
 /turf/open/floor/almayer/pod_landing_floor,
-/area/dark_was_the_night/dorms)
+/area/dark_was_the_night/bathroom)
 "LY" = (
 /obj/structure/machinery/light/double/blue{
 	light_color = "#dae2ff";
@@ -9179,7 +9369,8 @@
 "MJ" = (
 /obj/structure/machinery/door/firedoor/border_only/almayer,
 /obj/structure/machinery/door/airlock/multi_tile/unsc{
-	dir = 2
+	dir = 2;
+	autoname = 1
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/canteen)
@@ -9279,9 +9470,6 @@
 /obj/structure/bed/chair/comfy/bench/mid/east,
 /turf/open/floor/almayer/edge/smooth/west,
 /area/dark_was_the_night/canteen)
-"Nv" = (
-/turf/closed/wall/unsc,
-/area/space)
 "Nx" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -10192,7 +10380,7 @@
 	pixel_y = 1
 	},
 /turf/open/floor/almayer/pod_landing_floor,
-/area/dark_was_the_night/upper_hallway)
+/area/dark_was_the_night/armory)
 "Sq" = (
 /turf/closed/wall/unsc/reinforced/hull,
 /area/dark_was_the_night/hangar/ventral)
@@ -10222,7 +10410,7 @@
 	},
 /obj/structure/machinery/door/airlock/unsc/glass{
 	dir = 1;
-	req_one_access_txt = "8"
+	autoname = 1
 	},
 /turf/open/floor/almayer/test_floor4,
 /area/dark_was_the_night/office/medical)
@@ -10311,9 +10499,11 @@
 /turf/open/floor/almayer/edge/smooth/northwest,
 /area/dark_was_the_night/hangar/ventral)
 "SL" = (
-/obj/structure/machinery/door/airlock/unsc,
+/obj/structure/machinery/door/airlock/unsc{
+	name = "Pilots Quarters"
+	},
 /turf/open/floor/almayer/pod_landing_floor,
-/area/dark_was_the_night/upper_hallway)
+/area/dark_was_the_night/dorms)
 "SM" = (
 /turf/closed/wall/unsc,
 /area/dark_was_the_night/bathroom)
@@ -10447,7 +10637,8 @@
 "Tz" = (
 /obj/structure/machinery/door/firedoor/border_only/almayer,
 /obj/structure/machinery/door/airlock/multi_tile/unsc/prop{
-	dir = 1
+	dir = 1;
+	name = "Starboard Armory airlock"
 	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/upper_hallway)
@@ -11084,7 +11275,9 @@
 /obj/structure/machinery/door/firedoor/border_only/almayer{
 	dir = 2
 	},
-/obj/structure/machinery/door/airlock/multi_tile/unsc/prop,
+/obj/structure/machinery/door/airlock/multi_tile/unsc/prop{
+	autoname = 1
+	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/cryo_bay/two)
 "Xc" = (
@@ -11451,7 +11644,9 @@
 /area/dark_was_the_night/kitchen/freezer)
 "Za" = (
 /obj/structure/machinery/door/firedoor/border_only/almayer,
-/obj/structure/machinery/door/airlock/unsc,
+/obj/structure/machinery/door/airlock/unsc{
+	autoname = 1
+	},
 /turf/open/floor/almayer/test_floor4,
 /area/dark_was_the_night/medical)
 "Zc" = (
@@ -11612,9 +11807,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -11734,9 +11929,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -11856,9 +12051,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -11978,9 +12173,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -12100,9 +12295,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -12222,9 +12417,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -12344,9 +12539,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -12466,9 +12661,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -12503,10 +12698,10 @@ ay
 hh
 dB
 dB
-Ii
-Ii
-Ii
-Ii
+dB
+dB
+dB
+dB
 dB
 dB
 nb
@@ -12588,9 +12783,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -12710,9 +12905,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -12832,9 +13027,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -12954,9 +13149,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -13076,9 +13271,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -13198,9 +13393,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -13283,7 +13478,7 @@ DR
 RD
 Tc
 ID
-ID
+ip
 ID
 ID
 ID
@@ -13320,9 +13515,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -13442,9 +13637,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -13527,7 +13722,7 @@ DR
 DR
 Tc
 ID
-ID
+iq
 ID
 ID
 ID
@@ -13564,9 +13759,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -13686,9 +13881,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -13808,9 +14003,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -13930,9 +14125,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -13959,12 +14154,12 @@ ID
 ID
 dB
 xC
-mU
+iF
 dB
 Ii
 dB
 xC
-nz
+iF
 dB
 ID
 ID
@@ -14016,7 +14211,7 @@ eX
 Tc
 ei
 jc
-bB
+io
 dH
 Tc
 Tc
@@ -14052,9 +14247,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -14174,9 +14369,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -14243,7 +14438,7 @@ ID
 ID
 ID
 Tc
-nJ
+ix
 im
 mk
 nH
@@ -14296,9 +14491,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -14379,7 +14574,7 @@ Tc
 fk
 nH
 eK
-il
+Tc
 ek
 dY
 Fr
@@ -14418,9 +14613,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -14485,10 +14680,10 @@ ID
 ID
 ID
 ID
-ID
+iz
 Tc
 uE
-im
+iw
 qj
 gq
 tw
@@ -14540,9 +14735,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ox
@@ -14597,7 +14792,7 @@ If
 If
 qJ
 qJ
-ID
+vI
 ID
 ID
 ID
@@ -14662,9 +14857,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ox
@@ -14719,6 +14914,7 @@ DI
 ik
 Ee
 iQ
+vI
 ID
 ID
 ID
@@ -14730,8 +14926,7 @@ ID
 ID
 ID
 ID
-gJ
-ID
+vI
 gE
 gz
 nH
@@ -14784,9 +14979,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ox
@@ -14841,6 +15036,7 @@ do
 Vg
 Jr
 iQ
+vI
 ID
 ID
 ID
@@ -14852,9 +15048,8 @@ ID
 ID
 ID
 ID
-ID
-ID
-Tc
+vI
+CR
 mk
 DR
 nH
@@ -14906,9 +15101,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ox
@@ -14963,6 +15158,7 @@ gR
 RJ
 qJ
 FF
+vI
 ID
 ID
 ID
@@ -14970,12 +15166,11 @@ ID
 ID
 ID
 ID
-ID
-uQ
-uQ
-uQ
-uQ
-uQ
+ZC
+ZC
+ZC
+ZC
+ZC
 ZC
 gB
 fA
@@ -15028,9 +15223,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ox
@@ -15085,11 +15280,11 @@ eV
 se
 qJ
 FF
+vI
 ID
 ID
 ID
-ID
-uQ
+ZC
 ZC
 ZC
 ZC
@@ -15150,9 +15345,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ox
@@ -15207,11 +15402,11 @@ Go
 Go
 qJ
 FF
+vI
 ID
 ID
 ID
-ID
-uQ
+ZC
 tZ
 uT
 JS
@@ -15272,9 +15467,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ox
@@ -15329,11 +15524,11 @@ do
 Vg
 Ee
 iQ
+vI
 ID
 ID
 ID
-ID
-uQ
+ZC
 sh
 QH
 JS
@@ -15394,9 +15589,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ox
@@ -15451,11 +15646,11 @@ mn
 ik
 Jr
 iQ
+vI
 ID
 ID
 ID
-ID
-uQ
+ZC
 tZ
 QH
 JS
@@ -15516,9 +15711,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ox
@@ -15573,11 +15768,11 @@ ym
 ym
 qJ
 qJ
+vI
 ID
 ID
 ID
-ID
-uQ
+ZC
 uQ
 QH
 ZC
@@ -15638,9 +15833,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -15699,7 +15894,7 @@ ID
 ID
 ID
 ID
-uQ
+ZC
 hn
 QH
 ZC
@@ -15760,9 +15955,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -15882,9 +16077,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -16004,9 +16199,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -16021,9 +16213,12 @@ ID
 ID
 ID
 ID
-Ii
-Ii
-Ii
+ID
+ID
+ID
+dB
+dB
+dB
 Ii
 Ii
 AJ
@@ -16033,12 +16228,12 @@ AJ
 AJ
 Ii
 xC
-nz
+iF
 dB
 dB
 dB
 rX
-nz
+iF
 yV
 ur
 hA
@@ -16126,9 +16321,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -16143,7 +16335,10 @@ ID
 ID
 ID
 ID
-Ii
+ID
+ID
+ID
+dB
 Hr
 ju
 wh
@@ -16178,15 +16373,15 @@ ID
 be
 aW
 ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
 ZC
 uQ
 uQ
@@ -16248,9 +16443,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -16265,7 +16457,10 @@ ID
 ID
 ID
 ID
-Ii
+ID
+ID
+ID
+dB
 Hr
 bN
 RL
@@ -16300,14 +16495,14 @@ ID
 bf
 aZ
 ID
-yu
-yu
-yu
-yu
-yu
-yu
-yu
-yu
+YN
+YN
+YN
+YN
+YN
+YN
+YN
+YN
 ZC
 ZV
 TP
@@ -16370,9 +16565,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -16387,9 +16579,12 @@ ID
 ID
 ID
 ID
-cQ
-cQ
-cQ
+ID
+ID
+ID
+yV
+yV
+yV
 cQ
 cQ
 cQ
@@ -16492,9 +16687,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -16509,7 +16701,10 @@ ID
 ID
 ID
 ID
-cQ
+ID
+ID
+ID
+yV
 cQ
 cQ
 cQ
@@ -16614,9 +16809,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -16631,7 +16823,10 @@ ID
 ID
 ID
 ID
-cQ
+ID
+ID
+ID
+yV
 cQ
 WC
 Vy
@@ -16736,9 +16931,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -16753,7 +16945,10 @@ ID
 ID
 ID
 ID
-cQ
+ID
+ID
+ID
+yV
 yV
 RY
 fQ
@@ -16858,9 +17053,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -16875,7 +17067,10 @@ ID
 ID
 ID
 ID
-cQ
+ID
+ID
+ID
+yV
 Mr
 pI
 fQ
@@ -16980,9 +17175,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -16997,7 +17189,10 @@ ID
 ID
 ID
 ID
-cQ
+ID
+ID
+ID
+yV
 rH
 cL
 fQ
@@ -17102,9 +17297,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -17119,7 +17311,10 @@ ID
 ID
 ID
 ID
-cQ
+ID
+ID
+ID
+yV
 rH
 cL
 iP
@@ -17224,9 +17419,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -17241,7 +17433,10 @@ ID
 ID
 ID
 ID
-cQ
+ID
+ID
+ID
+yV
 rH
 cL
 fQ
@@ -17276,13 +17471,13 @@ ID
 ID
 ID
 ID
-yu
-yu
-yu
-yu
-yu
-yu
-yu
+YN
+YN
+YN
+YN
+YN
+YN
+YN
 fO
 Tj
 zH
@@ -17346,9 +17541,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -17363,7 +17555,10 @@ ID
 ID
 ID
 ID
-cQ
+ID
+ID
+ID
+yV
 rH
 mh
 fQ
@@ -17400,11 +17595,11 @@ ID
 ID
 ID
 eN
-eN
+QX
 JR
 Qj
 FK
-eN
+QX
 Lg
 BX
 hd
@@ -17468,9 +17663,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -17485,7 +17677,10 @@ ID
 ID
 ID
 ID
-cQ
+ID
+ID
+ID
+yV
 yV
 TM
 iP
@@ -17522,11 +17717,11 @@ ID
 ID
 ID
 eN
-eN
+QX
 Jp
 Bm
 aw
-eN
+QX
 hd
 jE
 hd
@@ -17590,9 +17785,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -17607,7 +17799,10 @@ ID
 ID
 ID
 ID
-cQ
+ID
+ID
+ID
+yV
 cQ
 lw
 Vy
@@ -17633,22 +17828,22 @@ Xi
 Xi
 Xi
 mL
-mL
-mL
-mL
+UL
+UL
+UL
 UL
 mL
-ID
-ID
-ID
-ID
-ID
-eN
-eN
+vI
+vI
+vI
+vI
+vI
+QX
+QX
 to
 Bm
 Bm
-eN
+QX
 uQ
 lr
 Tf
@@ -17712,24 +17907,24 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-cQ
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+yV
 cQ
 cQ
 cQ
@@ -17766,11 +17961,11 @@ ID
 ID
 ID
 eN
-eN
+QX
 hw
 aU
 oM
-eN
+QX
 uQ
 uQ
 uQ
@@ -17847,31 +18042,31 @@ KJ
 vz
 KJ
 kY
-kY
-kY
-KJ
-KJ
-KJ
-kY
-kY
-kY
-kY
-kY
-kY
-nT
-wy
-kY
-kY
-kY
-kY
-kY
-kY
-nT
-wy
-kY
-kY
 Rp
-Rp
+kY
+KJ
+KJ
+iH
+cQ
+cQ
+cQ
+cQ
+cQ
+cQ
+mF
+MJ
+cQ
+cQ
+cQ
+cQ
+cQ
+cQ
+mF
+MJ
+cQ
+cQ
+yV
+yV
 Rp
 KJ
 vz
@@ -17887,40 +18082,40 @@ kY
 kY
 kY
 kY
-kY
-kY
-kY
-SL
-kY
-kY
-kY
-kY
-kY
-kY
+eN
+eN
+eN
+iD
+eN
+eN
+uQ
+uQ
+uQ
+uQ
 JW
 AK
-kY
-kY
-kY
-kY
-kY
-KJ
-vz
-KJ
-Rp
-Rp
-Rp
-qW
-qW
+uQ
+uQ
+uQ
+uQ
+uQ
+is
+iu
+is
+Tc
+Tc
+Tc
+CR
+CR
 Sp
 yh
-Rp
-Rp
-Rp
-KJ
-vz
-KJ
-kY
+Tc
+Tc
+Tc
+is
+iu
+is
+tw
 kY
 kY
 KJ
@@ -18335,7 +18530,7 @@ iA
 Si
 iA
 kY
-kY
+Rp
 kY
 nT
 Tz
@@ -18347,7 +18542,7 @@ iA
 kY
 kY
 kY
-ZU
+iG
 kY
 kY
 kY
@@ -18384,36 +18579,36 @@ Gs
 Gs
 Ef
 oW
-kY
-iA
-He
-iA
-kY
-kY
-kY
-kY
+jw
+iv
+iB
+iv
+jw
+jw
+jw
+jw
 bH
-kY
-kY
-kY
-kY
-kY
-kY
-iA
-iA
-iA
-kY
-kY
-kY
-iA
-Si
-iA
-kY
+jw
+jw
+jw
+jw
+jw
+jw
+iv
+iv
+iv
+jw
+jw
+jw
+fS
+gx
+fS
+Gs
 SL
-kY
-iA
-Si
-iA
+Gs
+fS
+gx
+fS
 kY
 kY
 kY
@@ -18444,39 +18639,39 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
 kY
 XG
 Ng
@@ -18566,9 +18761,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -18599,6 +18791,9 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 as
 Kv
@@ -18688,9 +18883,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -18721,6 +18913,9 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 qb
 jh
@@ -18810,9 +19005,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -18843,6 +19035,9 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 BU
 II
@@ -18932,9 +19127,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -18965,6 +19157,9 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 Ew
 iS
@@ -19054,9 +19249,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -19087,6 +19279,9 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 pN
 Aa
@@ -19176,9 +19371,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -19209,6 +19401,9 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 qb
 xx
@@ -19298,9 +19493,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -19331,6 +19523,9 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 Aa
 iS
@@ -19420,9 +19615,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -19453,6 +19645,9 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 IA
 Aa
 Aa
@@ -19542,9 +19737,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -19575,6 +19767,9 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 JQ
 Aa
 XW
@@ -19664,9 +19859,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -19697,6 +19889,9 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 qb
 jh
@@ -19727,22 +19922,22 @@ up
 Ag
 Gs
 ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
 vI
 CQ
 CQ
@@ -19786,9 +19981,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -19819,22 +20011,25 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 Aa
 lm
 Cx
-Gs
-Gs
-Gs
-Gs
-Gs
-Gs
-Gs
-Gs
-Gs
-Gs
-Gs
-Gs
+CQ
+CQ
+CQ
+CQ
+CQ
+CQ
+CQ
+CQ
+CQ
+CQ
+CQ
+CQ
 CQ
 CQ
 CQ
@@ -19849,7 +20044,7 @@ Gs
 Gs
 Gs
 ID
-ID
+vI
 ID
 ID
 ID
@@ -19908,9 +20103,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -19941,11 +20133,14 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 ci
 rG
 lm
 WN
-ID
+vI
 ID
 ID
 ID
@@ -19971,7 +20166,7 @@ Yf
 Yf
 Yf
 SM
-SM
+OQ
 ID
 ID
 ID
@@ -20030,9 +20225,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -20063,11 +20255,14 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 BU
 MM
 WN
-ID
+vI
 ID
 ID
 ID
@@ -20093,7 +20288,7 @@ SM
 af
 qc
 jR
-SM
+OQ
 ID
 ID
 ID
@@ -20152,9 +20347,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -20185,11 +20377,14 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 kY
 qb
 jh
 ID
-ID
+vI
 ID
 ID
 ID
@@ -20209,13 +20404,13 @@ tu
 jm
 XB
 ev
-jm
+iC
 XB
 SM
 Bt
 Ne
 jR
-SM
+OQ
 ID
 ID
 ID
@@ -20274,9 +20469,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -20307,11 +20499,14 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 By
 Aa
 lm
 Ct
-ID
+vI
 ID
 ID
 ID
@@ -20337,7 +20532,7 @@ SM
 af
 qc
 jR
-SM
+OQ
 ID
 ID
 ID
@@ -20396,9 +20591,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -20429,11 +20621,14 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 GU
 Aa
 YM
 Ct
-ID
+vI
 ID
 ID
 ID
@@ -20459,7 +20654,7 @@ sw
 sw
 sw
 SM
-SM
+OQ
 ID
 ID
 ID
@@ -20518,9 +20713,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -20551,12 +20743,15 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 By
 Aa
 lm
 Ct
-ID
-ID
+vI
+vI
 ID
 ID
 ID
@@ -20574,14 +20769,14 @@ SM
 SM
 SM
 SM
-SM
-SM
-SM
-SM
-SM
-SM
-SM
-SM
+OQ
+OQ
+OQ
+OQ
+OQ
+OQ
+OQ
+OQ
 ID
 ID
 ID
@@ -20640,9 +20835,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -20671,24 +20866,24 @@ ID
 ID
 ID
 kY
-kY
-kY
+Rp
+Rp
 kY
 Aa
-Bs
+iE
 kY
 kY
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
-ID
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
 vI
 vI
 vI
@@ -20762,9 +20957,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -20792,7 +20984,10 @@ ID
 ID
 ID
 ID
-kY
+ID
+ID
+ID
+Rp
 kY
 kY
 bX
@@ -20884,9 +21079,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -20914,7 +21106,10 @@ ID
 ID
 ID
 ID
-kY
+ID
+ID
+ID
+Rp
 Fi
 qU
 Ib
@@ -21006,9 +21201,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -21036,7 +21228,10 @@ ID
 ID
 ID
 ID
-kY
+ID
+ID
+ID
+Rp
 Fi
 Yw
 DD
@@ -21128,9 +21323,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -21158,7 +21350,10 @@ ID
 ID
 ID
 ID
-kY
+ID
+ID
+ID
+Rp
 kY
 kY
 ZF
@@ -21250,9 +21445,6 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
 ID
 ID
 ID
@@ -21282,13 +21474,16 @@ ID
 ID
 ID
 ID
+ID
+ID
+vI
 Rp
 kY
 rf
 Aa
 kY
-kY
-kY
+Rp
+Rp
 Rp
 Rp
 Rp
@@ -21372,9 +21567,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -21405,11 +21600,11 @@ ID
 ID
 ID
 kY
-kY
-kY
-kY
-kY
-kY
+Rp
+Rp
+Rp
+Rp
+Rp
 ID
 ID
 ID
@@ -21494,9 +21689,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -21616,9 +21811,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -21738,9 +21933,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -21860,9 +22055,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -21982,9 +22177,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -22104,9 +22299,9 @@ Lc
 Lc
 Lc
 Lc
-Nv
-Nv
-Nv
+ID
+ID
+ID
 ID
 ID
 ID
@@ -24166,7 +24361,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 iI
@@ -24288,7 +24483,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 dp
 uv
 iI
@@ -24410,7 +24605,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 dp
 uv
 iI
@@ -24532,7 +24727,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 AW
 uv
 iI
@@ -24654,7 +24849,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 AW
 uv
 dA
@@ -24776,7 +24971,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 AW
 uv
 iI
@@ -24898,7 +25093,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 AW
 uv
 iI
@@ -25020,7 +25215,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 AW
 uv
 iI
@@ -25142,7 +25337,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 AW
 uv
 iI
@@ -25264,7 +25459,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 AW
 uv
 iI
@@ -25386,7 +25581,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 AW
 uv
 iI
@@ -25508,7 +25703,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 AW
 uv
 iI
@@ -25630,7 +25825,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 MA
@@ -25752,7 +25947,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 cv
@@ -25874,7 +26069,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 cw
@@ -25996,7 +26191,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 cy
@@ -26118,7 +26313,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 cz
@@ -26240,7 +26435,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 cB
@@ -26362,7 +26557,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 iI
@@ -26484,7 +26679,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 iI
@@ -26606,7 +26801,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 Mx
@@ -26728,7 +26923,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 uv
 Yt
@@ -26850,7 +27045,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 Zy
 QC
@@ -26972,7 +27167,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 Zy
 QC
@@ -27094,7 +27289,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 Zy
 QC
@@ -27216,7 +27411,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 Zy
 QC
@@ -27338,7 +27533,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 Zy
 QY
@@ -27460,7 +27655,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 yE
 QY
@@ -27582,7 +27777,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 yE
 hf
@@ -27704,7 +27899,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 yE
 Yt
@@ -27826,7 +28021,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 yE
 Yt
@@ -27948,7 +28143,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sd
 dD
 Yt
@@ -28070,7 +28265,7 @@ Lc
 Lc
 Lc
 Lc
-Lc
+Sq
 Sq
 Sq
 QC
