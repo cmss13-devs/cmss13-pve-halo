@@ -6710,10 +6710,6 @@
 	name = "Armory Blastdoor";
 	id = "ship_armory"
 	},
-/obj/structure/machinery/door/poddoor/two_tile/four_tile/vertical/halo{
-	name = "Armory Blastdoor";
-	id = "ship_armory"
-	},
 /turf/open/floor/almayer/pod_landing_floor,
 /area/dark_was_the_night/armory)
 "yl" = (
