@@ -307,6 +307,26 @@
 	new /obj/item/ammo_magazine/rifle/halo/sniper(src)
 	new /obj/item/ammo_magazine/rifle/halo/sniper(src)
 
+/obj/item/clothing/accessory/storage/webbing/m52b/mag/vk78
+	hold = /obj/item/storage/internal/accessory/webbing/m52bmag/vk78
+
+/obj/item/storage/internal/accessory/webbing/m52bmag/vk78/fill_preset_inventory()
+	new /obj/item/ammo_magazine/rifle/halo/vk78(src)
+	new /obj/item/ammo_magazine/rifle/halo/vk78(src)
+	new /obj/item/ammo_magazine/rifle/halo/vk78(src)
+	new /obj/item/ammo_magazine/rifle/halo/vk78(src)
+	new /obj/item/ammo_magazine/rifle/halo/vk78(src)
+
+/obj/item/clothing/accessory/storage/webbing/m52b/mag/ma3a
+	hold = /obj/item/storage/internal/accessory/webbing/m52bmag/ma3a
+
+/obj/item/storage/internal/accessory/webbing/m52bmag/ma3a/fill_preset_inventory()
+	new /obj/item/ammo_magazine/rifle/halo/ma3a(src)
+	new /obj/item/ammo_magazine/rifle/halo/ma3a(src)
+	new /obj/item/ammo_magazine/rifle/halo/ma3a(src)
+	new /obj/item/ammo_magazine/rifle/halo/ma3a(src)
+	new /obj/item/ammo_magazine/rifle/halo/ma3a(src)
+
 //===
 
 /obj/item/clothing/accessory/storage/webbing/m52b/shotgun

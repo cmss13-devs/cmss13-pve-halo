@@ -587,6 +587,40 @@
 	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/firstaid/full/alternate(new_human), WEAR_L_STORE)
 	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/flare/unsc/full(new_human), WEAR_R_STORE)
 
+/datum/equipment_preset/insurgent/elite_rifleman
+	name = "Elite Insurgent Soldier (Rifleman)"
+	assignment = JOB_INSURGENT_ELITE
+	rank = JOB_INSURGENT
+	paygrades = list(PAY_SHORT_REB = JOB_PLAYTIME_TIER_0)
+	role_comm_title = "SLDR-E"
+	flags = EQUIPMENT_PRESET_EXTRA
+	skills = /datum/skills/pfc/recon
+
+/datum/equipment_preset/insurgent/elite_rifleman/load_gear(mob/living/carbon/human/new_human)
+	add_insurgent_basics(new_human)
+	add_elite_insurgent_gear(new_human)
+	//back
+	new_human.equip_to_slot_or_del(new /obj/item/storage/backpack/marine/satchel/unsc(new_human), WEAR_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/tool/shovel/etool/folded(new_human), WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/tool/crowbar(new_human), WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/box/mre(new_human), WEAR_IN_BACK)
+	//face
+	if(prob(40))
+		new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava, WEAR_FACE)
+	else
+		new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/rebreather/scarf, WEAR_FACE)
+	//jacket
+	var/random_elite_weapon = rand(1,4)
+	switch(random_elite_weapon)
+		if(1)
+			add_ma5c(new_human)
+		if(2)
+			add_ma5b(new_human)
+		if(3)
+			add_ma3a(new_human)
+		if(4)
+			add_vk78(new_human)
+
 /datum/equipment_preset/insurgent/officer
 	name = "Insurgent Officer"
 	assignment = JOB_INSURGENT_LEAD
@@ -665,3 +699,67 @@
 	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/rifle/halo/br55(new_human), WEAR_IN_R_STORE)
 	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/rifle/halo/br55(new_human), WEAR_IN_R_STORE)
 	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/rifle/halo/br55(new_human), WEAR_IN_R_STORE)
+
+
+//preset equipment
+
+/datum/equipment_preset/proc/add_insurgent_basics(mob/living/carbon/human/new_human)
+	new_human.undershirt = "undershirt"
+
+	new_human.equip_to_slot_or_del(new /obj/item/clothing/under/colonist/boilersuit/khaki(new_human), WEAR_BODY)
+	new_human.equip_to_slot_or_del(new /obj/item/device/radio/headset/distress/CLF(new_human), WEAR_L_EAR)
+	new_human.equip_to_slot_or_del(new /obj/item/clothing/shoes/marine/knife(new_human), WEAR_FEET)
+	new_human.equip_to_slot_or_del(new /obj/item/clothing/gloves/marine, WEAR_HANDS)
+
+/datum/equipment_preset/proc/add_standard_insurgent_gear(mob/living/carbon/human/new_human)
+	if(!istype(new_human))
+		return
+	if(prob(90)) // if the insurgent wears a helmet or not
+		new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/unsc/insurrection(new_human), WEAR_HEAD)
+
+	new_human.equip_to_slot_or_del(new /obj/item/clothing/suit/marine/unsc/insurrection(new_human), WEAR_JACKET)
+	new_human.equip_to_slot_or_del(new /obj/item/clothing/accessory/pads/unsc/insurrection(new_human), WEAR_ACCESSORY)
+	new_human.equip_to_slot_or_del(new /obj/item/clothing/accessory/pads/unsc/greaves/insurrection(new_human), WEAR_ACCESSORY)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/belt/marine(new_human), WEAR_WAIST)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/flare/unsc/full(new_human), WEAR_R_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/firstaid/full/alternate, WEAR_L_STORE)
+
+/datum/equipment_preset/proc/add_elite_insurgent_gear(mob/living/carbon/human/new_human)
+	if(!istype(new_human))
+		return
+	if(prob(90)) // if the insurgent wears a helmet or not
+		var/random_elite_helmet = pick(/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst,
+			/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst/variant_2,
+			/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst/variant_3,
+			/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst/variant_4,
+			/obj/item/clothing/head/cmcap/khaki,
+			/obj/item/clothing/head/durag,
+			/obj/item/clothing/head/beret/cm/tan,
+			/obj/item/clothing/head/helmet/marine/unsc/insurrection,
+			/obj/item/clothing/head/helmet/marine/unsc/insurrection/variant_2)
+		new_human.equip_to_slot_or_del(new random_elite_helmet(new_human), WEAR_HEAD)
+
+	new_human.equip_to_slot_or_del(new /obj/item/clothing/suit/marine/unsc/odst/insurrection(new_human), WEAR_JACKET)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/belt/marine(new_human), WEAR_WAIST)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/flare/unsc/full(new_human), WEAR_R_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/firstaid/full/alternate, WEAR_L_STORE)
+
+// preset guns
+
+/datum/equipment_preset/proc/add_vk78(mob/living/carbon/human/new_human)
+	if(!istype(new_human))
+		return
+	new_human.equip_to_slot_or_del(new /obj/item/weapon/gun/rifle/halo/vk78(new_human), WEAR_J_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/clothing/accessory/storage/webbing/m52b/mag/vk78(new_human), WEAR_ACCESSORY)
+	var/random_magcount = rand(6, 10)
+	for(var/i in 1 to random_magcount)
+		new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/rifle/halo/vk78(new_human), WEAR_IN_BELT)
+
+/datum/equipment_preset/proc/add_ma3a(mob/living/carbon/human/new_human)
+	if(!istype(new_human))
+		return
+	new_human.equip_to_slot_or_del(new /obj/item/weapon/gun/rifle/halo/ma3a(new_human), WEAR_J_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/clothing/accessory/storage/webbing/m52b/mag/ma3a(new_human), WEAR_ACCESSORY)
+	var/random_magcount = rand(6, 10)
+	for(var/i in 1 to random_magcount)
+		new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/rifle/halo/ma3a(new_human), WEAR_IN_BELT)
