@@ -54,6 +54,11 @@
 	desc = "A soldier of the insurgency, trained in leadership and assigned to a squad to lead into battle. They are equipped with an MA3A rifle."
 	path = /datum/equipment_preset/insurgent/rifleman/sl
 
+/datum/human_ai_equipment_preset/insurgent/elite_rifleman
+	name = "Elite Insurgent Soldier (Rifle)"
+	desc = "The crack troops of the insurgency. They are equipped with the best their cell can acquire, having access to rifles both modern and old, alongside scavenged ODST armor. Use sparingly. Less powerful cells might not even have them."
+	path = /datum/equipment_preset/insurgent/elite_rifleman
+
 /datum/human_ai_equipment_preset/insurgent/officer
 	name = "Insurgent Soldier (Officer)"
 	desc = "A soldier of the insurgency, a paticularly high ranking one at that. They are equipped with an MA3A rifle and M6C pistol for backup."
