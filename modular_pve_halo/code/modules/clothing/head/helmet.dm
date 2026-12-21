@@ -183,10 +183,19 @@
 
 	vision_impair = VISION_IMPAIR_HIGH
 
-/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst/variant_4 // No visor. A little easier to see in but you're still working against the fact that none of the assistive technologies that help an ODST are present.
+/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst/variant_4 // Shattered visor.
 
 	item_state = "insurgent_odst_4"
 	icon_state = "insurgent_odst_4"
+	flags_atom = NO_SNOW_TYPE|NO_NAME_OVERRIDE|ALLOWREBREATH|ALLOWCPR
+	flags_inv_hide = HIDEEARS|HIDEALLHAIR
+
+	vision_impair = VISION_IMPAIR_HIGH
+
+/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst/variant_5 // No visor. A little easier to see in but you're still working against the fact that none of the assistive technologies that help an ODST are present.
+
+	item_state = "insurgent_odst_5"
+	icon_state = "insurgent_odst_5"
 	flags_atom = NO_SNOW_TYPE|NO_NAME_OVERRIDE|ALLOWREBREATH|ALLOWCPR
 	flags_inv_hide = HIDEEARS|HIDEALLHAIR
 

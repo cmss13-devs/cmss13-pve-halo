@@ -96,6 +96,7 @@
 		/datum/equipment_preset/police/officer/geared/smg::name = /datum/equipment_preset/police/officer/geared/smg,
 		/datum/equipment_preset/oni/security::name = /datum/equipment_preset/oni/security,
 		/datum/equipment_preset/insurgent/rifleman::name = /datum/equipment_preset/insurgent/rifleman,
+		/datum/equipment_preset/insurgent/elite_rifleman::name = /datum/equipment_preset/insurgent/elite_rifleman,
 		/datum/equipment_preset/covenant/ruuhtian/major/plasma_rifle::name = /datum/equipment_preset/covenant/ruuhtian/major/plasma_rifle,
 	)
 
