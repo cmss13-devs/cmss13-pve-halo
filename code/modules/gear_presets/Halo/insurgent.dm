@@ -340,7 +340,7 @@
 	add_insurgent_backpack(new_human, "marksman")
 	add_dmr(new_human)
 
-/datum/equipment_preset/insurgent/specialist/sniper/srs
+/datum/equipment_preset/insurgent/specialist/sniper
 	name = "Insurgent Soldier (Specialist, Sniper, SRS)"
 	assignment = JOB_INSURGENT_SPECIALIST
 	rank = JOB_INSURGENT_SPECIALIST
