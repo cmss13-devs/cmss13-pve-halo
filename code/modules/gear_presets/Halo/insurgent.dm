@@ -349,7 +349,7 @@
 	flags = EQUIPMENT_PRESET_EXTRA
 	skills = /datum/skills/nco
 
-/datum/equipment_preset/insurgent/specialist/sniper/srs/load_gear(mob/living/carbon/human/new_human)
+/datum/equipment_preset/insurgent/specialist/sniper/load_gear(mob/living/carbon/human/new_human)
 	add_insurgent_basics(new_human)
 	add_marksman_insurgent_gear(new_human)
 	//back
