@@ -327,6 +327,16 @@
 	new /obj/item/ammo_magazine/rifle/halo/ma3a(src)
 	new /obj/item/ammo_magazine/rifle/halo/ma3a(src)
 
+/obj/item/clothing/accessory/storage/webbing/m52b/mag/dmr
+	hold = /obj/item/storage/internal/accessory/webbing/m52bmag/dmr
+
+/obj/item/storage/internal/accessory/webbing/m52bmag/dmr/fill_preset_inventory()
+	new /obj/item/ammo_magazine/rifle/halo/dmr(src)
+	new /obj/item/ammo_magazine/rifle/halo/dmr(src)
+	new /obj/item/ammo_magazine/rifle/halo/dmr(src)
+	new /obj/item/ammo_magazine/rifle/halo/dmr(src)
+	new /obj/item/ammo_magazine/rifle/halo/dmr(src)
+
 //===
 
 /obj/item/clothing/accessory/storage/webbing/m52b/shotgun

@@ -152,7 +152,7 @@
 
 /obj/item/clothing/head/helmet/marine/unsc/insurrection/odst // Intact visor. Impairs vision notably.
 	name = "\improper scavenged CH381 ODST helmet"
-	desc = "An iconic helmet, designed for use by Orbital-Drop-Shock-Troopers of the UNSC's Marine Corps' Special Forces. This helmet however, has seen better days. Once an advanced piece of equipment, its main asset now is the protection it might offer. Even if that comes at a price of comfort and awareness."
+	desc = "An iconic helmet, designed for use by Orbital-Drop-Shock-Troopers of the UNSC's Marine Corps' Special Forces. This helmet however, has seen better days. Once an advanced piece of equipment, its main asset now is the protection it might offer. Even if that comes at the price of comfort and awareness."
 	item_state = "insurgent_odst"
 	icon_state = "insurgent_odst"
 	flags_atom = ALLOWINTERNALS|NO_SNOW_TYPE|NO_NAME_OVERRIDE|BLOCKGASEFFECT|ALLOWREBREATH|ALLOWCPR

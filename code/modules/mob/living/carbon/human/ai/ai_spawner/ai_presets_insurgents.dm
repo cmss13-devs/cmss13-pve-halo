@@ -44,9 +44,14 @@
 	desc = "A soldier of the insurgency, trained to work as an engineer for the Insurgency. They are equipped with a VK78 rifle."
 	path = /datum/equipment_preset/insurgent/technician
 
+/datum/human_ai_equipment_preset/insurgent/marksman
+	name = "Insurgent Soldier (Designated Marksman)"
+	desc = "A soldier of the insurgency, trained to work as a marksman for the Insurgency. They are equipped with a M392 DMR. Good at long-range combat. Use create sniper if they're meant to be on overwatch."
+	path = /datum/equipment_preset/insurgent/marksman
+
 /datum/human_ai_equipment_preset/insurgent/specialist
 	name = "Insurgent Soldier (Specialist, SPNKr)"
-	desc = "A soldier of the insurgency, trained to use the M41 SPNKr for combat. They also have an MA3A for backup."
+	desc = "A soldier of the insurgency, trained to use the M41 SPNKr for combat."
 	path = /datum/equipment_preset/insurgent/specialist/ai_man
 
 /datum/human_ai_equipment_preset/insurgent/sl
@@ -56,7 +61,7 @@
 
 /datum/human_ai_equipment_preset/insurgent/elite_rifleman
 	name = "Elite Insurgent Soldier (Rifle)"
-	desc = "The crack troops of the insurgency. They are equipped with the best their cell can acquire, having access to rifles both modern and old, alongside scavenged ODST armor. Use sparingly. Less powerful cells might not even have them."
+	desc = "A highly trained soldier of the insurgency. They are equipped with the best their cell can acquire, having access to rifles both modern and old, alongside scavenged ODST armor. Not a common sight and few in number, they tend to be honour guards or the very tip of the spear."
 	path = /datum/equipment_preset/insurgent/elite_rifleman
 
 /datum/human_ai_equipment_preset/insurgent/officer
