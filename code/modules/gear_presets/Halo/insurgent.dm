@@ -340,7 +340,7 @@
 	add_insurgent_backpack(new_human, "marksman")
 	add_dmr(new_human)
 
-/datum/equipment_preset/insurgent/specialist/sniper/srs
+/datum/equipment_preset/insurgent/specialist/sniper
 	name = "Insurgent Soldier (Specialist, Sniper, SRS)"
 	assignment = JOB_INSURGENT_SPECIALIST
 	rank = JOB_INSURGENT_SPECIALIST
@@ -349,7 +349,7 @@
 	flags = EQUIPMENT_PRESET_EXTRA
 	skills = /datum/skills/nco
 
-/datum/equipment_preset/insurgent/specialist/sniper/srs/load_gear(mob/living/carbon/human/new_human)
+/datum/equipment_preset/insurgent/specialist/sniper/load_gear(mob/living/carbon/human/new_human)
 	add_insurgent_basics(new_human)
 	add_marksman_insurgent_gear(new_human)
 	//back
