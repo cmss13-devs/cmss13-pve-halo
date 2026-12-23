@@ -150,6 +150,57 @@
 	desc = "A heavily modified variant of a standard helmet, developed for use by UEG strategic security personnel and the Office of Naval Intelligence. Modifications are primarily focused on a fully enclosed design with polarizing visor and an overall reinforced frame. Secondary modifications include advanced encryption/comms gear and proprietary VISR versions."
 	motion_tracker = TRUE
 
+/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst // Intact visor. Impairs vision notably.
+	name = "\improper scavenged CH381 ODST helmet"
+	desc = "An iconic helmet, designed for use by Orbital-Drop-Shock-Troopers of the UNSC's Marine Corps' Special Forces. This helmet however, has seen better days. Once an advanced piece of equipment, its main asset now is the protection it might offer. Even if that comes at the price of comfort and awareness."
+	item_state = "insurgent_odst"
+	icon_state = "insurgent_odst"
+	flags_atom = ALLOWINTERNALS|NO_SNOW_TYPE|NO_NAME_OVERRIDE|BLOCKGASEFFECT|ALLOWREBREATH|ALLOWCPR
+	flags_inv_hide = HIDEEARS|HIDEEYES|HIDEFACE|HIDEALLHAIR
+	armor_melee = CLOTHING_ARMOR_HIGH
+	armor_bullet = CLOTHING_ARMOR_HIGH
+	armor_laser = CLOTHING_ARMOR_MEDIUMHIGH
+	armor_bomb = CLOTHING_ARMOR_MEDIUMLOW
+	armor_internaldamage = CLOTHING_ARMOR_HIGH
+
+	vision_impair = VISION_IMPAIR_MAX
+
+/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst/variant_2 // Shattered visor.
+
+	item_state = "insurgent_odst_2"
+	icon_state = "insurgent_odst_2"
+	flags_atom = NO_SNOW_TYPE|NO_NAME_OVERRIDE|ALLOWREBREATH|ALLOWCPR
+	flags_inv_hide = HIDEEARS|HIDEALLHAIR
+
+	vision_impair = VISION_IMPAIR_HIGH
+
+/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst/variant_3 // Shattered visor.
+
+	item_state = "insurgent_odst_3"
+	icon_state = "insurgent_odst_3"
+	flags_atom = NO_SNOW_TYPE|NO_NAME_OVERRIDE|ALLOWREBREATH|ALLOWCPR
+	flags_inv_hide = HIDEEARS|HIDEALLHAIR
+
+	vision_impair = VISION_IMPAIR_HIGH
+
+/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst/variant_4 // Shattered visor.
+
+	item_state = "insurgent_odst_4"
+	icon_state = "insurgent_odst_4"
+	flags_atom = NO_SNOW_TYPE|NO_NAME_OVERRIDE|ALLOWREBREATH|ALLOWCPR
+	flags_inv_hide = HIDEEARS|HIDEALLHAIR
+
+	vision_impair = VISION_IMPAIR_HIGH
+
+/obj/item/clothing/head/helmet/marine/unsc/insurrection/odst/variant_5 // No visor. A little easier to see in but you're still working against the fact that none of the assistive technologies that help an ODST are present.
+
+	item_state = "insurgent_odst_5"
+	icon_state = "insurgent_odst_5"
+	flags_atom = NO_SNOW_TYPE|NO_NAME_OVERRIDE|ALLOWREBREATH|ALLOWCPR
+	flags_inv_hide = HIDEEARS|HIDEALLHAIR
+
+	vision_impair = VISION_IMPAIR_MED
+
 /obj/item/clothing/head/uppcap/ushanka
 	name = "\improper ushanka"
 	desc = "An old-style cold weather hat favored by those hailing from old Russia, Eastern Europe, or colonies founded by settlers from there."

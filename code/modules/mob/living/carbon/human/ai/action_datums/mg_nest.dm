@@ -88,15 +88,21 @@
 //		/datum/equipment_preset/other/elite_merc/heavy::name = /datum/equipment_preset/other/elite_merc/heavy,
 //		/datum/equipment_preset/rebel/soldier/machinegunner::name = /datum/equipment_preset/rebel/soldier/machinegunner,
 //		/datum/equipment_preset/clf/soldier/machinegunner::name = /datum/equipment_preset/clf/soldier/machinegunner,
-// The Covenant
+	// Halo
 		/datum/equipment_preset/covenant/sangheili/minor::name = /datum/equipment_preset/covenant/sangheili/minor,
 		/datum/equipment_preset/covenant/unggoy/minor/plasma_pistol::name = /datum/equipment_preset/covenant/unggoy/minor/plasma_pistol,
 		/datum/equipment_preset/covenant/unggoy/heavy/plasma_rifle::name = /datum/equipment_preset/covenant/unggoy/heavy/plasma_rifle,
+		/datum/equipment_preset/covenant/ruuhtian/major/plasma_rifle::name = /datum/equipment_preset/covenant/ruuhtian/major/plasma_rifle,
 		/datum/equipment_preset/unsc/pfc/equipped::name = /datum/equipment_preset/unsc/pfc/equipped,
 		/datum/equipment_preset/police/officer/geared/smg::name = /datum/equipment_preset/police/officer/geared/smg,
 		/datum/equipment_preset/oni/security::name = /datum/equipment_preset/oni/security,
+		/datum/equipment_preset/insurgent/partisan/smg::name = /datum/equipment_preset/insurgent/partisan/smg,
+		/datum/equipment_preset/insurgent/partisan/plasmapistol::name = /datum/equipment_preset/insurgent/partisan/plasmapistol,
+		/datum/equipment_preset/insurgent/partisan/plasmarifle::name = /datum/equipment_preset/insurgent/partisan/plasmarifle,
 		/datum/equipment_preset/insurgent/rifleman::name = /datum/equipment_preset/insurgent/rifleman,
-		/datum/equipment_preset/covenant/ruuhtian/major/plasma_rifle::name = /datum/equipment_preset/covenant/ruuhtian/major/plasma_rifle,
+		/datum/equipment_preset/insurgent/rifleman/plasmapistol::name = /datum/equipment_preset/insurgent/rifleman/plasmapistol,
+		/datum/equipment_preset/insurgent/rifleman/plasmarifle::name = /datum/equipment_preset/insurgent/rifleman/plasmarifle,
+		/datum/equipment_preset/insurgent/elite_rifleman::name = /datum/equipment_preset/insurgent/elite_rifleman,
 	)
 
 	if(!check_rights(R_DEBUG))

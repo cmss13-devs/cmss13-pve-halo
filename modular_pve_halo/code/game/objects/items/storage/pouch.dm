@@ -119,3 +119,12 @@
 /obj/item/storage/pouch/flare/unsc/chemlight/full/orange/fill_preset_inventory()
 	for(var/i = 1 to storage_slots)
 		new /obj/item/device/flashlight/chemlight/orange(src)
+
+//=========================
+//Engineering Stuff
+//=========================
+
+/obj/item/storage/pouch/construction/sandbag_pouch/fill_preset_inventory()
+	new /obj/item/stack/sandbags(src, 25)
+	new /obj/item/stack/sandbags_empty(src, 25)
+	new /obj/item/tool/shovel/etool/folded(src)
