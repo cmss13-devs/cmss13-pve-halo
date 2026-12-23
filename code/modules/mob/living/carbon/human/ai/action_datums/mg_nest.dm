@@ -97,7 +97,11 @@
 		/datum/equipment_preset/police/officer/geared/smg::name = /datum/equipment_preset/police/officer/geared/smg,
 		/datum/equipment_preset/oni/security::name = /datum/equipment_preset/oni/security,
 		/datum/equipment_preset/insurgent/partisan/smg::name = /datum/equipment_preset/insurgent/partisan/smg,
+		/datum/equipment_preset/insurgent/partisan/plasmapistol::name = /datum/equipment_preset/insurgent/partisan/plasmapistol,
+		/datum/equipment_preset/insurgent/partisan/plasmarifle::name = /datum/equipment_preset/insurgent/partisan/plasmarifle,
 		/datum/equipment_preset/insurgent/rifleman::name = /datum/equipment_preset/insurgent/rifleman,
+		/datum/equipment_preset/insurgent/rifleman/plasmapistol::name = /datum/equipment_preset/insurgent/rifleman/plasmapistol,
+		/datum/equipment_preset/insurgent/rifleman/plasmarifle::name = /datum/equipment_preset/insurgent/rifleman/plasmarifle,
 		/datum/equipment_preset/insurgent/elite_rifleman::name = /datum/equipment_preset/insurgent/elite_rifleman,
 	)
 

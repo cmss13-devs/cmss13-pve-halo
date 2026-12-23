@@ -84,13 +84,14 @@
 		/datum/equipment_preset/colonist/security/guard/marksman::name = /datum/equipment_preset/colonist/security/guard/marksman,
 		/datum/equipment_preset/mercenary/infiltrator::name = /datum/equipment_preset/mercenary/infiltrator, */
 	//Halo
-		/datum/equipment_preset/unsc/spec/equipped_sniper/ai_sniper::name = /datum/equipment_preset/unsc/spec/equipped_sniper/ai_sniper,
-		/datum/equipment_preset/insurgent/marksman::name = /datum/equipment_preset/insurgent/marksman,
 		/datum/equipment_preset/covenant/sangheili/minor/carbine::name = /datum/equipment_preset/covenant/sangheili/minor/carbine,
 		/datum/equipment_preset/covenant/ruuhtian/marksman/carbine::name = /datum/equipment_preset/covenant/ruuhtian/marksman/carbine,
 		/datum/equipment_preset/covenant/ruuhtian/sniper/carbine::name = /datum/equipment_preset/covenant/ruuhtian/sniper/carbine,
 		/datum/equipment_preset/covenant/ruuhtian/specops/marksman::name = /datum/equipment_preset/covenant/ruuhtian/specops/marksman,
 		/datum/equipment_preset/covenant/ruuhtian/specops_ultra/sniper::name = /datum/equipment_preset/covenant/ruuhtian/specops_ultra/sniper,
+		/datum/equipment_preset/unsc/spec/equipped_sniper/ai_sniper::name = /datum/equipment_preset/unsc/spec/equipped_sniper/ai_sniper,
+		/datum/equipment_preset/insurgent/marksman::name = /datum/equipment_preset/insurgent/marksman,
+		/datum/equipment_preset/insurgent/marksman/carabiner::name = /datum/equipment_preset/insurgent/marksman/carabiner,
 	)
 
 	if(!check_rights(R_DEBUG))

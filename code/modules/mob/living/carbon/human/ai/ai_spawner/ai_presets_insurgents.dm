@@ -88,3 +88,47 @@
 	name = "Insurgent Soldier (Cell Leader)"
 	desc = "The leader of this local insurrection cell. They are equipped with an BR55 rifle and M6G pistol for backup, alongside scavanged ODST armor."
 	path = /datum/equipment_preset/insurgent/cell_leader
+
+//innies with cov guns
+
+/datum/human_ai_equipment_preset/insurgentcov
+	faction = FACTION_INSURGENT
+
+// ----------------- PARTISANS -------------------
+
+/datum/human_ai_equipment_preset/insurgentcov/partisan/plasmapistol
+	name = "Local Partisan (Plasma Pistol)"
+	desc = "A very under-equipped and mostly untrained Partisan. This one has a plasma pistol."
+	path = /datum/equipment_preset/insurgent/partisan/plasmapistol
+
+/datum/human_ai_equipment_preset/insurgentcov/partisan/plasmarifle
+	name = "Local Partisan (Plasma Rifle)"
+	desc = "A very under-equipped and mostly untrained Partisan. This one has a plasma rifle."
+	path = /datum/equipment_preset/insurgent/partisan/plasmarifle
+
+/datum/human_ai_equipment_preset/insurgentcov/partisan/needler
+	name = "Local Partisan (Needler)"
+	desc = "A very under-equipped and mostly untrained Partisan. This one has a needler."
+	path = /datum/equipment_preset/insurgent/partisan/needler
+
+// -------------- INSURGENTS --------------
+
+/datum/human_ai_equipment_preset/insurgentcov/plasmapistol
+	name = "Insurgent Soldier (Plasma Pistol)"
+	desc = "A soldier of the insurgency, armed with an alien weapon and properly trained for combat. This one has a plasma pistol."
+	path = /datum/equipment_preset/insurgent/rifleman/plasmapistol
+
+/datum/human_ai_equipment_preset/insurgentcov/plasmarifle
+	name = "Insurgent Soldier (Plasma Rifle)"
+	desc = "A soldier of the insurgency, armed with an alien weapon and properly trained for combat. This one has a plasma rifle."
+	path = /datum/equipment_preset/insurgent/rifleman/plasmarifle
+
+/datum/human_ai_equipment_preset/insurgentcov/needler
+	name = "Insurgent Soldier (Needler)"
+	desc = "A soldier of the insurgency, armed with an alien weapon and properly trained for combat. This one has a needler."
+	path = /datum/equipment_preset/insurgent/rifleman/needler
+
+/datum/human_ai_equipment_preset/insurgentcov/carbine
+	name = "Insurgent Soldier (Carbine)"
+	desc = "A soldier of the insurgency, armed with an alien weapon and properly trained for combat. This one has a plasma carbine."
+	path = /datum/equipment_preset/insurgent/marksman/carabiner

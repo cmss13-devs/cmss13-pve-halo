@@ -164,6 +164,125 @@
 			new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/rifle/halo/vk78(new_human), WEAR_IN_BELT)
 			new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/rifle/halo/vk78(new_human), WEAR_IN_BELT)
 
+/datum/equipment_preset/insurgent/partisan/plasmapistol
+	name = "Partisan (Plasma Pistol)"
+
+/datum/equipment_preset/insurgent/partisan/plasmapistol/load_gear(mob/living/carbon/human/new_human)
+	//back
+	new_human.equip_to_slot_or_del(new /obj/item/storage/backpack/marine/satchel, WEAR_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/box/mre, WEAR_IN_BACK)
+	if(prob(25))
+		new_human.equip_to_slot_or_del(new /obj/item/explosive/grenade/incendiary/molotov, WEAR_IN_BACK)
+	//face
+	new_human.equip_to_slot_or_del(new /obj/item/device/radio/headset/distress/CLF(new_human), WEAR_L_EAR)
+	if(prob(30))
+		add_facewrap(new_human)
+	//head
+	if(prob(95))
+		add_innie_ueg_helmet(new_human)
+	//uniform
+	var/random_partisan_clothes = rand(1,2)
+	switch(random_partisan_clothes)
+		if(1)
+			add_civilian_uniform(new_human)
+		if(2)
+			add_worker_uniform(new_human)
+	//jacket
+	add_innie_ueg_suit(new_human)
+	//accessories
+	//waist
+	new_human.equip_to_slot_or_del(new /obj/item/storage/belt/marine(new_human), WEAR_WAIST)
+	//limbs
+	add_rebel_ua_shoes(new_human)
+	if(prob(50))
+		add_rebel_gloves(new_human)
+	//pockets
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/firstaid/full/alternate, WEAR_L_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/device/flashlight/on, WEAR_R_STORE)
+	//weapons
+	new_human.equip_to_slot_or_del(new /obj/item/weapon/gun/energy/plasma/plasma_pistol(new_human), WEAR_J_STORE)
+
+/datum/equipment_preset/insurgent/partisan/plasmarifle
+	name = "Partisan (Plasma Rifle)"
+
+/datum/equipment_preset/insurgent/partisan/plasmarifle/load_gear(mob/living/carbon/human/new_human)
+	//back
+	new_human.equip_to_slot_or_del(new /obj/item/storage/backpack/marine/satchel, WEAR_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/box/mre, WEAR_IN_BACK)
+	if(prob(25))
+		new_human.equip_to_slot_or_del(new /obj/item/explosive/grenade/incendiary/molotov, WEAR_IN_BACK)
+	//face
+	new_human.equip_to_slot_or_del(new /obj/item/device/radio/headset/distress/CLF(new_human), WEAR_L_EAR)
+	if(prob(30))
+		add_facewrap(new_human)
+	//head
+	if(prob(95))
+		add_innie_ueg_helmet(new_human)
+	//uniform
+	var/random_partisan_clothes = rand(1,2)
+	switch(random_partisan_clothes)
+		if(1)
+			add_civilian_uniform(new_human)
+		if(2)
+			add_worker_uniform(new_human)
+	//jacket
+	add_innie_ueg_suit(new_human)
+	//accessories
+	//waist
+	new_human.equip_to_slot_or_del(new /obj/item/storage/belt/marine(new_human), WEAR_WAIST)
+	//limbs
+	add_rebel_ua_shoes(new_human)
+	if(prob(50))
+		add_rebel_gloves(new_human)
+	//pockets
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/firstaid/full/alternate, WEAR_L_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/device/flashlight/on, WEAR_R_STORE)
+	//weapons
+	new_human.equip_to_slot_or_del(new /obj/item/weapon/gun/energy/plasma/plasma_rifle(new_human), WEAR_J_STORE)
+
+/datum/equipment_preset/insurgent/partisan/needler
+	name = "Partisan (Needler)"
+
+/datum/equipment_preset/insurgent/partisan/needler/load_gear(mob/living/carbon/human/new_human)
+	//back
+	new_human.equip_to_slot_or_del(new /obj/item/storage/backpack/marine/satchel, WEAR_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/storage/box/mre, WEAR_IN_BACK)
+	if(prob(25))
+		new_human.equip_to_slot_or_del(new /obj/item/explosive/grenade/incendiary/molotov, WEAR_IN_BACK)
+	//face
+	new_human.equip_to_slot_or_del(new /obj/item/device/radio/headset/distress/CLF(new_human), WEAR_L_EAR)
+	if(prob(30))
+		add_facewrap(new_human)
+	//head
+	if(prob(95))
+		add_innie_ueg_helmet(new_human)
+	//uniform
+	var/random_partisan_clothes = rand(1,2)
+	switch(random_partisan_clothes)
+		if(1)
+			add_civilian_uniform(new_human)
+		if(2)
+			add_worker_uniform(new_human)
+	//jacket
+	add_innie_ueg_suit(new_human)
+	//accessories
+	//waist
+	new_human.equip_to_slot_or_del(new /obj/item/storage/belt/marine(new_human), WEAR_WAIST)
+	//limbs
+	add_rebel_ua_shoes(new_human)
+	if(prob(50))
+		add_rebel_gloves(new_human)
+	//pockets
+	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/firstaid/full/alternate, WEAR_L_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/device/flashlight/on, WEAR_R_STORE)
+	//weapons
+	new_human.equip_to_slot_or_del(new /obj/item/weapon/gun/smg/covenant_needler(new_human), WEAR_J_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/needler_crystal, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/needler_crystal, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/needler_crystal, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/needler_crystal, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/needler_crystal, WEAR_IN_BACK)
+
 /datum/equipment_preset/insurgent/partisan/medic
 	name = "Partisan (Medic)"
 	assignment = JOB_INSURGENT_PARTISAN_MEDIC
@@ -209,7 +328,6 @@
 	add_rebel_ua_shoes(new_human)
 	//pockets
 	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/firstaid/full/alternate, WEAR_L_STORE)
-	new_human.equip_to_slot_or_del(new /obj/item/device/flashlight/on, WEAR_R_STORE)
 	//weapons
 	var/random_guns_med = rand(1,3)
 	switch(random_guns_med)
@@ -430,6 +548,38 @@
 	add_insurgent_backpack(new_human, "regular")
 	add_vk78(new_human)
 
+/datum/equipment_preset/insurgent/rifleman/plasmapistol
+	name = "Insurgent Soldier (Plasma Pistol)"
+
+/datum/equipment_preset/insurgent/rifleman/plasmapistol/load_gear(mob/living/carbon/human/new_human)
+	add_insurgent_basics(new_human)
+	add_standard_insurgent_gear(new_human)
+	add_insurgent_backpack(new_human, "regular")
+	new_human.equip_to_slot_or_del(new /obj/item/weapon/gun/energy/plasma/plasma_pistol(new_human), WEAR_J_STORE)
+
+/datum/equipment_preset/insurgent/rifleman/plasmarifle
+	name = "Insurgent Soldier (Plasma Rifle)"
+
+/datum/equipment_preset/insurgent/rifleman/plasmarifle/load_gear(mob/living/carbon/human/new_human)
+	add_insurgent_basics(new_human)
+	add_standard_insurgent_gear(new_human)
+	add_insurgent_backpack(new_human, "regular")
+	new_human.equip_to_slot_or_del(new /obj/item/weapon/gun/energy/plasma/plasma_rifle(new_human), WEAR_J_STORE)
+
+/datum/equipment_preset/insurgent/rifleman/needler
+	name = "Insurgent Soldier (Needler)"
+
+/datum/equipment_preset/insurgent/rifleman/needler/load_gear(mob/living/carbon/human/new_human)
+	add_insurgent_basics(new_human)
+	add_standard_insurgent_gear(new_human)
+	add_insurgent_backpack(new_human, "covsupply")
+	new_human.equip_to_slot_or_del(new /obj/item/weapon/gun/smg/covenant_needler(new_human), WEAR_J_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/needler_crystal, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/needler_crystal, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/needler_crystal, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/needler_crystal, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/needler_crystal, WEAR_IN_BACK)
+
 /datum/equipment_preset/insurgent/rifleman/breacher
 	name = "Insurgent Soldier (Breacher)"
 	assignment = JOB_INSURGENT
@@ -548,6 +698,20 @@
 	add_marksman_insurgent_gear(new_human)
 	add_insurgent_backpack(new_human, "marksman")
 	add_dmr(new_human)
+
+/datum/equipment_preset/insurgent/marksman/carabiner
+	name = "Insurgent Soldier (Carabiner)"
+
+/datum/equipment_preset/insurgent/marksman/carabiner/load_gear(mob/living/carbon/human/new_human)
+	add_insurgent_basics(new_human)
+	add_marksman_insurgent_gear(new_human)
+	add_insurgent_backpack(new_human, "covsupply")
+	new_human.equip_to_slot_or_del(new /obj/item/weapon/gun/rifle/covenant_carbine(new_human), WEAR_J_STORE)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/carbine, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/carbine, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/carbine, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/carbine, WEAR_IN_BACK)
+	new_human.equip_to_slot_or_del(new /obj/item/ammo_magazine/carbine, WEAR_IN_BACK)
 
 /datum/equipment_preset/insurgent/specialist/sniper
 	name = "Insurgent Soldier (Specialist, Sniper, SRS)"
