@@ -254,8 +254,7 @@
 			/obj/item/clothing/head/helmet/marine/unsc/insurrection/variant_2,
 			/obj/item/clothing/head/headband/red,
 			/obj/item/clothing/head/headband/tan,
-			/obj/item/clothing/head/headband,
-			/obj/item/clothing/head/cowboy)
+			/obj/item/clothing/head/headband)
 		new_human.equip_to_slot_or_del(new random_elite_helmet(new_human), WEAR_HEAD)
 	new_human.equip_to_slot_or_del(new /obj/item/clothing/suit/marine/unsc/odst/insurrection(new_human), WEAR_JACKET)
 	new_human.equip_to_slot_or_del(new /obj/item/storage/belt/marine(new_human), WEAR_WAIST)
