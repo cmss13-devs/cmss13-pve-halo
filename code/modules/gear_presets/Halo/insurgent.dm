@@ -209,7 +209,6 @@
 	add_rebel_ua_shoes(new_human)
 	//pockets
 	new_human.equip_to_slot_or_del(new /obj/item/storage/pouch/firstaid/full/alternate, WEAR_L_STORE)
-	new_human.equip_to_slot_or_del(new /obj/item/device/flashlight/on, WEAR_R_STORE)
 	//weapons
 	var/random_guns_med = rand(1,3)
 	switch(random_guns_med)
