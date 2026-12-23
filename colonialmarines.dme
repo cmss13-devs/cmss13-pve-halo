@@ -2855,6 +2855,7 @@
 #include "modular_pve_halo\code\modules\cm_marines\equipment\gear.dm"
 #include "modular_pve_halo\code\modules\cm_marines\equipment\maps.dm"
 #include "modular_pve_halo\code\modules\economy\ATM.dm"
+#include "modular_pve_halo\code\modules\gear_presets\select_equipment.dm"
 #include "modular_pve_halo\code\modules\projectiles\cov_gun_attachables.dm"
 #include "modular_pve_halo\code\modules\projectiles\unsc_gun_attachables.dm"
 #include "modular_pve_halo\code\modules\projectiles\guns\cov_guns.dm"
