@@ -114,7 +114,6 @@
 		FACTION_UNSCN,
 		FACTION_ONI,
 		FACTION_UEG_POLICE,
-
 	)
 	neutral_factions = list(
 		FACTION_FREELANCER,
@@ -2007,6 +2006,10 @@
 		"WHILE WE STILL DRAW BREATH, WE WILL FIGHT!",
 		"For the colonies!",
 		"Go home!",
+		"GET MOTHERFUCKED!",
+		"Die already!",
+		"Ice them!",
+		"Additional contacts!",
 	)
 	exit_combat_lines = list(
 		"CEASE FIRE!",
@@ -2039,8 +2042,8 @@
 		"Need a fuckin' cigarette after that...",
 		"Save the colonies, serve the people... what are we even doin'...?",
 		"Free the colonies, destroy the corporations... what are we even doin'...?",
-		"Make them leave, get our lives back... what are we even doin'...?",
-		"Uncover the agenda, save our home... what are we even doin'...?",
+		"Make them pay, get our lives back... what are we even doin'...?",
+		"What are we even doin'...?",
 		"SNAFU...",
 		"Situation normal; all fucked up...",
 		"This, is fucking FUBAR, man...",
@@ -2064,6 +2067,10 @@
 		"CLEAR!",
 		"Stay vigilant!",
 		"There may be more- stay vigilant.",
+		"I can't stop shaking.",
+		"Is it over?",
+		"I still got it.",
+		"They'll give up eventually.",
 	)
 	squad_member_death_lines = list(
 		"FUCK!",
@@ -2079,10 +2086,14 @@
 		"THEY'RE DEAD!",
 		"THEY GOT THEM!",
 		"NO!",
-		"No!",
 		"IT WON'T HAVE BEEN IN VAIN, COMRADE!",
 		"NOT IN VAIN, COMRADE!",
 		"COMRADE!",
+		"You're going to pay for that!",
+		"You promised to live, damn it!",
+		"Oh God, oh God.",
+		"Man down!",
+		"ALL WE WANTED WAS TO BE LEFT ALONE!",
 	)
 	grenade_thrown_lines = list(
 		"EAT THIS!",
@@ -2108,6 +2119,30 @@
 		"FREEDOM FOREVER!",
 		"THUS ALWAYS TO TYRANTS!",
 		"THUS ALWAYS, COCKSUCKERS!",
+		"Dodge this!",
+	)
+	need_healing_lines = list(
+		"FUCK ME!",
+		"FUCK!",
+		"SHIT!",
+		"CRAP!",
+		"MOTHERFUCKER!",
+		"GOD DAMN IT!",
+		"JESUS CHRIST!",
+		"BLEEDING!",
+		"MOTHER OF GOD-- NO!",
+		"I'M TAKING HITS HERE!",
+		"I'M HIT!",
+		"I'M HURT!",
+		"INJECTOR GOING IN!",
+		"INJECTOR IN!",
+		"I NEED GAUZE!",
+		"SOMEONE PATCH THIS FUCKING HOLE!",
+		"NEED MORPHINE!",
+		"MEDIC, GET THE FUCK OVER HERE!",
+		"SOMEBODY GET A DOCTOR!",
+		"MEDIC!",
+		"I'M FUCKED, MAN!",
 	)
 
 /datum/human_ai_faction/unsc
@@ -2159,7 +2194,7 @@
 		"GET SOME!",
 		"GET SOME, MOTHERFUCKER!",
 		"*warcry",
-		"COME AND GET SOME, MIKE FOXTROT!",
+		"COME AND GET SOME!",
 		"Let's rock!",
 		"LET'S ROCK!",
 		"ROCK OUT, MOTHERFUCKERS!",
@@ -2197,7 +2232,8 @@
 		"Your mamma never loved ya, and she dresses you funny!",
 		"Hey, I got your wort wort wort right here!",
 		"Where the foxtrot did that come from?",
-		"Oh for foxtrot's sake. Let's do this."
+		"Rock and roll.",
+		"Echo tango?",
 	)
 	exit_combat_lines = list(
 		"CEASE FIRE!",
@@ -2264,7 +2300,7 @@
 		"FOXTROT!",
 		"SIERRA!",
 		"CRAP!",
-		"MIKE FOXTROT!",
+		"Mike Foxtrot!",
 		"GOD DAMN IT!",
 		"WE'RE TAKING HITS HERE!",
 		"THEY GOT THEM-- RETURN THE FUCKING FAVOUR!",
@@ -2303,7 +2339,7 @@
 		"You killed them. YOU BASTARDS!",
 		"Bloody hell!",
 		"Charlie Foxtrot!",
-
+		"You're going to pay for that!",
 	)
 	reload_lines = list(
 		"RELOADING!",
@@ -2356,6 +2392,7 @@
 		"Frag you!",
 		"There is no such thing as too many grenades.",
 		"Eat it!",
+		"Dodge this!",
 	)
 	need_healing_lines = list(
 		"Foxtrot!",
@@ -2429,7 +2466,7 @@
 		"GET SOME!",
 		"GET SOME, MOTHERFUCKER!",
 		"*warcry",
-		"COME AND GET SOME, MIKE FOXTROT!",
+		"COME AND GET SOME!",
 		"Let's rock!",
 		"LET'S ROCK!",
 		"ROCK OUT, MOTHERFUCKERS!",
@@ -2467,7 +2504,8 @@
 		"Your mamma never loved ya, and she dresses you funny!",
 		"Hey, I got your wort wort wort right here!",
 		"Where the foxtrot did that come from?",
-		"Oh for foxtrot's sake. Let's do this."
+		"Rock and roll.",
+		"Echo tango?",
 	)
 	exit_combat_lines = list(
 		"CEASE FIRE!",
@@ -2534,7 +2572,7 @@
 		"FOXTROT!",
 		"SIERRA!",
 		"CRAP!",
-		"MIKE FOXTROT!",
+		"Mike Foxtrot!",
 		"GOD DAMN IT!",
 		"WE'RE TAKING HITS HERE!",
 		"THEY GOT THEM-- RETURN THE FUCKING FAVOUR!",
@@ -2681,6 +2719,7 @@
 		"Cover me.",
 		"Back me up.",
 		"Bloody bastards!",
+		"All units open fire!",
 	)
 	exit_combat_lines = list(
 		"Sweep and clear.",
@@ -2758,7 +2797,8 @@
 		"They almost got me.",
 		"That was close.",
 		"Oh, yeah, I'm hurt.",
-		"My insides aren't supposed to be outside, right?"
+		"My insides aren't supposed to be outside, right?",
+		"Urgh...",
 	)
 
 /datum/human_ai_faction/oni
@@ -2801,7 +2841,7 @@
 		"GET SOME!",
 		"GET SOME, MOTHERFUCKER!",
 		"*warcry",
-		"COME AND GET SOME, MIKE FOXTROT!",
+		"COME AND GET SOME!",
 		"Let's rock!",
 		"LET'S ROCK!",
 		"ROCK OUT, MOTHERFUCKERS!",
@@ -2839,7 +2879,7 @@
 		"Your mamma never loved ya, and she dresses you funny!",
 		"Hey, I got your wort wort wort right here!",
 		"Where the foxtrot did that come from?",
-		"Oh for foxtrot's sake. Let's do this."
+		"Rock and roll.",
 	)
 	exit_combat_lines = list(
 		"CEASE FIRE!",
@@ -2906,7 +2946,7 @@
 		"FOXTROT!",
 		"SIERRA!",
 		"CRAP!",
-		"MIKE FOXTROT!",
+		"Mike Foxtrot!",
 		"GOD DAMN IT!",
 		"WE'RE TAKING HITS HERE!",
 		"THEY GOT THEM-- RETURN THE FUCKING FAVOUR!",
