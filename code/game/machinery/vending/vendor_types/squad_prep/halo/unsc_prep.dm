@@ -153,7 +153,7 @@
 		list("Marine Combat Boots", floor(scale * 15), /obj/item/clothing/shoes/marine/knife, VENDOR_ITEM_REGULAR),
 		list("Recon Marine Uniform", floor(scale * 15), /obj/item/clothing/under/marine/unsc/forecon, VENDOR_ITEM_REGULAR),
 		list("Marine Combat Gloves", floor(scale * 15), /obj/item/clothing/gloves/marine, VENDOR_ITEM_REGULAR),
-		list("Marine Radio Headset", floor(scale * 15), /obj/item/device/radio/headset/almayer/marine/solardevils/unsc, VENDOR_ITEM_REGULAR),
+		list("Marine Radio Headset", floor(scale * 15), /obj/item/device/radio/headset/almayer/marine/solardevils/unsc/homewreckers, VENDOR_ITEM_REGULAR),
 		list("M3 Camera Headset", floor(scale * 15), /obj/item/device/overwatch_camera/unsc, VENDOR_ITEM_REGULAR),
 		list("CH299 Pattern Marine Helmet", floor(scale * 15), /obj/item/clothing/head/helmet/marine/unsc/forecon, VENDOR_ITEM_REGULAR),
 		list("Recon Patrol Cap", floor(scale * 15), /obj/item/clothing/head/cmcap/halo/unsc/forecon, VENDOR_ITEM_REGULAR),
