@@ -5,6 +5,9 @@
 "b" = (
 /turf/open/floor/covenant/paneling,
 /area/covenant)
+"c" = (
+/turf/closed/wall/covenant/lights/hull/brighter,
+/area/covenant)
 "p" = (
 /turf/closed/wall/covenant/hull,
 /area/covenant)
@@ -47,8 +50,8 @@
 
 (1,1,1) = {"
 a
-p
-p
+c
+c
 p
 T
 S
@@ -58,14 +61,14 @@ S
 S
 w
 p
-p
-p
+c
+c
 a
 "}
 (2,1,1) = {"
+c
 p
-p
-p
+c
 L
 G
 q
@@ -75,14 +78,14 @@ q
 q
 R
 L
+c
 p
-p
-p
+c
 "}
 (3,1,1) = {"
-p
-p
-p
+c
+c
+c
 q
 q
 q
@@ -92,12 +95,12 @@ q
 q
 q
 q
-p
-p
-p
+c
+c
+c
 "}
 (4,1,1) = {"
-p
+c
 K
 q
 q
@@ -111,7 +114,7 @@ q
 q
 q
 K
-p
+c
 "}
 (5,1,1) = {"
 p
@@ -256,9 +259,9 @@ a
 a
 U
 K
-U
-U
-U
+c
+c
+c
 K
 U
 a
