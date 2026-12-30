@@ -1393,8 +1393,8 @@
 
 /datum/fire_support/custom/c712/coilgun
 	name = "C712 Longsword Coilgun"
-	scatter_range = 5
-	impact_quantity = 16
+	scatter_range = 4
+	impact_quantity = 20
 	delay_to_impact = 0.4 SECONDS
 	impact_delay = 0.1 SECONDS
 	start_visual = /obj/effect/temp_visual/flyby/c712_longsword_flyby
@@ -1418,12 +1418,12 @@
 		)
 
 /datum/fire_support/custom/c712/coilgun/do_impact(turf/target_turf)
-	cell_explosion(target_turf, 80, 40, EXPLOSION_FALLOFF_SHAPE_LINEAR, null, create_cause_data("C712 Longsword Coilgun"))
+	cell_explosion(target_turf, 120, 60, EXPLOSION_FALLOFF_SHAPE_LINEAR, null, create_cause_data("C712 Longsword Coilgun"))
 
 /datum/fire_support/custom/c712/cluster
 	name = "C712 Cluster Bomb"
-	scatter_range = 10
-	impact_quantity = 20
+	scatter_range = 8
+	impact_quantity = 24
 	delay_to_impact = 0.5 SECONDS
 	impact_delay = 0.1 SECONDS
 	start_visual = /obj/effect/temp_visual/flyby/c712_longsword_flyby
@@ -1448,7 +1448,7 @@
 		)
 
 /datum/fire_support/custom/c712/cluster/do_impact(turf/target_turf)
-	cell_explosion(target_turf, 90, 90, EXPLOSION_FALLOFF_SHAPE_LINEAR, null, create_cause_data("C712 Cluster Bomb"))
+	cell_explosion(target_turf, 110, 60, EXPLOSION_FALLOFF_SHAPE_LINEAR, null, create_cause_data("C712 Cluster Bomb"))
 	addtimer(CALLBACK(src, PROC_REF(shrapnelboom), target_turf), 0.2 SECONDS)
 
 /datum/fire_support/custom/c712/cluster/proc/shrapnelboom(turf/target_turf)
