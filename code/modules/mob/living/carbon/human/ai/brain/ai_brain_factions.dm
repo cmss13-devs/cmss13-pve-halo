@@ -2914,7 +2914,7 @@
 		"Casualty!",
 		"They're hit! They're hit!",
 		"We lost one!",
-		"Put theese bastards into the ground.",
+		"Put these bastards into the ground.",
 		"They're going to answer for that one",
 		"Hold your ground!",
 	)
