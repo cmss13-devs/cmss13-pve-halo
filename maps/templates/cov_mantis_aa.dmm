@@ -2,6 +2,9 @@
 "a" = (
 /turf/template_noop,
 /area/template_noop)
+"b" = (
+/turf/closed/wall/mineral/diamond,
+/area/covenant/no_baselight)
 "f" = (
 /turf/closed/wall/covenant/hull,
 /area/covenant/no_baselight)
@@ -593,9 +596,9 @@ a
 L
 L
 m
-f
+u
 E
-f
+u
 m
 L
 L
@@ -631,11 +634,11 @@ L
 L
 L
 m
-f
-f
 u
-f
-f
+u
+b
+u
+u
 m
 L
 a
@@ -671,9 +674,9 @@ m
 m
 m
 v
-u
-u
-u
+b
+b
+b
 v
 m
 L
@@ -709,11 +712,11 @@ L
 L
 L
 m
-f
-f
 u
-f
-f
+u
+b
+u
+u
 m
 L
 a
@@ -749,9 +752,9 @@ a
 L
 L
 m
-f
+u
 E
-f
+u
 m
 L
 L
