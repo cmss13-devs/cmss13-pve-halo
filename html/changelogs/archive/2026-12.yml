@@ -17,3 +17,9 @@
       time on 0 range and ignoring dir changes)
   - bugfix: Fixed dynamic_light_source listening to its own mask for dir changes rather
       than holder
+2026-12-31:
+  BonniePandora:
+  - balance: C712 coilgun runs & cluster bombs are slightly more powerful
+  CyberSpyXD:
+  - maptweak: Slightly more Covenant insert stuff and little tweaks to the aa inserts
+      yaaay
