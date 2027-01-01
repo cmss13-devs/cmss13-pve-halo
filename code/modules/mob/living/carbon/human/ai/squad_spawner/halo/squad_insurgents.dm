@@ -49,6 +49,7 @@
 		/datum/equipment_preset/insurgent/rifleman = 1,
 	)
 
+
 /datum/human_ai_squad_preset/insurgent/squad
 	name = "Insurgent Squad"
 	desc = "A squad of Insurgent soldiers, led by a Squad Leader."
@@ -56,4 +57,11 @@
 		/datum/equipment_preset/insurgent/rifleman/sl = 1,
 		/datum/equipment_preset/insurgent/rifleman = 2,
 		/datum/equipment_preset/insurgent/technician = 1,
+	)
+
+/datum/human_ai_squad_preset/insurgent/veteran_team
+	name = "Insurgent Veteran Team"
+	desc = "A pair of highly trained Insurgent soldiers, typically employed as bodyguards or the tip of the spear among more powerful cells."
+	ai_to_spawn = list(
+		/datum/equipment_preset/insurgent/elite_rifleman = 2,
 	)
