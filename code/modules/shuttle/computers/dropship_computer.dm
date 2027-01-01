@@ -644,6 +644,11 @@
 	icon = 'icons/halo/obj/structures/machinery/64x64computer.dmi'
 	icon_state = "pelican_drive"
 
+/obj/structure/machinery/computer/shuttle/dropship/flight/dingo
+	name = "CB9-Dingo Navigation Controls"
+	icon = 'icons/halo/obj/structures/machinery/bumblebee_computer.dmi'
+	icon_state = "console_on"
+
 /obj/structure/machinery/computer/shuttle/dropship/flight/laptop
 	name = "\improper Dropship Remote-Flight Laptop"
 	desc = "A laptop loaded with flight control software that has a customized keyboard."

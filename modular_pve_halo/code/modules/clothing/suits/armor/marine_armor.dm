@@ -145,6 +145,7 @@
 
 /obj/item/clothing/suit/marine/unsc/odst/insurrection
 	name = "\improper scavenged M70DT ODST BDU"
+	desc = "A somewhat refurbished set of armour that was once meant to be used by the ODST's. Despite all the wear and tear, what remains offers high protection to the enterprising insurgent."
 	icon_state = "odst_insurgent"
 	item_state = "odst_insurgent"
 	valid_accessory_slots = list(ACCESSORY_SLOT_MEDAL, ACCESSORY_SLOT_PAINT, ACCESSORY_SLOT_M3UTILITY, ACCESSORY_SLOT_PONCHO)
