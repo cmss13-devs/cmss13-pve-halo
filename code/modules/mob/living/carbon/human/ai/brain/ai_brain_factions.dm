@@ -2716,6 +2716,17 @@
 		"Back me up.",
 		"Bloody bastards!",
 		"All units open fire!",
+		"10-19!",
+		"Unit in contact!",
+		"10-30 Alpha!",
+		"10-30 Foxtrot!",
+		"10-30 Victor!",
+		"Get the fuck down!",
+		"Take them out!",
+		"Got visual!",
+		"You're fucked!",
+		"Drop 'em!",
+		"Engaging!",
 	)
 	exit_combat_lines = list(
 		"Sweep and clear.",
@@ -2730,9 +2741,14 @@
 		"Jesus Christ...",
 		"Put 'em on safe and let them hang, guys.",
 		"And we're just getting started!",
-		"Keep your voices down. There might be scouts around.",
+		"Keep your voices down. There might be more around.",
 		"Ya know, I really like my job way too much.",
 		"I need another pair of pants.",
+		"10-4.",
+		"10-24",
+		"No more visual.",
+		"Dealt with...",
+		"God, I need a breather.",
 	)
 	squad_member_death_lines = list(
 		"Man down!",
@@ -2754,6 +2770,9 @@
 		"We're getting slaughtered!",
 		"You killed them. YOU BASTARDS!",
 		"Bloody hell!",
+		"Backup! Where's our backup!",
+		"10-33!",
+		"We're dying out here!",
 	)
 	reload_lines = list(
 		"Reloading!",
@@ -2765,6 +2784,21 @@
 		"Reloadi- Oops, dropped my mag there.",
 		"Dammit, I'm dry!",
 		"Should've spent more time on the range..!",
+		"Swapping magazine!",
+		"I'm dry!",
+	)
+	reload_internal_mag_lines = list(
+		"RELOADING!",
+		"Reloading!",
+		"I'm out!",
+		"Cover me, down to harsh language here!",
+		"Cover me, reloading!",
+		"I'm dry! Reloading!",
+		"Reloadi- Oops, dropped a shell there.",
+		"Dammit, I'm dry!",
+		"Should've spent more time on the range..!",
+		"Loading shells!",
+		"I'm dry!",
 	)
 	grenade_thrown_lines = list(
 		"Grenade!",
@@ -2773,6 +2807,7 @@
 		"Banger, out!",
 		"Suck on this!",
 		"Hope I don't blow myself up with this!",
+		"Banger!",
 	)
 	need_healing_lines = list(
 		"SHIT!",
@@ -2796,6 +2831,7 @@
 		"My insides aren't supposed to be outside, right?",
 		"Urgh...",
 		"Leaking a little, here!",
+		"I'm hit! I'm hit!",
 	)
 
 /datum/human_ai_faction/oni
@@ -2876,7 +2912,6 @@
 		"Is it over?",
 		"I wonder if aliens have insurance?",
 		"And to think I volunteered for this!",
-		"I could've stayed home.",
 		"That was too damn close.",
 		"We're just getting started!",
 		"Keep your voices down. There might be more around.",
@@ -2915,7 +2950,7 @@
 		"They're hit! They're hit!",
 		"We lost one!",
 		"Put these bastards into the ground.",
-		"They're going to answer for that one",
+		"They're going to answer for that one.",
 		"Hold your ground!",
 	)
 	reload_lines = list(
@@ -2938,11 +2973,11 @@
 		"RELOADING!",
 		"Reloading!",
 		"Cover me, reloading!",
-		"NEED COVERING FIRE!",
-		"COVER MY FUCKIN' ASS, RELOADING!",
-		"COVER ME!",
-		"RED! RED!-- GREEN!",
-		"I'M RED!",
+		"Need covering fire!",
+		"Cover me, reloading!",
+		"Cover me!",
+		"Red! Red!-- Green!",
+		"I'm red!",
 		"RED!",
 		"Foxtrot! Empty!",
 		"I'm dry!",
