@@ -159,6 +159,10 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/caves/north_west_caves)
+"aay" = (
+/obj/item/ammo_magazine/handful/shotgun/beanbag/riot,
+/turf/open/floor/strata,
+/area/lv759/indoors/colonial_marshals/armory)
 "aaz" = (
 /obj/structure/machinery/camera/autoname/lz_camera,
 /turf/open/floor/plating,
@@ -1167,7 +1171,6 @@
 	pixel_y = 10
 	},
 /obj/effect/decal/cleanable/blood/gibs/limb,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/disposalpipe/segment{
 	dir = 8
 	},
@@ -1181,10 +1184,6 @@
 /area/lv759/indoors/caves/south_east_caves)
 "adn" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 3;
-	pixel_y = 8
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_y = 15;
 	pixel_x = -14
@@ -1197,10 +1196,6 @@
 /area/lv759/outdoors/landing_zone_2)
 "adp" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -10;
-	pixel_y = -8
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2";
 	pixel_x = -9
@@ -1210,7 +1205,6 @@
 "adq" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/landmark/corpsespawner/hybrisa/kelland_miner,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/south)
 "adr" = (
@@ -1288,7 +1282,6 @@
 /area/lv759/indoors/garage_workshop)
 "adB" = (
 /obj/effect/landmark/corpsespawner/hybrisa/kelland_miner,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_y = 15;
 	pixel_x = -14
@@ -1296,16 +1289,12 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer3,
 /area/lv759/indoors/caves/east_caves)
 "adC" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -6
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 6
 	},
 /turf/open/floor/prison,
 /area/lv759/indoors/spaceport/communications_office)
 "adD" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
@@ -1322,7 +1311,6 @@
 	},
 /area/lv759/indoors/spaceport/starglider)
 "adF" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_y = 15;
 	pixel_x = -14
@@ -1332,10 +1320,6 @@
 	pixel_y = 8
 	},
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
-/area/lv759/indoors/caves/east_caves)
-"adG" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/auto_turf/hybrisa_auto_turf/layer3,
 /area/lv759/indoors/caves/east_caves)
 "adH" = (
 /obj/structure/prop/invuln/minecart_tracks/bumper{
@@ -2052,13 +2036,6 @@
 	},
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/indoors/caves/south_west_caves)
-"afv" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -5;
-	pixel_y = -14
-	},
-/turf/open/floor/plating,
-/area/lv759/indoors/caves/south_caves)
 "afw" = (
 /obj/structure/prop/hybrisa/cavedecor/stalagmite3{
 	pixel_x = 9;
@@ -2386,14 +2363,6 @@
 	},
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/indoors/caves/south_east_caves)
-"ago" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -3;
-	pixel_y = 6
-	},
-/turf/open/floor/plating,
-/area/lv759/indoors/mining_outpost/south)
 "agp" = (
 /obj/structure/largecrate/random/case/small,
 /turf/open/floor/hybrisa/engineership/engineer_floor13/north,
@@ -3267,10 +3236,6 @@
 /area/lv759/indoors/caves/north_caves/east)
 "aiG" = (
 /obj/effect/decal/cleanable/blood/gibs/limb,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -4;
-	pixel_y = -6
-	},
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
 /obj/structure/pipes/standard/manifold/hidden/dark{
 	dir = 8
@@ -3473,13 +3438,6 @@
 /obj/structure/pipes/standard/manifold/hidden/dark,
 /turf/open/floor/strata/multi_tiles,
 /area/lv759/indoors/spaceport/docking_bay_1)
-"ajf" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -7;
-	pixel_y = 5
-	},
-/turf/open/floor/prison/ramptop,
-/area/lv759/indoors/caves/wy_research_complex_entrance)
 "ajg" = (
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -3491,16 +3449,6 @@
 /obj/structure/window/framed/hybrisa/marshalls/reinforced,
 /turf/open/floor/plating,
 /area/lv759/indoors/colonial_marshals/head_office)
-"aji" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 10;
-	pixel_y = -7
-	},
-/obj/effect/decal/cleanable/hybrisa/bloodtrail{
-	dir = 4
-	},
-/turf/open/floor/hybrisa/tile/tilebeige,
-/area/lv759/indoors/colonial_marshals/hallway_central)
 "ajj" = (
 /obj/structure/machinery/door/airlock/almayer/maint/colony/autoname,
 /turf/open/floor/plating,
@@ -6732,7 +6680,6 @@
 /area/lv759/indoors/colonial_marshals/hallway_central)
 "arY" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
 /obj/structure/closet,
 /obj/item/clothing/accessory/patch/upp,
 /obj/item/clothing/accessory/patch/royal_marines,
@@ -6764,10 +6711,6 @@
 /turf/open/floor/hybrisa/tile/tilebeige,
 /area/lv759/indoors/jacks_surplus)
 "asj" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/limb,
 /turf/open/hybrisa/street/sidewalk/east,
 /area/lv759/outdoors/colony_streets/south_east_street)
@@ -7153,10 +7096,6 @@
 /obj/item/trash/cigbutt{
 	pixel_x = -10;
 	pixel_y = 7
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -11;
-	pixel_y = -9
 	},
 /obj/effect/decal/hybrisa/deco_edging{
 	dir = 4;
@@ -7923,7 +7862,6 @@
 /obj/effect/hybrisa/misc/fake/wire/blue{
 	pixel_x = -4
 	},
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/corsat,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "aBI" = (
@@ -8052,7 +7990,6 @@
 /area/lv759/outdoors/colony_streets/north_street)
 "aDa" = (
 /obj/effect/decal/cleanable/blood/gibs/down,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/barricade/handrail/hybrisa/road/metal/metaldark{
 	pixel_y = -2
@@ -8191,10 +8128,6 @@
 "aDW" = (
 /obj/item/weapon/gun/shotgun/pump/halo/m90/police{
 	current_mag = /obj/item/ammo_magazine/internal/shotgun/m90/unloaded
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -6;
-	pixel_y = -4
 	},
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -8527,9 +8460,6 @@
 /obj/structure/bed/bedroll{
 	dir = 10
 	},
-/obj/effect/decal/cleanable/blood{
-	layer = 3
-	},
 /obj/item/prop/colony/usedbandage{
 	dir = 4
 	},
@@ -8734,9 +8664,6 @@
 	icon_state = "docstriping";
 	color = "#d3d3d3"
 	},
-/obj/effect/decal/cleanable/blood{
-	pixel_y = 8
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 7;
 	pixel_y = 30
@@ -8922,7 +8849,6 @@
 /obj/effect/decal/hybrisa/tiretrack{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "aJe" = (
@@ -9210,7 +9136,6 @@
 "aLz" = (
 /obj/structure/machinery/light/small/blue,
 /obj/structure/bed/roller,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/red/north,
 /area/lv759/indoors/hospital/icu)
 "aLA" = (
@@ -9351,9 +9276,6 @@
 /area/lv759/outdoors/colony_streets/east_central_street)
 "aMQ" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/item/trash/cigbutt,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/blood/gibs/body,
@@ -9834,7 +9756,6 @@
 /turf/open/floor/almayer/blackfull/west,
 /area/lv759/bunker/checkpoint)
 "aQI" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/prop/hybrisa/airport/deadpilot1,
 /obj/structure/bed/chair/vehicle/white{
 	pixel_x = -8
@@ -9988,15 +9909,6 @@
 "aRR" = (
 /turf/open/hybrisa/street/sidewalk/northwest,
 /area/lv759/outdoors/landing_zone_2)
-"aRU" = (
-/obj/effect/decal/hybrisa/road/road_edge{
-	icon_state = "road_edge_decal3"
-	},
-/obj/effect/decal/hybrisa/road/lines3,
-/obj/effect/decal/hybrisa/road/lines4,
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/south_east_street)
 "aRV" = (
 /obj/effect/decal/hybrisa/road/lines1,
 /obj/effect/decal/cleanable/hybrisa/dirt,
@@ -10037,9 +9949,6 @@
 /turf/open/hybrisa/street/cement2,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "aSk" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 9
-	},
 /obj/structure/prop/hybrisa/misc/blood/blood2{
 	dir = 8;
 	pixel_y = 30;
@@ -10434,10 +10343,6 @@
 /obj/effect/landmark/lv624/fog_blocker/short,
 /turf/open/floor/plating,
 /area/lv759/indoors/landing_zone_2/kmcc_hub_lounge_north)
-"aUU" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/prison/ramptop,
-/area/lv759/indoors/caves/wy_research_complex_entrance)
 "aVc" = (
 /obj/structure/surface/table/reinforced/almayer_B,
 /obj/structure/machinery/microwave{
@@ -11005,10 +10910,6 @@
 	},
 /turf/open/floor/prison/floor_marked,
 /area/lv759/indoors/spaceport/starglider)
-"aZZ" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/auto_turf/hybrisa_auto_turf/layer1,
-/area/lv759/outdoors/caveplateau)
 "baa" = (
 /obj/structure/machinery/power/terminal{
 	dir = 1
@@ -11253,7 +11154,6 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/sanitation,
 /turf/open/hybrisa/street/sidewalk/east,
 /area/lv759/outdoors/colony_streets/east_central_street)
@@ -11614,7 +11514,6 @@
 	pixel_x = -4;
 	pixel_y = 3
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/prison,
 /area/lv759/indoors/caves/sensory_tower)
 "bes" = (
@@ -11708,7 +11607,6 @@
 /area/lv759/indoors/colonial_marshals/prisoners_recreation_area)
 "bfm" = (
 /obj/structure/bed/portable_surgery,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "bfn" = (
@@ -13002,11 +12900,6 @@
 /area/lv759/indoors/bar)
 "bpi" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	layer = 3;
-	pixel_x = -25;
-	pixel_y = -9
-	},
 /obj/item/device/flashlight/lamp/tripod/grey{
 	on = 0
 	},
@@ -14133,7 +14026,6 @@
 /turf/open/floor/almayer/blackfull/west,
 /area/lv759/indoors/wy_research_complex/mainlabs)
 "bxw" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/trash/cigbutt{
 	pixel_x = 1;
 	pixel_y = 8
@@ -15290,7 +15182,6 @@
 /area/lv759/indoors/meridian/meridian_office)
 "bGE" = (
 /obj/effect/landmark/corpsespawner/hybrisa/kelland_miner,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating,
 /area/lv759/indoors/caves/south_caves)
 "bGG" = (
@@ -16268,7 +16159,6 @@
 /obj/item/stack/rods,
 /obj/effect/decal/hybrisa/tiretrack,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /obj/structure/prop/hybrisa/vehicles/Meridian/Orange{
 	icon_state = "meridian_orange_damage_2";
@@ -16432,13 +16322,6 @@
 /obj/structure/window/framed/corsat,
 /turf/open/floor/plating,
 /area/lv759/indoors/wy_research_complex/medical_annex)
-"bPN" = (
-/obj/effect/decal/cleanable/blood,
-/obj/structure/disposalpipe/segment{
-	dir = 8
-	},
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/lv759/outdoors/colony_streets/central_streets)
 "bPO" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "E";
@@ -16725,7 +16608,6 @@
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/caves/comms_tower)
 "bRM" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -16832,9 +16714,6 @@
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/caves/north_west_caves)
 "bSI" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
 /obj/structure/stairs{
 	color = "#a6aeab";
 	dir = 4
@@ -16993,7 +16872,6 @@
 /turf/open/floor/prison/darkbrown2/north,
 /area/lv759/indoors/power_plant/south_hallway)
 "bTx" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/core,
 /obj/effect/landmark/corpsespawner/hybrisa/nspa_constable,
 /turf/open/hybrisa/street/cement3,
@@ -17323,9 +17201,6 @@
 	pixel_x = -11
 	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
 /obj/structure/prop/hybrisa/misc/blood/blood1{
 	pixel_y = 32;
 	layer = 3.6;
@@ -17839,16 +17714,6 @@
 "bYL" = (
 /turf/open/floor/prison/darkbrown2/northwest,
 /area/lv759/indoors/power_plant/south_hallway)
-"bYM" = (
-/obj/structure/pipes/standard/manifold/hidden/dark{
-	dir = 1
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 7;
-	pixel_y = -16
-	},
-/turf/open/floor/hybrisa/tile/tilebeige,
-/area/lv759/indoors/colonial_marshals/hallway_central)
 "bYO" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
@@ -18125,9 +17990,6 @@
 /obj/item/weapon/gun/shotgun/pump/halo/m90/police{
 	current_mag = /obj/item/ammo_magazine/internal/shotgun/m90/unloaded
 	},
-/obj/effect/decal/cleanable/blood{
-	layer = 3
-	},
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/indoors/caves/north_west_caves)
 "cax" = (
@@ -18294,7 +18156,6 @@
 	dir = 4;
 	pixel_y = 8
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/indoors/caves/east_caves)
 "cbG" = (
@@ -18422,13 +18283,6 @@
 /obj/effect/decal/hybrisa/warning/redandwhite_E,
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/caves/central_caves)
-"ccA" = (
-/obj/item/trash/cigbutt,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 13
-	},
-/turf/open/floor/hybrisa/tile/tilebeigecheckered,
-/area/lv759/indoors/apartment/eastfoyer)
 "ccC" = (
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -18741,7 +18595,6 @@
 /area/lv759/indoors/power_plant/workers_canteen_kitchen)
 "cfy" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/prop/hybrisa/vehicles/Meridian/Red{
 	icon_state = "meridian_red_damage_2";
 	health = 1750;
@@ -19831,9 +19684,6 @@
 /area/lv759/indoors/bar/entertainment)
 "cnP" = (
 /obj/structure/bed/roller,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
 /obj/item/prop/colony/usedbandage{
 	dir = 4
 	},
@@ -20025,7 +19875,6 @@
 	pixel_x = 10;
 	pixel_y = 21
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/item/clothing/head/hardhat/red/kelland{
 	pixel_y = 12;
 	pixel_x = 4
@@ -20131,13 +19980,6 @@
 	},
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/head_research_office)
-"cqm" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 3;
-	pixel_y = -7
-	},
-/turf/open/floor/strata,
-/area/lv759/indoors/colonial_marshals/hallway_north_locker)
 "cqo" = (
 /obj/structure/surface/table/reinforced/black,
 /obj/item/reagent_container/food/drinks/coffeecup{
@@ -20382,7 +20224,6 @@
 	color = "#550d0d"
 	},
 /obj/effect/decal/cleanable/blood/gibs/limb,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/floor/plating/platingdmg3/west,
@@ -20755,7 +20596,6 @@
 /area/lv759/outdoors/colony_streets/south_east_street)
 "cvn" = (
 /obj/item/tool/surgery/scalpel,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/south_west_street)
@@ -20906,7 +20746,6 @@
 /turf/open/floor/prison/ramptop,
 /area/lv759/indoors/caves/wy_research_complex_entrance)
 "cwg" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
@@ -21104,10 +20943,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/prison/darkyellow2/west,
 /area/lv759/indoors/garage_workshop)
-"cxO" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/plating,
-/area/lv759/indoors/mining_outpost/south)
 "cxR" = (
 /obj/structure/machinery/colony_floodlight/traffic/alt{
 	dir = 4;
@@ -21923,7 +21758,6 @@
 /turf/open/hybrisa/street/sidewalk/northwest,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "cDN" = (
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating,
 /area/lv759/indoors/weymart/backrooms)
 "cDV" = (
@@ -22025,11 +21859,6 @@
 	},
 /turf/open/hybrisa/street/cement3,
 /area/lv759/outdoors/colony_streets/south_east_street)
-"cEt" = (
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/ammo_casing/bullet,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/south_west_street)
 "cEu" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "E";
@@ -22944,9 +22773,6 @@
 /area/lv759/indoors/spaceport/docking_bay_1)
 "cKY" = (
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
 /obj/item/tank/oxygen/yellow,
 /obj/structure/pipes/standard/manifold/hidden/dark{
 	dir = 8
@@ -23321,7 +23147,6 @@
 /turf/open/floor/strata/multi_tiles/southeast,
 /area/lv759/indoors/weymart)
 "cNE" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/barricade/handrail/wire{
 	dir = 4
 	},
@@ -23396,11 +23221,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/strata/blue3/west,
 /area/lv759/indoors/spaceport/docking_bay_2)
-"cNQ" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/prison/floor_plate/southwest,
-/area/lv759/outdoors/colony_streets/south_west_street)
 "cNR" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/metal/metalwhitefull,
@@ -23524,9 +23344,6 @@
 /turf/open/floor/corsat/officetiles,
 /area/lv759/bunker/checkpoint)
 "cOw" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 1
 	},
@@ -23575,9 +23392,6 @@
 /turf/open/hybrisa/street/underground_unweedable,
 /area/lv759/outdoors/colony_streets/north_east_street)
 "cOY" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gibarm_flesh"
-	},
 /obj/structure/bed/chair/dropship/pilot{
 	dir = 1
 	},
@@ -24067,7 +23881,6 @@
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/outdoors/colony_streets/central_streets)
 "cSc" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/manifold/hidden/dark{
 	dir = 4
 	},
@@ -24338,9 +24151,6 @@
 /obj/structure/prop/hybrisa/misc/buildinggreebliessmall{
 	pixel_x = -2;
 	pixel_y = 20
-	},
-/obj/effect/decal/cleanable/blood{
-	layer = 3
 	},
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/indoors/caves/north_west_caves)
@@ -25457,10 +25267,6 @@
 /turf/open/floor/almayer/blackfull/west,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "dcC" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 8;
-	pixel_y = -3
-	},
 /obj/structure/machinery/light{
 	dir = 1
 	},
@@ -25896,7 +25702,6 @@
 /turf/open/floor/prison/whitegreenfull,
 /area/lv759/indoors/hospital/central_hallway)
 "dfr" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/largecrate/random/mini{
 	pixel_x = -7;
 	pixel_y = 16
@@ -26940,9 +26745,6 @@
 /area/lv759/outdoors/colony_streets/north_street)
 "dmV" = (
 /obj/item/ammo_magazine/handful/shotgun/buckshot,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/indoors/caves/north_west_caves)
 "dmY" = (
@@ -26967,10 +26769,6 @@
 	},
 /turf/open/floor/corsat/officesquares,
 /area/lv759/indoors/recycling_plant_waste_disposal_incinerator)
-"dng" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/sidewalk/west,
-/area/lv759/outdoors/colony_streets/north_west_street)
 "dnl" = (
 /obj/item/tool/warning_cone{
 	pixel_y = 17
@@ -27089,9 +26887,6 @@
 /area/lv759/indoors/colonial_marshals/prisoners_foyer)
 "doI" = (
 /obj/item/ammo_magazine/rifle/mar40,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -27453,10 +27248,6 @@
 /obj/effect/decal/cleanable/hybrisa/trash{
 	icon_state = "trash_4";
 	pixel_y = 12
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 3;
-	pixel_y = 4
 	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /turf/open/floor/prison,
@@ -28140,13 +27931,6 @@
 	},
 /turf/open/floor/strata/orange_edge,
 /area/lv759/indoors/spaceport/docking_bay_1)
-"dwd" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 12
-	},
-/turf/open/floor/prison/whitegreen,
-/area/lv759/indoors/hospital/east_hallway)
 "dwe" = (
 /obj/structure/pipes/standard/manifold/hidden/dark{
 	dir = 1
@@ -28155,10 +27939,6 @@
 /area/lv759/indoors/apartment/westfoyer)
 "dwg" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = 4
-	},
 /obj/effect/decal/hybrisa/deco_edging{
 	dir = 1;
 	color = "#7e7d72"
@@ -28245,19 +28025,10 @@
 /turf/open/floor/strata/multi_tiles/southeast,
 /area/lv759/indoors/wy_research_complex/hangarbay)
 "dwT" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gibleg";
-	pixel_x = -3;
-	pixel_y = 5
-	},
 /obj/structure/bed/roller,
 /obj/effect/decal/hybrisa/deco_edging{
 	dir = 1;
 	color = "#bbbaae"
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -13;
-	pixel_y = -14
 	},
 /turf/open/hybrisa/street/cement2,
 /area/lv759/outdoors/colony_streets/east_central_street)
@@ -28503,10 +28274,6 @@
 /area/lv759/outdoors/colony_streets/east_central_street)
 "dzv" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = 6
-	},
 /turf/open/hybrisa/street/cement2,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "dzK" = (
@@ -28730,13 +28497,6 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/caves/north_east_caves_comms_2)
 "dBB" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 12
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
 /obj/structure/prop/hybrisa/misc/blood/blood2{
 	dir = 4;
 	pixel_y = 30
@@ -29154,7 +28914,6 @@
 	},
 /obj/item/reagent_container/hypospray/autoinjector/empty/skillless/medium,
 /obj/structure/bed/roller,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/central_streets)
 "dFz" = (
@@ -29186,10 +28945,6 @@
 /turf/open/floor/hybrisa/metal/zbrownfloor1,
 /area/lv759/indoors/meridian/meridian_office)
 "dGd" = (
-/obj/effect/decal/cleanable/blood{
-	dir = 4;
-	icon_state = "gib6"
-	},
 /obj/item/tool/surgery/scalpel,
 /obj/effect/decal/cleanable/hybrisa/trash{
 	icon_state = "trash_3"
@@ -29855,7 +29610,6 @@
 	pixel_x = -20
 	},
 /obj/structure/closet/crate/trashcart,
-/obj/effect/decal/cleanable/blood,
 /obj/item/prop/colony/usedbandage{
 	dir = 1
 	},
@@ -30018,9 +29772,6 @@
 /obj/item/stool{
 	pixel_x = -4;
 	pixel_y = 23
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
 	},
 /obj/structure/machinery/light/small{
 	dir = 1;
@@ -30501,7 +30252,6 @@
 /area/lv759/bunker/checkpoint)
 "dQB" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -30569,7 +30319,6 @@
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "3"
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/medical_decals{
 	dir = 4;
 	icon_state = "triagedecaldir";
@@ -31144,11 +30893,6 @@
 /obj/effect/spawner/random/technology_scanner,
 /turf/open/floor/strata/cyan4/east,
 /area/lv759/indoors/wy_research_complex/weaponresearchlab)
-"dVF" = (
-/obj/effect/decal/cleanable/blood,
-/obj/structure/pipes/standard/simple/hidden/dark,
-/turf/open/floor/prison,
-/area/lv759/indoors/caves/wy_research_complex_entrance)
 "dVG" = (
 /obj/structure/blocker/invisible_wall,
 /turf/open/floor/hybrisa/engineership/pillars/west/pillarwest1,
@@ -31217,13 +30961,6 @@
 	pixel_y = 2;
 	buckling_x = 12;
 	buckling_y = 2
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gibarm_flesh"
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -5;
-	pixel_y = 3
 	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /turf/open/floor/hybrisa/carpet/carpet_colorable/blue,
@@ -31350,11 +31087,6 @@
 	color = "#d3d3d3"
 	},
 /obj/structure/bed/roller,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl1";
-	pixel_x = 7;
-	pixel_y = 6
-	},
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "dXl" = (
@@ -31556,10 +31288,6 @@
 /turf/open/floor/prison/whitegreen/north,
 /area/lv759/indoors/weymart)
 "dYH" = (
-/obj/effect/decal/cleanable/blood{
-	dir = 4;
-	icon_state = "gib6"
-	},
 /obj/structure/machinery/door/airlock/hybrisa/generic_solid/autoname{
 	dir = 1
 	},
@@ -31671,7 +31399,6 @@
 	pixel_y = 19
 	},
 /obj/item/reagent_container/hypospray/autoinjector/emergency,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/hybrisa/tile/tilewhitecheckered,
 /area/lv759/indoors/wy_research_complex/medical_annex)
 "dZt" = (
@@ -32087,10 +31814,6 @@
 	},
 /turf/open/floor/almayer/plating/northeast,
 /area/lv759/indoors/power_plant/geothermal_generators)
-"ecR" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/almayer/plate,
-/area/lv759/indoors/weyyu_office)
 "ecS" = (
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -32837,11 +32560,6 @@
 /turf/open/floor/hybrisa/tile/tilebeigecheckered,
 /area/lv759/indoors/apartment/eastfoyer)
 "eik" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "xgib1";
-	pixel_x = 12;
-	pixel_y = 16
-	},
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/indoors/caves/comms_tower)
 "ein" = (
@@ -32988,7 +32706,6 @@
 /turf/open/floor/hybrisa/metal/zbrownfloor_corner/west,
 /area/lv759/indoors/meridian/meridian_office)
 "eju" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/prop/hybrisa/misc/blood/blood3{
 	pixel_x = -9;
@@ -33108,7 +32825,6 @@
 /turf/closed/wall/hybrisa/spaceport,
 /area/lv759/indoors/spaceport/docking_bay_2)
 "ekb" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/trash/hybrisa/cuppa_joes/empty_cup,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -34370,7 +34086,6 @@
 /obj/structure/machinery/light{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/hybrisa/metal/bluemetal1,
 /area/lv759/indoors/weyyu_office)
 "eui" = (
@@ -34736,7 +34451,6 @@
 /turf/open/shuttle/escapepod/floor1,
 /area/lv759/oob)
 "ewY" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/manifold/hidden/dark{
 	dir = 1
 	},
@@ -34995,12 +34709,7 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/central_streets)
 "eyJ" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 12
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /turf/open/floor/hybrisa/tile/tilegreen,
 /area/lv759/indoors/garage_reception)
@@ -36043,12 +35752,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/metal/zbrownfloor1/west,
 /area/lv759/indoors/meridian/meridian_office)
-"eIv" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
-/turf/open/floor/strata/multi_tiles/southeast,
-/area/lv759/indoors/spaceport/docking_bay_1)
 "eIA" = (
 /obj/structure/prop/invuln/lattice_prop{
 	icon_state = "lattice3";
@@ -36085,12 +35788,6 @@
 /turf/open/floor/hybrisa/metal/grated/east,
 /area/lv759/outdoors/landing_zone_1)
 "eIG" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gibleg"
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
 /obj/structure/pipes/standard/manifold/hidden/dark{
 	dir = 8
 	},
@@ -36320,9 +36017,6 @@
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/central_streets)
 "eKg" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gibleg"
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -36369,7 +36063,6 @@
 /turf/closed/wall/hybrisa/colony,
 /area/lv759/indoors/hotel/hotel_rooms)
 "eKE" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/prop/helmetgarb/spent_buckshot,
 /turf/open/floor/hybrisa/carpet/rug_colorable/blue/northwest,
@@ -36991,12 +36684,6 @@
 	},
 /turf/open/floor/strata/orange_edge/east,
 /area/lv759/indoors/wy_research_complex/hangarbay)
-"ePA" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
-/turf/open/floor/hybrisa/metal/yellow_warning_floor,
-/area/lv759/indoors/spaceport/docking_bay_1)
 "ePE" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
@@ -37039,7 +36726,6 @@
 /turf/open/floor/plating/plating_catwalk,
 /area/lv759/indoors/wy_research_complex/securitycommand)
 "eQe" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/core,
 /obj/effect/decal/hybrisa/deco_edging{
 	color = "#bbbaae"
@@ -37070,11 +36756,6 @@
 "eQw" = (
 /turf/open/floor/plating,
 /area/lv759/indoors/meridian/meridian_factory)
-"eQx" = (
-/obj/structure/fence/dark,
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/plating/platingdmg1,
-/area/lv759/indoors/caves/south_caves)
 "eQy" = (
 /obj/item/trash/cigbutt,
 /obj/effect/decal/cleanable/hybrisa/trash{
@@ -37336,11 +37017,6 @@
 /turf/open/floor/hybrisa/tile/tilegrey,
 /area/lv759/indoors/hospital/morgue)
 "eSl" = (
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 12
-	},
 /obj/structure/machinery/light,
 /obj/structure/bed/roller/hospital_empty/bigrollerbloodempty{
 	dir = 8;
@@ -37436,10 +37112,6 @@
 	},
 /turf/open/floor/strata/orange_cover,
 /area/lv759/indoors/wy_research_complex/hangarbay)
-"eTa" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/plating/platingdmg1,
-/area/lv759/indoors/caves/north_east_caves)
 "eTi" = (
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/almayer/cargo_arrow/north,
@@ -37683,10 +37355,6 @@
 	},
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
-	},
-/obj/structure/sign/banners/twe_flag{
-	pixel_y = 60;
-	pixel_x = -18
 	},
 /turf/open/floor/kutjevo/fake_wood,
 /area/lv759/indoors/bar)
@@ -38183,7 +37851,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/dirt/greenglow{
 	color = "#140400";
 	name = "dirt";
@@ -38449,9 +38116,6 @@
 /area/lv759/indoors/caves/comms_tower)
 "fbg" = (
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "xsplatter1"
-	},
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/central_streets)
 "fbo" = (
@@ -39801,9 +39465,6 @@
 /obj/effect/decal/hybrisa/road/road_stop{
 	icon_state = "stop_decal5"
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/effect/decal/cleanable/blood/drip,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_west_street)
@@ -39854,10 +39515,6 @@
 /turf/open/floor/hybrisa/tile/tilewhitecheckered,
 /area/lv759/indoors/apartment/westentertainment)
 "flW" = (
-/obj/effect/decal/cleanable/blood{
-	layer = 3;
-	pixel_x = 24
-	},
 /obj/effect/decal/cleanable/blood/drip,
 /obj/effect/decal/cleanable/blood/drip,
 /obj/effect/decal/ammo_casing/bullet,
@@ -39891,7 +39548,6 @@
 /area/lv759/indoors/caves/north_east_caves)
 "fms" = (
 /obj/structure/bed/roller,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/whitegreen/northwest,
 /area/lv759/indoors/hospital/emergency_room)
 "fmy" = (
@@ -40258,11 +39914,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/south_east_street_comms)
-"fps" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/south_east_street)
 "fpu" = (
 /obj/structure/barricade/handrail/hybrisa/road/plastic/red{
 	dir = 1
@@ -40615,13 +40266,6 @@
 "fsi" = (
 /turf/open/floor/prison/cell_stripe/north,
 /area/lv759/indoors/power_plant)
-"fsm" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 10;
-	pixel_y = 4
-	},
-/turf/open/floor/plating,
-/area/lv759/indoors/caves/south_caves)
 "fso" = (
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "3"
@@ -40720,10 +40364,6 @@
 	},
 /turf/open/floor/strata/multi_tiles/southeast,
 /area/lv759/indoors/meridian/meridian_maintenance)
-"fts" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/plating/platingdmg1,
-/area/lv759/indoors/caves/north_east_caves_comms_2)
 "ftv" = (
 /obj/item/tool/warning_cone{
 	pixel_x = -22;
@@ -40918,14 +40558,6 @@
 	},
 /turf/open/floor/plating,
 /area/lv759/indoors/hospital/maintenance_north)
-"fux" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/structure/bed/hybrisa/prisonbed{
-	dir = 4
-	},
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/strata,
-/area/lv759/indoors/colonial_marshals/prisoners_cells)
 "fuy" = (
 /obj/item/stack/rods{
 	pixel_y = 14
@@ -41095,11 +40727,6 @@
 /obj/effect/decal/hybrisa/road/lines2,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/landing_zone_2)
-"fvI" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/sidewalk/west,
-/area/lv759/outdoors/colony_streets/south_east_street)
 "fvK" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/hybrisa/trash{
@@ -41423,7 +41050,6 @@
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "3"
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "fyk" = (
@@ -41630,7 +41256,6 @@
 /turf/open/floor/hybrisa/tile/supermartfloor1,
 /area/lv759/indoors/weymart)
 "fzJ" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/landmark/corpsespawner/hybrisa/medical_doctor_corpse,
 /turf/open/floor/prison/whitegreen,
@@ -42191,13 +41816,6 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_street)
-"fDP" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 1;
-	pixel_y = 18
-	},
-/turf/open/floor/prison/floor_plate/southwest,
-/area/lv759/indoors/caves/wy_research_complex_entrance)
 "fDR" = (
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/outdoors/colony_streets/north_street)
@@ -42234,7 +41852,6 @@
 /obj/structure/bed/roller,
 /obj/structure/closet/bodybag,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalkfull,
 /area/lv759/outdoors/colony_streets/central_streets)
 "fEo" = (
@@ -42345,7 +41962,6 @@
 /area/lv759/indoors/spaceport/heavyequip)
 "fFh" = (
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/strata/orange_edge/west,
 /area/lv759/indoors/spaceport/docking_bay_1)
 "fFj" = (
@@ -42805,9 +42421,7 @@
 	color = "#5d524b";
 	alpha = 155
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/body,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/generic{
 	color = "#5d524b";
 	alpha = 155
@@ -42870,7 +42484,6 @@
 	pixel_y = 5
 	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/item/shard,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
@@ -42943,7 +42556,6 @@
 "fJD" = (
 /obj/effect/decal/hybrisa/tiretrack,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian_office,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /turf/open/hybrisa/street/roadlines4,
 /area/lv759/outdoors/colony_streets/south_east_street)
@@ -43130,7 +42742,6 @@
 /area/lv759/indoors/caves/wy_research_complex_entrance)
 "fLG" = (
 /obj/effect/landmark/corpsespawner/hybrisa/scientist_xenoarchaeologist,
-/obj/effect/decal/cleanable/blood,
 /turf/open/auto_turf/hybrisa_auto_turf/layer1,
 /area/lv759/outdoors/caveplateau)
 "fLT" = (
@@ -43322,10 +42933,6 @@
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/meridian/meridian_maintenance)
 "fNF" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/prop/hybrisa/misc/blood/blood3{
 	pixel_x = -9
 	},
@@ -43564,14 +43171,6 @@
 "fPE" = (
 /turf/closed/wall/hybrisa/colony,
 /area/lv759/indoors/mining_outpost/north_maint)
-"fPH" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -1;
-	pixel_y = -12
-	},
-/obj/structure/pipes/standard/simple/hidden/dark,
-/turf/open/floor/hybrisa/tile/cementflat,
-/area/lv759/indoors/landing_zone_2/kmcc_hub_lounge_hallway)
 "fPP" = (
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -45388,7 +44987,6 @@
 	icon_state = "docstripingdir";
 	color = "#d3d3d3"
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/whitegreen/east,
 /area/lv759/indoors/hospital/emergency_room)
 "gcW" = (
@@ -45788,16 +45386,6 @@
 /obj/structure/barricade/handrail/hybrisa/road/plastic/black,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/north_west_street)
-"gfW" = (
-/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark{
-	pixel_y = -2
-	},
-/obj/effect/decal/cleanable/blood,
-/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark{
-	pixel_y = -5
-	},
-/turf/open/hybrisa/street/sidewalkcenter/north,
-/area/lv759/outdoors/colony_streets/central_streets)
 "ggh" = (
 /obj/structure/platform/metal/kutjevo/west,
 /obj/structure/platform/metal/kutjevo/east,
@@ -46128,9 +45716,6 @@
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/central_streets)
 "giV" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
 /turf/open/floor/prison/whitegreen,
 /area/lv759/indoors/hospital/cryo_room)
 "gjf" = (
@@ -48697,10 +48282,6 @@
 /area/lv759/indoors/spaceport/docking_bay_1)
 "gEK" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	layer = 3;
-	pixel_x = 24
-	},
 /obj/structure/machinery/light/small,
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/south)
@@ -48738,7 +48319,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "gFf" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/shard,
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/north_west_street)
@@ -49174,9 +48754,6 @@
 /obj/structure/machinery/iv_drip{
 	pixel_y = 19
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl1"
-	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/east_central_street)
@@ -49544,9 +49121,6 @@
 /obj/effect/decal/warning_stripes{
 	icon_state = "E";
 	pixel_x = 1
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
 	},
 /turf/open/floor/almayer/research/containment/floor2/west,
 /area/lv759/indoors/wy_research_complex/xenobiology)
@@ -50264,7 +49838,6 @@
 	pixel_x = 10;
 	pixel_y = 21
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/curtain/colorable_transparent{
 	color = "#b3aa9b";
 	alpha = 220;
@@ -50305,13 +49878,6 @@
 	},
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/colonial_marshals/armory_firingrange)
-"gRk" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
-/obj/structure/pipes/standard/simple/hidden/dark,
-/turf/open/floor/strata/orange_cover,
-/area/lv759/indoors/spaceport/docking_bay_1)
 "gRl" = (
 /obj/structure/platform/metal/almayer/north,
 /turf/open/floor/almayer/plate,
@@ -50460,7 +50026,6 @@
 	icon_state = "2"
 	},
 /obj/effect/decal/cleanable/blood/gibs/limb,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
 /obj/structure/prop/hybrisa/misc/urinal/dark{
 	pixel_y = 32
@@ -51056,7 +50621,6 @@
 /area/lv759/indoors/weyyu_office/pressroom)
 "gWK" = (
 /obj/effect/landmark/corpsespawner/hybrisa/kelland_miner,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
@@ -51179,12 +50743,6 @@
 /obj/structure/barricade/sandbags,
 /turf/open/floor/prison/ramptop,
 /area/lv759/indoors/caves/north_west_caves)
-"gXM" = (
-/obj/effect/decal/ammo_casing/bullet,
-/obj/effect/decal/cleanable/blood,
-/obj/structure/pipes/standard/simple/hidden/dark,
-/turf/open/floor/prison,
-/area/lv759/outdoors/colony_streets/south_west_street)
 "gXN" = (
 /obj/structure/platform_decoration/metal/hybrisa/engineer_corner,
 /obj/effect/decal/hybrisa/plating_angled{
@@ -51512,7 +51070,6 @@
 	layer = 3.33;
 	pixel_y = 2
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -51773,12 +51330,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/plating,
 /area/lv759/indoors/caves/north_caves)
-"hcY" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/lv759/indoors/caves/wy_research_complex_entrance)
 "hdf" = (
 /obj/structure/platform/metal/almayer/north,
 /obj/structure/surface/table/almayer{
@@ -51929,7 +51480,6 @@
 /turf/open/hybrisa/street/sidewalk/east,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "heC" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 9
 	},
@@ -51950,10 +51500,6 @@
 /turf/open/floor/almayer/blackfull/west,
 /area/lv759/indoors/wy_research_complex/mainlabs)
 "heM" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -6;
-	pixel_y = -7
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 5
 	},
@@ -52577,9 +52123,6 @@
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/cleanable/blood/drip,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 5
-	},
 /obj/effect/decal/cleanable/blood/gibs/down,
 /turf/open/hybrisa/street/sidewalkcenter/north,
 /area/lv759/outdoors/colony_streets/south_west_street)
@@ -52718,10 +52261,6 @@
 	},
 /turf/open/floor/almayer/black,
 /area/lv759/indoors/wy_research_complex/mainlabs)
-"hkq" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/plating/platingdmg3,
-/area/lv759/indoors/caves/north_east_caves)
 "hks" = (
 /obj/structure/platform/stone/hybrisa/rockdark/north,
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
@@ -53069,10 +52608,6 @@
 /obj/item/tool/soap{
 	pixel_x = 5
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt_2,
 /turf/open/floor/plating/plating_catwalk/aicore/white,
 /area/lv759/indoors/colonial_marshals/prisoners_recreation_area)
@@ -53231,10 +52766,6 @@
 /area/lv759/indoors/hospital/virology)
 "hoE" = (
 /obj/effect/landmark/corpsespawner/hybrisa/scientist_xenoarchaeologist,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -5;
-	pixel_y = -8
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
@@ -53754,9 +53285,6 @@
 /turf/open/floor/hybrisa/metal/bluemetal1/southeast,
 /area/lv759/indoors/landing_zone_1/flight_control_room)
 "hst" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
@@ -54801,7 +54329,6 @@
 /turf/open/floor/strata/blue3/east,
 /area/lv759/indoors/spaceport/docking_bay_2)
 "hBh" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/kelland_miner,
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/caves/north_east_caves)
@@ -55252,7 +54779,6 @@
 	icon_state = "road_edge_decal7"
 	},
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "hEd" = (
@@ -55518,7 +55044,6 @@
 	pixel_x = -1;
 	pixel_y = 1
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian_office,
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/spaceport/starglider)
@@ -55878,13 +55403,6 @@
 /obj/structure/machinery/light/double/blue,
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/lv759/indoors/wy_research_complex/xenobiology)
-"hIQ" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl1"
-	},
-/obj/effect/decal/ammo_casing/bullet,
-/turf/open/floor/prison/ramptop,
-/area/lv759/indoors/caves/north_west_caves)
 "hIR" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/plating/platingdmg3/west,
@@ -55945,7 +55463,6 @@
 	dir = 4;
 	pixel_y = -9
 	},
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/corsat,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "hJi" = (
@@ -56438,7 +55955,6 @@
 	dir = 8;
 	color = "#bbbaae"
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/cement2,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "hNe" = (
@@ -56626,10 +56142,6 @@
 /area/lv759/indoors/caves/central_caves)
 "hOs" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = -1
-	},
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
@@ -56688,9 +56200,6 @@
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "hOD" = (
-/obj/effect/decal/cleanable/blood{
-	layer = 3
-	},
 /obj/structure/bed/roller/hospital/bloody{
 	dir = 1
 	},
@@ -57231,10 +56740,6 @@
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/lv759/indoors/meridian/meridian_managersoffice)
 "hSM" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 1;
-	pixel_y = 5
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -57403,7 +56908,6 @@
 	name = "dirt"
 	},
 /obj/effect/decal/cleanable/blood/oil,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "hUf" = (
@@ -57584,9 +57088,6 @@
 	icon_state = "road_edge_decal4"
 	},
 /obj/effect/decal/hybrisa/road/lines2,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -5
-	},
 /obj/item/prop/colony/usedbandage{
 	dir = 1
 	},
@@ -59348,9 +58849,6 @@
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "3"
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
 /obj/effect/hybrisa/misc/fake/wire/red{
 	dir = 4
 	},
@@ -60045,12 +59543,6 @@
 /turf/open/floor/hybrisa/metal/grated,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "ioG" = (
-/obj/effect/decal/cleanable/blood{
-	dir = 4;
-	icon_state = "gib6";
-	pixel_x = 3;
-	pixel_y = -3
-	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/curtain/colorable_transparent{
 	color = "#22282c";
@@ -60718,9 +60210,6 @@
 /turf/open/floor/prison/ramptop,
 /area/lv759/indoors/landing_zone_2/kmcc_hub_cargo)
 "iuf" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
 /obj/item/prop/colony/usedbandage{
 	dir = 10
 	},
@@ -61036,10 +60525,6 @@
 /area/lv759/indoors/spaceport/flight_control_room)
 "iwb" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	dir = 4;
-	icon_state = "gib6"
-	},
 /obj/structure/prop/hybrisa/vehicles/Meridian/Blue{
 	icon_state = "meridian_blue_damage_2";
 	health = 1750;
@@ -61665,7 +61150,6 @@
 "izJ" = (
 /obj/effect/decal/hybrisa/road/lines1,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/generic{
 	color = "#5d524b";
 	alpha = 155
@@ -63292,7 +62776,6 @@
 	pixel_y = 13
 	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/north_east_street)
 "iMi" = (
@@ -63484,7 +62967,6 @@
 	pixel_y = 1
 	},
 /obj/effect/landmark/corpsespawner/hybrisa/nspa_constable,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -64128,10 +63610,6 @@
 	},
 /turf/open/floor/hybrisa/tile/tilebeige,
 /area/lv759/indoors/colonial_marshals/hallway_central)
-"iTN" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/auto_turf/hybrisa_auto_turf/layer0,
-/area/lv759/indoors/caves/central_caves)
 "iTP" = (
 /obj/item/trash/cigbutt{
 	pixel_x = -3;
@@ -64269,7 +63747,6 @@
 /area/lv759/indoors/weymart/backrooms)
 "iUI" = (
 /obj/item/tool/pickaxe/drill,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating,
 /area/lv759/indoors/caves/south_caves)
 "iUM" = (
@@ -64448,13 +63925,6 @@
 	},
 /turf/closed/wall/hybrisa/colony/reinforced/hull,
 /area/lv759/oob)
-"iWy" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = 10
-	},
-/turf/open/floor/strata,
-/area/lv759/indoors/colonial_marshals/hallway_north_locker)
 "iWA" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/pipes/standard/simple/hidden/dark,
@@ -64809,10 +64279,6 @@
 "iZe" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = 5
 	},
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/prison/cell_stripe/north,
@@ -65250,7 +64716,6 @@
 /area/lv759/indoors/recycling_plant/garage)
 "jco" = (
 /obj/effect/decal/cleanable/blood/gibs/limb,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_west_street)
@@ -65856,11 +65321,6 @@
 	},
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/indoors/caves/east_caves)
-"jgY" = (
-/obj/effect/decal/hybrisa/road/lines2,
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/south_east_street)
 "jhc" = (
 /obj/structure/platform/metal/almayer/north,
 /turf/open/floor/plating/plating_catwalk/prison,
@@ -66114,7 +65574,6 @@
 /turf/open/floor/almayer/black/southeast,
 /area/lv759/indoors/wy_research_complex/head_research_office)
 "jjs" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
 	},
@@ -66144,7 +65603,6 @@
 /obj/effect/decal/hybrisa/road/road_edge,
 /obj/effect/decal/hybrisa/road/lines1,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/hybrisa/doubleroad/lines4{
 	pixel_x = 4
 	},
@@ -66579,7 +66037,6 @@
 /turf/open/floor/strata/orange_edge/north,
 /area/lv759/indoors/spaceport/hallway_east)
 "jms" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/stool{
 	pixel_x = 4;
 	pixel_y = 9
@@ -66618,12 +66075,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/strata/multi_tiles/southeast,
 /area/lv759/indoors/wy_research_complex/hangarbay)
-"jmQ" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "xgib1"
-	},
-/turf/open/auto_turf/hybrisa_auto_turf/layer2,
-/area/lv759/indoors/caves/south_east_caves)
 "jna" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/trash/cigbutt,
@@ -66720,10 +66171,6 @@
 /turf/open/floor/corsat,
 /area/lv759/indoors/spaceport/maintenance_east)
 "jnX" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -9;
-	pixel_y = -8
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 5
 	},
@@ -66964,7 +66411,6 @@
 	dir = 8
 	},
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/strata_decals/grime/grime2{
 	dir = 4
 	},
@@ -67163,10 +66609,6 @@
 	pixel_y = 10
 	},
 /obj/item/weapon/broken_bottle,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -7;
-	pixel_y = -4
-	},
 /turf/open/floor/hybrisa/carpet/rug_colorable/blue/northwest,
 /area/lv759/indoors/bar/entertainment)
 "jrQ" = (
@@ -67219,7 +66661,6 @@
 "jse" = (
 /obj/item/trash/cigbutt,
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	pixel_x = 5
 	},
@@ -67447,10 +66888,6 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/indoors/caves/north_caves)
 "jtD" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -8;
-	pixel_y = -6
-	},
 /obj/effect/landmark/corpsespawner/hybrisa/medical_doctor_corpse,
 /turf/open/floor/prison/whitegreenfull,
 /area/lv759/outdoors/colony_streets/east_central_street)
@@ -67671,7 +67108,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_street)
 "jva" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/vehicle_spawner/box_van/decrepit{
 	dir = 8;
@@ -67864,7 +67300,6 @@
 /obj/structure/prop/hybrisa/misc/buildinggreebliessmall/smallvent3{
 	pixel_y = 28
 	},
-/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
 /obj/item/ammo_magazine/pistol/halo/m6a,
 /obj/item/ammo_magazine/pistol/halo/m6a,
 /obj/item/ammo_magazine/pistol/halo/m6a,
@@ -67971,13 +67406,6 @@
 	dir = 8;
 	pixel_x = 7;
 	pixel_y = 7
-	},
-/obj/effect/decal/cleanable/blood{
-	dir = 8;
-	icon_state = "gib6";
-	layer = 4;
-	pixel_x = 12;
-	pixel_y = 3
 	},
 /obj/item/attachable/bayonet/upp,
 /turf/open/floor/plating/platingdmg1,
@@ -68412,7 +67840,6 @@
 /obj/effect/decal/hybrisa/road/lines5{
 	pixel_y = 5
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/hybrisa/road/lines1{
 	pixel_y = 14;
 	pixel_x = -2
@@ -68469,7 +67896,6 @@
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "jAV" = (
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/prison/cell_stripe,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "jBf" = (
@@ -69948,10 +69374,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 5;
-	pixel_y = 1
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 6;
 	pixel_x = 5
@@ -70099,7 +69521,6 @@
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/indoors/spaceport/cargo_maintenance)
 "jPo" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -70203,9 +69624,6 @@
 "jQd" = (
 /obj/effect/decal/cleanable/blood/gibs/body,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
 /obj/effect/decal/cleanable/blood/drip,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -70283,10 +69701,6 @@
 /turf/open/floor/hybrisa/metal/greenmetal1/southwest,
 /area/lv759/bunker/checkpoint)
 "jQu" = (
-/obj/effect/decal/cleanable/blood{
-	desc = "Watch your step.";
-	icon_state = "gib6"
-	},
 /obj/structure/cable{
 	icon_state = "1-2";
 	level = 2;
@@ -70415,12 +69829,6 @@
 "jRL" = (
 /obj/structure/prop/hybrisa/fakeplatforms/platform4/deco{
 	dir = 8
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gibarm_flesh"
 	},
 /obj/item/paper/crumpled/bloody,
 /turf/open/hybrisa/street/sidewalkfull,
@@ -70821,13 +70229,6 @@
 	},
 /turf/open/floor/prison/bright_clean2/southwest,
 /area/lv759/indoors/hospital/operation)
-"jUo" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "xgib1"
-	},
-/turf/open/floor/plating,
-/area/lv759/indoors/mining_outpost/south)
 "jUp" = (
 /turf/open/floor/plating,
 /area/lv759/indoors/meridian/meridian_foyer)
@@ -70979,7 +70380,6 @@
 /area/lv759/indoors/meridian/meridian_factory)
 "jVj" = (
 /obj/structure/prop/hybrisa/fakeplatforms/platform4/deco,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 9
 	},
@@ -71147,7 +70547,6 @@
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/researchanddevelopment)
 "jWv" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/bed/roller/hospital_empty/bigrollerbloodempty{
 	dir = 8;
 	icon_state = "bigrollerbloodempty_up"
@@ -71724,14 +71123,6 @@
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "kbt" = (
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood{
-	dir = 8;
-	icon_state = "gib6";
-	layer = 4;
-	pixel_x = 12;
-	pixel_y = 3
-	},
 /obj/effect/decal/strata_decals/grime/grime2,
 /obj/structure/bed/bedroll{
 	dir = 10
@@ -71766,7 +71157,6 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/northeast)
 "kby" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/bed/roller/hospital/bloody,
 /obj/structure/prop/hybrisa/misc/buildinggreebliessmall/smallvent3{
 	pixel_y = 28
@@ -72596,16 +71986,6 @@
 "kjf" = (
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/indoors/wy_security/checkpoint_northeast)
-"kjm" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
-/obj/structure/machinery/light/double/blue,
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/turf/open/floor/hybrisa/tile/tilegrey,
-/area/lv759/indoors/wy_research_complex/hallwaysouthwest)
 "kjr" = (
 /obj/structure/prop/hybrisa/fakeplatforms/platform5,
 /obj/structure/roof/hybrisa/signs/weymartsign{
@@ -72742,7 +72122,6 @@
 /obj/effect/decal/warning_stripes{
 	icon_state = "NW-out"
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/almayer/research/containment/entrance,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "kkv" = (
@@ -72829,17 +72208,6 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_east_street)
-"klq" = (
-/obj/effect/decal/hybrisa/road/road_edge{
-	icon_state = "road_edge_decal11"
-	},
-/obj/effect/decal/hybrisa/road/lines3,
-/obj/effect/decal/hybrisa/road/lines4,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/south_west_street)
 "klu" = (
 /obj/structure/barricade/handrail{
 	dir = 1;
@@ -73171,10 +72539,6 @@
 /obj/structure/barricade/handrail/wire{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = -4
-	},
 /turf/open/floor/prison/ramptop,
 /area/lv759/indoors/caves/wy_research_complex_entrance)
 "knd" = (
@@ -73212,11 +72576,6 @@
 	},
 /turf/open/floor/prison/whitegreenfull,
 /area/lv759/indoors/hospital/reception)
-"knl" = (
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/turf/open/floor/hybrisa/tile/tilegreen,
-/area/lv759/indoors/garage_reception)
 "knp" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
@@ -74106,9 +73465,6 @@
 	pixel_x = 2
 	},
 /obj/structure/pipes/vents/pump_hybrisa,
-/obj/effect/decal/cleanable/blood{
-	layer = 3
-	},
 /obj/structure/sign/poster/wylogo{
 	pixel_y = 32;
 	layer = 2.9
@@ -74187,10 +73543,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/stack/sheet/wood{
 	pixel_y = -8
-	},
-/obj/effect/decal/cleanable/blood{
-	layer = 3;
-	pixel_x = 24
 	},
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/mining_outpost/south)
@@ -74556,7 +73908,6 @@
 /turf/open/hybrisa/street/sidewalk/southeast,
 /area/lv759/indoors/wy_security/checkpoint_east)
 "kvF" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/spawner/random/gun/smg/lowchance,
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/indoors/caves/north_east_caves)
@@ -75043,10 +74394,6 @@
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -6;
-	pixel_y = 6
-	},
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -75261,16 +74608,6 @@
 	},
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/outdoors/colony_streets/central_streets)
-"kAE" = (
-/obj/effect/decal/cleanable/blood,
-/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark{
-	pixel_y = -2
-	},
-/obj/structure/barricade/handrail/hybrisa/road/metal/metaldark{
-	pixel_y = -5
-	},
-/turf/open/hybrisa/street/sidewalkcenter/north,
-/area/lv759/outdoors/colony_streets/north_west_street)
 "kAH" = (
 /turf/open/floor/hybrisa/tile/tilewhitecheckered/biege,
 /area/lv759/indoors/apartment/northapartments)
@@ -75945,7 +75282,6 @@
 /obj/item/prop/colony/usedbandage{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/medical_decals{
 	dir = 1;
 	icon_state = "triagedecaldir";
@@ -75991,7 +75327,6 @@
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/strata_decals/grime/grime1{
 	icon_state = "grime2"
 	},
@@ -76182,10 +75517,10 @@
 "kIo" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/blood/oil/streak,
-/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
 /obj/structure/surface/rack{
 	color = "#8B7B5B"
 	},
+/obj/item/ammo_magazine/shotgun/buckshot,
 /obj/item/ammo_magazine/rifle/halo/ma3a,
 /obj/item/ammo_magazine/rifle/halo/ma3a,
 /obj/item/ammo_magazine/rifle/halo/ma3a,
@@ -76284,7 +75619,6 @@
 "kJe" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/stack/rods,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
 /obj/effect/decal/cleanable/blood/gibs/core,
 /turf/open/hybrisa/street/sidewalkcenter/east,
@@ -76942,7 +76276,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/central_streets)
 "kOY" = (
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/whitegreen/southwest,
 /area/lv759/indoors/hospital/emergency_room)
 "kOZ" = (
@@ -77002,7 +76335,6 @@
 /area/lv759/indoors/power_plant/gas_generators)
 "kPu" = (
 /obj/effect/landmark/corpsespawner/hybrisa/scientist_xenoarchaeologist,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/prison,
 /area/lv759/indoors/caves/sensory_tower)
 "kPx" = (
@@ -77241,17 +76573,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/south_west_street)
-"kQV" = (
-/obj/effect/decal/hybrisa/road/road_edge{
-	icon_state = "road_edge_decal4"
-	},
-/obj/effect/decal/hybrisa/road/lines2,
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/hybrisa/doubleroad/lines3{
-	pixel_y = -4
-	},
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/north_west_street)
 "kRa" = (
 /turf/open/floor/hybrisa/carpet/carpetgreen,
 /area/lv759/indoors/apartment/eastbedrooms)
@@ -77664,10 +76985,6 @@
 	icon_state = "road_edge_decal2"
 	},
 /obj/effect/decal/hybrisa/road/lines4,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 12
-	},
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
@@ -77837,9 +77154,6 @@
 	icon_state = "2"
 	},
 /obj/effect/decal/cleanable/blood/gibs/limb,
-/obj/effect/decal/cleanable/blood{
-	pixel_y = -8
-	},
 /obj/structure/pipes/standard/manifold/hidden/dark{
 	dir = 4
 	},
@@ -78052,9 +77366,6 @@
 	icon_state = "road_edge_decal3"
 	},
 /obj/effect/decal/hybrisa/road/lines3,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gibleg"
-	},
 /obj/item/prop/colony/usedbandage{
 	dir = 9
 	},
@@ -78134,7 +77445,6 @@
 /turf/open/floor/almayer/black/north,
 /area/lv759/indoors/wy_research_complex/cargo)
 "kXv" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -78650,10 +77960,6 @@
 /area/lv759/indoors/meridian/meridian_managersoffice)
 "lbs" = (
 /obj/item/ammo_magazine/rifle/halo/ma5b,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = 7
-	},
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/caves/comms_tower)
@@ -78729,7 +78035,6 @@
 "lbH" = (
 /obj/structure/pipes/standard/simple/hidden/dark,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/indoors/caves/wy_research_complex_entrance)
 "lbR" = (
@@ -78756,13 +78061,6 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/indoors/caves/east_caves)
 "lca" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = -8
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
 /turf/open/floor/almayer/research/containment/floor2/north,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "lcf" = (
@@ -78852,7 +78150,6 @@
 /turf/open/floor/hybrisa/tile/supermartfloor2,
 /area/lv759/indoors/power_plant/workers_canteen_kitchen)
 "lcW" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/cleanable/hybrisa/dirt,
@@ -79117,10 +78414,6 @@
 /obj/structure/blocker/forcefield/vehicles,
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/indoors/caves/wy_research_complex_entrance)
-"leI" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/strata/multi_tiles/southeast,
-/area/lv759/indoors/spaceport/docking_bay_1)
 "leO" = (
 /obj/structure/barricade/handrail/strata{
 	dir = 8
@@ -79760,16 +79053,6 @@
 	},
 /turf/open/hybrisa/street/sidewalk/northwest,
 /area/lv759/outdoors/colony_streets/central_streets)
-"lko" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "S"
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 5;
-	pixel_y = -8
-	},
-/turf/open/floor/prison/cell_stripe/north,
-/area/lv759/indoors/caves/wy_research_complex_entrance)
 "lkp" = (
 /turf/open/floor/plating/warnplate/east,
 /area/lv759/indoors/hospital/paramedics_garage)
@@ -79961,14 +79244,6 @@
 	},
 /turf/open/floor/plating/platingdmg3,
 /area/lv759/indoors/caves/north_caves)
-"llU" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "E";
-	layer = 3.33
-	},
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/almayer/silver/east,
-/area/lv759/indoors/wy_research_complex/xenoarcheology)
 "llV" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/strata/multi_tiles,
@@ -79987,11 +79262,6 @@
 "lmd" = (
 /turf/closed/wall/hybrisa/colony/reinforced,
 /area/lv759/indoors/casino/casino_restroom)
-"lme" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/plating,
-/area/lv759/indoors/mining_outpost/south)
 "lmj" = (
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 6
@@ -80092,7 +79362,6 @@
 /obj/item/stack/sheet/metal,
 /obj/effect/decal/hybrisa/tiretrack,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /obj/structure/prop/hybrisa/vehicles/Meridian/Red{
 	icon_state = "meridian_red_damage_5";
@@ -80880,14 +80149,6 @@
 /obj/structure/machinery/big_computers/computerbrown/computer3,
 /turf/open/floor/corsat,
 /area/lv759/indoors/power_plant/gas_generators)
-"lsa" = (
-/obj/effect/decal/ammo_casing/bullet,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -2;
-	pixel_y = 12
-	},
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/lv759/indoors/caves/comms_tower)
 "lsb" = (
 /obj/effect/decal/hybrisa/road/lines5,
 /obj/effect/decal/hybrisa/road/lines1,
@@ -81961,7 +81222,6 @@
 "lzL" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
@@ -82000,7 +81260,6 @@
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/colonial_marshals/hallway_north_locker)
 "lAg" = (
@@ -83084,7 +82343,6 @@
 "lHZ" = (
 /obj/structure/bed/roller,
 /obj/structure/closet/bodybag,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalkcenter/south,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "lIa" = (
@@ -83130,11 +82388,6 @@
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "lId" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "xgib1";
-	pixel_x = 12;
-	pixel_y = 16
-	},
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/indoors/caves/comms_tower)
@@ -83200,7 +82453,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/ammo_casing/bullet,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison,
 /area/lv759/indoors/caves/comms_tower)
 "lIR" = (
@@ -83579,7 +82831,6 @@
 /turf/open/floor/hybrisa/metal/stripe_red,
 /area/lv759/indoors/electical_systems/substation1)
 "lMt" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/hybrisa/gold/line1{
 	pixel_y = -1
 	},
@@ -84051,7 +83302,6 @@
 "lPr" = (
 /obj/item/clothing/head/welding,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalk/east,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "lPs" = (
@@ -84075,10 +83325,6 @@
 /turf/open/floor/plating/hybrisa/darkredfull2,
 /area/lv759/outdoors/landing_zone_1)
 "lPD" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -14;
-	pixel_y = -3
-	},
 /obj/structure/bed/sofa/hybrisa/sofa/black{
 	icon_state = "couch_vet1_red";
 	pixel_x = 14
@@ -84127,7 +83373,6 @@
 /area/lv759/outdoors/colony_streets/south_east_street)
 "lQg" = (
 /obj/effect/landmark/corpsespawner/hybrisa/medical_doctor_corpse,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_y = 15;
 	pixel_x = -14
@@ -84415,7 +83660,6 @@
 /obj/structure/barricade/handrail/hybrisa/road/plastic/red{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/mining_outpost/south_entrance)
@@ -84424,7 +83668,6 @@
 /obj/effect/decal/hybrisa/road/lines1,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/hybrisa/tiretrack{
 	pixel_x = 7
 	},
@@ -84698,9 +83941,6 @@
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/cafeteria)
 "lUw" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gibleg"
-	},
 /obj/item/trash/cigbutt{
 	pixel_x = 7
 	},
@@ -85175,15 +84415,6 @@
 	},
 /turf/open/floor/strata/orange_cover,
 /area/lv759/indoors/spaceport/docking_bay_1)
-"lXX" = (
-/obj/effect/decal/hybrisa/road/road_edge{
-	icon_state = "road_edge_decal2"
-	},
-/obj/effect/decal/hybrisa/road/lines4,
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/ammo_casing/bullet,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/south_west_street)
 "lXY" = (
 /obj/structure/platform/metal/almayer/north,
 /obj/structure/machinery/light/small/blue{
@@ -85547,7 +84778,6 @@
 /obj/structure/machinery/light/small{
 	dir = 8
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/prop/hybrisa/misc/blood/blood2{
 	dir = 8;
 	pixel_y = 30;
@@ -85783,7 +85013,6 @@
 /obj/effect/decal/hybrisa/doubleroad/lines3{
 	pixel_y = -4
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/item/shard,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_west_street)
@@ -85871,10 +85100,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/outdoors/colony_streets/east_central_street)
-"mdR" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/sidewalk/south,
-/area/lv759/outdoors/colony_streets/north_west_street)
 "mdU" = (
 /obj/structure/barricade/handrail/strata,
 /obj/effect/decal/warning_stripes{
@@ -85964,7 +85189,6 @@
 "meL" = (
 /obj/item/trash/hybrisa/cuppa_joes/lid,
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/north_west_street)
@@ -86105,7 +85329,6 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/indoors/caves/central_caves)
 "mfC" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/weapon/gun/pistol/halo/m6a/unloaded,
 /turf/open/hybrisa/street/NSPA_2x2_emblem/west,
@@ -86737,7 +85960,6 @@
 	icon_state = "road_edge_decal3"
 	},
 /obj/effect/decal/hybrisa/road/lines3,
-/obj/effect/decal/cleanable/blood,
 /obj/item/stack/rods{
 	pixel_y = 14
 	},
@@ -87245,11 +86467,6 @@
 	pixel_x = -4;
 	pixel_y = 2
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4";
-	pixel_x = -7;
-	pixel_y = 4
-	},
 /obj/effect/decal/warning_stripes{
 	icon_state = "E";
 	pixel_x = 2
@@ -87338,10 +86555,6 @@
 	pixel_x = 3;
 	pixel_y = 10
 	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -10;
-	pixel_y = 3
-	},
 /obj/structure/machinery/light/small/blue{
 	dir = 4
 	},
@@ -87355,10 +86568,6 @@
 /area/lv759/outdoors/colony_streets/central_streets)
 "mpf" = (
 /obj/structure/platform/metal/hybrisa/metalplatform6/east,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -7;
-	pixel_y = -4
-	},
 /obj/structure/stairs{
 	color = "#a6aeab"
 	},
@@ -88026,7 +87235,6 @@
 "mtO" = (
 /obj/effect/decal/hybrisa/road/lines3,
 /obj/item/stack/rods,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 4
 	},
@@ -88154,9 +87362,6 @@
 "muP" = (
 /obj/effect/decal/hybrisa/road/road_edge,
 /obj/effect/decal/hybrisa/road/lines1,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
 /obj/effect/decal/hybrisa/road/lines3,
 /obj/effect/decal/hybrisa/tiretrack{
 	pixel_x = 7
@@ -88618,14 +87823,6 @@
 	},
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/mining_outpost/south)
-"myG" = (
-/obj/effect/decal/hybrisa/road/roadmiddle{
-	dir = 1;
-	pixel_y = 14
-	},
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/north_street)
 "myK" = (
 /obj/structure/machinery/microwave{
 	pixel_y = 6
@@ -88968,10 +88165,6 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_west_street)
-"mAZ" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/prison/red/north,
-/area/lv759/indoors/colonial_marshals/hallway_central)
 "mBa" = (
 /obj/structure/platform/metal/stair_cut/hybrisa_metal_right,
 /obj/structure/stairs{
@@ -89075,7 +88268,6 @@
 /obj/item/trash/cigbutt,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -89156,13 +88348,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/strata/multi_tiles/southeast,
 /area/lv759/indoors/spaceport/hallway_east)
-"mCI" = (
-/obj/effect/decal/cleanable/blood,
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/turf/open/floor/prison,
-/area/lv759/outdoors/colony_streets/south_west_street)
 "mCM" = (
 /obj/item/stool{
 	layer = 5;
@@ -89496,11 +88681,7 @@
 /turf/open/floor/hybrisa/tile/tilebeige,
 /area/lv759/indoors/colonial_marshals/hallway_south)
 "mFy" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/effect/decal/cleanable/blood/drip,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/whitegreen/north,
 /area/lv759/indoors/hospital/east_hallway)
 "mFD" = (
@@ -89759,7 +88940,6 @@
 /area/lv759/indoors/caves/wy_research_complex_entrance)
 "mHn" = (
 /obj/effect/landmark/corpsespawner/hybrisa/pizza_galaxy,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_street)
 "mHu" = (
@@ -90658,7 +89838,6 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/meridian/meridian_office)
 "mPB" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/liquid_fuel,
 /obj/effect/decal/hybrisa/tiretrack{
 	dir = 5;
@@ -91523,7 +90702,6 @@
 	icon_state = "stop_decal5"
 	},
 /obj/structure/bed/roller,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/east_central_street)
@@ -92202,7 +91380,6 @@
 	dir = 4
 	},
 /obj/effect/landmark/corpsespawner/hybrisa/civilian_office,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/almayer/plate,
 /area/lv759/indoors/weyyu_office)
 "nck" = (
@@ -92539,11 +91716,6 @@
 /obj/item/reagent_container/glass/bucket/janibucket,
 /turf/open/floor/hybrisa/tile/darkbrown_bigtile,
 /area/lv759/indoors/recycling_plant/garage)
-"neV" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/plating/platingdmg3/west,
-/area/lv759/indoors/caves/comms_tower)
 "neX" = (
 /obj/structure/platform/metal/strata/west,
 /turf/open/floor/strata/blue3/west,
@@ -92788,13 +91960,6 @@
 	},
 /obj/effect/decal/hybrisa/road/lines3,
 /obj/structure/bed/roller,
-/obj/effect/decal/cleanable/blood{
-	dir = 8;
-	icon_state = "gib6";
-	layer = 4;
-	pixel_x = 12;
-	pixel_y = 3
-	},
 /obj/item/trash/used_stasis_bag,
 /obj/effect/decal/medical_decals{
 	icon_state = "triagedecaltop";
@@ -93409,18 +92574,8 @@
 /turf/open/floor/prison/darkbrown2,
 /area/lv759/indoors/power_plant/south_hallway)
 "nnf" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
 /obj/structure/bed/chair/dropship/pilot{
 	dir = 1
-	},
-/obj/effect/decal/cleanable/blood{
-	dir = 8;
-	icon_state = "gib6";
-	layer = 4;
-	pixel_x = 14;
-	pixel_y = 3
 	},
 /obj/structure/blocker/invisible_wall,
 /turf/open/shuttle/dropship/can_surgery/medium_grey_single_wide_left_to_right,
@@ -93829,7 +92984,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/central_streets)
 "npx" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/kelland_miner,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
@@ -94084,7 +93238,6 @@
 /turf/open/hybrisa/street/underground_unweedable,
 /area/lv759/indoors/wy_research_complex/hallwaynorth)
 "nrO" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -94551,7 +93704,6 @@
 /area/lv759/indoors/hospital/central_hallway)
 "nvu" = (
 /obj/item/prop/colony/used_flare,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/platform/stone/hybrisa/rockdark,
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/indoors/caves/north_west_caves)
@@ -95330,7 +94482,6 @@
 /area/lv759/indoors/caves/east_caves)
 "nCp" = (
 /obj/effect/decal/cleanable/blood/gibs/body,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/floor/prison/ramptop,
 /area/lv759/indoors/caves/north_west_caves)
@@ -95532,10 +94683,6 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/landing_zone_2/kmcc_hub_maintenance)
 "nDU" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 1;
-	pixel_y = -8
-	},
 /obj/item/clothing/head/helmet/marine/veteran/pmc/leader,
 /obj/structure/cable{
 	icon_state = "1-2";
@@ -95680,10 +94827,6 @@
 /obj/structure/fence/dark,
 /turf/open/floor/corsat/officetiles,
 /area/lv759/outdoors/colony_streets/central_streets)
-"nEK" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/auto_turf/hybrisa_auto_turf/layer0,
-/area/lv759/indoors/caves/north_west_caves)
 "nER" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "W"
@@ -96292,7 +95435,6 @@
 	dir = 1;
 	pixel_x = -7
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/roadlines4,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "nJL" = (
@@ -96303,10 +95445,6 @@
 /turf/open/floor/strata/multi_tiles,
 /area/lv759/indoors/spaceport/docking_bay_2)
 "nJY" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -1;
-	pixel_y = -7
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -96314,16 +95452,6 @@
 /turf/open/floor/hybrisa/tile/tilewhitecheckered,
 /area/lv759/indoors/wy_research_complex/medical_annex)
 "nKa" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2";
-	pixel_x = 2;
-	pixel_y = -3
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 11;
-	pixel_x = -5
-	},
 /obj/effect/decal/cleanable/blood/gibs/core,
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/central_streets)
@@ -96727,7 +95855,6 @@
 /turf/open/floor/prison/cell_stripe,
 /area/lv759/indoors/caves/wy_research_complex_entrance)
 "nMO" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/hybrisa/street/sidewalkcenter/east,
@@ -96826,10 +95953,6 @@
 /area/lv759/outdoors/colony_streets/north_west_street)
 "nNA" = (
 /obj/effect/decal/cleanable/blood/drip,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = -7
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/hybrisa/tile/cementflat,
@@ -96937,10 +96060,6 @@
 /obj/item/stack/folding_barricade/three{
 	pixel_x = 1;
 	pixel_y = -4
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 1;
-	pixel_y = -11
 	},
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/caves/comms_tower)
@@ -97388,7 +96507,6 @@
 /area/lv759/outdoors/mining_outpost/south_entrance)
 "nRh" = (
 /obj/structure/closet/bodybag,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/bed/roller,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_west_street)
@@ -97667,7 +96785,6 @@
 	pixel_y = 2
 	},
 /obj/effect/decal/cleanable/blood/gibs/down,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/almayer/black/north,
 /area/lv759/indoors/wy_research_complex/mainlabs)
 "nTE" = (
@@ -99064,12 +98181,6 @@
 	},
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/indoors/caves/central_caves)
-"odk" = (
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/ammo_casing/bullet,
-/obj/effect/decal/ammo_casing/bullet,
-/turf/open/shuttle/dropship/can_surgery/light_grey_single_wide_up_to_down,
-/area/lv759/indoors/wy_research_complex/hangarbayshuttle)
 "odl" = (
 /obj/structure/window/framed/corsat,
 /obj/structure/machinery/door/poddoor/almayer/biohazard/white{
@@ -99298,17 +98409,6 @@
 /obj/structure/blocker/forcefield/vehicles,
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/outdoors/landing_zone_2/kmcc_hub_cargo_entrance_south)
-"oeL" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "S"
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 5;
-	pixel_y = 9
-	},
-/obj/structure/pipes/standard/simple/hidden/dark,
-/turf/open/floor/prison/cell_stripe/north,
-/area/lv759/indoors/caves/wy_research_complex_entrance)
 "oeP" = (
 /obj/structure/roof/hybrisa/lattice_prop/lattice_6{
 	pixel_y = 16;
@@ -99745,9 +98845,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_east_street_LZ)
 "oiv" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
 /obj/item/prop/colony/usedbandage{
 	dir = 4
 	},
@@ -99928,7 +99025,6 @@
 /area/lv759/indoors/wy_research_complex/cargo)
 "ojw" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
 /obj/effect/decal/cleanable/dirt/greenglow{
 	color = "#140400";
@@ -99988,7 +99084,6 @@
 /obj/item/prop/colony/usedbandage{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/item/reagent_container/hypospray/autoinjector/bicaridine,
 /turf/open/floor/prison/whitegreen/west,
 /area/lv759/indoors/hospital/cryo_room)
@@ -100084,7 +99179,6 @@
 /area/lv759/outdoors/landing_zone_2)
 "okL" = (
 /obj/effect/decal/hybrisa/road/lines3,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 10
@@ -100746,7 +99840,6 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/blood/gibs/body,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
 /turf/open/floor/plating/plating_catwalk/aicore/white,
 /area/lv759/indoors/apartment/eastrestroomsshower)
@@ -100783,17 +99876,6 @@
 	},
 /turf/open/floor/hybrisa/carpet/carpetbeige,
 /area/lv759/indoors/meridian/meridian_office)
-"opV" = (
-/obj/effect/decal/hybrisa/road/road_edge{
-	icon_state = "road_edge_decal2"
-	},
-/obj/effect/decal/hybrisa/road/lines4,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
-/obj/effect/decal/ammo_casing/bullet,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/south_west_street)
 "opX" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/trash/uscm_mre,
@@ -101071,7 +100153,6 @@
 /area/lv759/indoors/mining_outpost/south)
 "osB" = (
 /obj/item/trash/tray,
-/obj/effect/decal/cleanable/blood,
 /turf/open/shuttle/dropship/can_surgery/light_grey_single_wide_up_to_down,
 /area/lv759/indoors/spaceport/starglider)
 "osE" = (
@@ -101342,10 +100423,6 @@
 /obj/effect/decal/warning_stripes{
 	icon_state = "E"
 	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 7;
-	pixel_y = 1
-	},
 /turf/open/floor/prison/cell_stripe/west,
 /area/lv759/indoors/caves/wy_research_complex_entrance)
 "ouG" = (
@@ -101499,7 +100576,6 @@
 /turf/open/floor/hybrisa/metal/bluemetal1/east,
 /area/lv759/indoors/spaceport/communications_office)
 "ovN" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 10
 	},
@@ -102034,9 +101110,6 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/spaceport/docking_bay_2)
 "oAi" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
 /obj/item/clothing/head/hybrisa/wy_po_cap,
 /turf/open/hybrisa/dropship/dropship3,
 /area/lv759/indoors/spaceport/starglider)
@@ -102671,7 +101744,6 @@
 /area/lv759/outdoors/colony_streets/east_central_street)
 "oGi" = (
 /obj/item/ammo_magazine/rifle/mar40/extended,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalkcenter/south,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "oGm" = (
@@ -102863,10 +101935,6 @@
 	pixel_y = 14
 	},
 /obj/effect/decal/cleanable/blood/gibs/body,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 12
-	},
 /obj/item/weapon/gun/shotgun/merc,
 /turf/open/floor/hybrisa/carpet/carpet_colorable/blue,
 /area/lv759/indoors/bar/entertainment)
@@ -102960,7 +102028,6 @@
 /turf/open/floor/prison/whitegreen/east,
 /area/lv759/indoors/hospital/pharmacy)
 "oIB" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/warning_stripes{
 	icon_state = "W"
 	},
@@ -103009,9 +102076,6 @@
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/weaponresearchlab)
 "oJc" = (
-/obj/effect/decal/cleanable/blood{
-	layer = 3
-	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/tile/tilegrey,
 /area/lv759/indoors/hospital/morgue)
@@ -103301,16 +102365,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/strata/multi_tiles/west,
 /area/lv759/indoors/wy_research_complex/hangarbay)
-"oLr" = (
-/obj/effect/decal/hybrisa/road/road_edge{
-	icon_state = "road_edge_decal2"
-	},
-/obj/effect/decal/hybrisa/road/lines4,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/south_west_street)
 "oLv" = (
 /obj/effect/decal/hybrisa/road/road_edge{
 	icon_state = "road_edge_decal3"
@@ -103706,7 +102760,6 @@
 /turf/open/floor/hybrisa/metal/grated/north,
 /area/lv759/outdoors/mining_outpost/south_entrance)
 "oOG" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/bed/roller/hospital/bloody{
 	dir = 1
 	},
@@ -103928,7 +102981,6 @@
 /area/lv759/indoors/hospital/cmo_office)
 "oPY" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/whitegreen/northeast,
 /area/lv759/indoors/hospital/emergency_room)
 "oPZ" = (
@@ -104524,10 +103576,6 @@
 	},
 /area/lv759/oob)
 "oUt" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -9;
-	pixel_y = -2
-	},
 /obj/structure/machinery/power/terminal,
 /obj/item/clothing/head/helmet/hybrisa/kelland_mining_helmet,
 /turf/open/floor/plating,
@@ -104726,14 +103774,6 @@
 /obj/structure/machinery/smartfridge/chemistry/virology,
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/indoors/hospital/virology)
-"oVH" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/structure/barricade/handrail/hybrisa/road/wood/blue{
-	pixel_x = 5
-	},
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/sidewalk/south,
-/area/lv759/outdoors/colony_streets/central_streets)
 "oVI" = (
 /obj/structure/platform_decoration/metal/hybrisa/engineer_corner,
 /obj/effect/decal/hybrisa/engineership_corners{
@@ -104860,7 +103900,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/item/reagent_container/syringe{
 	icon_state = "broken"
 	},
@@ -105067,14 +104106,6 @@
 	},
 /turf/open/floor/prison/cell_stripe/east,
 /area/lv759/indoors/wy_security/checkpoint_west)
-"oYT" = (
-/obj/effect/decal/hybrisa/road/road_edge{
-	icon_state = "road_edge_decal3"
-	},
-/obj/effect/decal/hybrisa/road/lines3,
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/north_west_street)
 "oYW" = (
 /obj/item/trash/cigbutt{
 	pixel_x = -10;
@@ -105214,34 +104245,6 @@
 /area/lv759/outdoors/colony_streets/north_street)
 "oZY" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	dir = 8;
-	icon_state = "gib6";
-	layer = 4;
-	pixel_x = 12;
-	pixel_y = 3
-	},
-/obj/effect/decal/cleanable/blood{
-	dir = 8;
-	icon_state = "gib6";
-	layer = 4;
-	pixel_x = 12;
-	pixel_y = 3
-	},
-/obj/effect/decal/cleanable/blood{
-	dir = 8;
-	icon_state = "gib6";
-	layer = 4;
-	pixel_x = 12;
-	pixel_y = 3
-	},
-/obj/effect/decal/cleanable/blood{
-	dir = 8;
-	icon_state = "gib6";
-	layer = 4;
-	pixel_x = 12;
-	pixel_y = 3
-	},
 /obj/structure/prop/hybrisa/vehicles/Meridian/Purple{
 	dir = 1;
 	pixel_y = 3;
@@ -105350,9 +104353,6 @@
 /obj/item/prop/colony/usedbandage{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/interior/wood,
 /area/lv759/indoors/mining_outpost/south)
@@ -105365,7 +104365,6 @@
 /area/lv759/outdoors/colony_streets/north_east_street_LZ)
 "pbb" = (
 /obj/item/bedsheet/medical,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/medical_doctor_corpse,
 /turf/open/floor/hybrisa/tile/tilewhitecheckered,
 /area/lv759/indoors/wy_research_complex/medical_annex)
@@ -105467,7 +104466,6 @@
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "pbY" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/weymart,
 /obj/item/trash/cigbutt{
 	pixel_x = 1;
@@ -105595,10 +104593,6 @@
 /turf/open/floor/hybrisa/tile/tilebeigecheckered,
 /area/lv759/indoors/colonial_marshals/north_office)
 "pdb" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -8;
-	pixel_y = -4
-	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/wood,
 /area/lv759/indoors/apartment/eastfoyer)
@@ -105907,7 +104901,6 @@
 /turf/closed/wall/hybrisa/colony/reinforced,
 /area/lv759/indoors/landing_zone_2/kmcc_hub_lounge_south)
 "pfu" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/floor/prison/ramptop,
 /area/lv759/indoors/caves/north_west_caves)
@@ -106038,13 +105031,8 @@
 /obj/structure/window/reinforced{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/plating_catwalk/aicore/white,
 /area/lv759/indoors/apartment/eastrestroomsshower)
-"pgE" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/auto_turf/hybrisa_auto_turf/layer2,
-/area/lv759/outdoors/caveplateau)
 "pgH" = (
 /obj/structure/surface/table/woodentable/fancy,
 /obj/item/paper_bin{
@@ -106497,7 +105485,6 @@
 "pkg" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/blood/gibs/body,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/south)
 "pki" = (
@@ -106506,18 +105493,6 @@
 	},
 /turf/open/floor/prison/blue/west,
 /area/lv759/indoors/hospital/outgoing)
-"pkx" = (
-/obj/effect/decal/medical_decals{
-	dir = 4;
-	icon_state = "triagedecaldir";
-	color = "#d3d3d3"
-	},
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/hybrisa/metal/stripe_red/west,
-/area/lv759/indoors/wy_research_complex/hallwaysouthwest)
 "pky" = (
 /obj/structure/machinery/door/airlock/hybrisa/generic/autoname{
 	dir = 1
@@ -106894,7 +105869,6 @@
 /turf/open/floor/prison,
 /area/lv759/indoors/pizzaria)
 "pnz" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/hybrisa/road/lines4,
 /obj/item/tool/shovel,
 /turf/open/hybrisa/street/asphalt,
@@ -107256,11 +106230,6 @@
 	},
 /turf/open/floor/prison/darkbrown2/southwest,
 /area/lv759/indoors/power_plant/Hallway_East)
-"pqy" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/hybrisa/tile/tilebeige,
-/area/lv759/indoors/bar/entertainment)
 "pqz" = (
 /obj/structure/machinery/light{
 	unacidable = 1;
@@ -107886,9 +106855,6 @@
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
-/obj/effect/decal/cleanable/blood{
-	layer = 3
-	},
 /obj/item/prop/helmetgarb/spent_buckshot,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/prison/floor_plate/southwest,
@@ -108192,7 +107158,6 @@
 /turf/open/floor/corsat/box,
 /area/lv759/indoors/wy_research_complex/head_research_office)
 "pxC" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/prop/helmetgarb/spent_buckshot,
 /obj/item/stack/sheet/wood{
 	layer = 2.7
@@ -108943,16 +107908,6 @@
 	},
 /turf/open/floor/hybrisa/carpet/carpetbeige,
 /area/lv759/indoors/meridian/meridian_office)
-"pCu" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -5;
-	pixel_y = -6
-	},
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/turf/open/floor/hybrisa/metal/metalwhitefull,
-/area/lv759/indoors/colonial_marshals/prisoners_recreation_area)
 "pCv" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
@@ -108981,7 +107936,6 @@
 	dir = 6;
 	pixel_x = 5
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "pCL" = (
@@ -109101,11 +108055,6 @@
 /turf/open/floor/strata/floor3,
 /area/lv759/indoors/power_plant/geothermal_generators)
 "pDP" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "xgib1";
-	pixel_x = 12;
-	pixel_y = 16
-	},
 /obj/item/device/flashlight/on,
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/floor/plating/platingdmg3/west,
@@ -109402,7 +108351,6 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/blood/gibs/body,
-/obj/effect/decal/cleanable/blood,
 /obj/item/reagent_container/food/snacks/meatpizzaslice{
 	layer = 4;
 	pixel_x = 3;
@@ -109444,7 +108392,6 @@
 	layer = 3.33;
 	pixel_y = 2
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/filingcabinet/chestdrawer{
 	density = 0;
 	pixel_x = 10;
@@ -109571,7 +108518,6 @@
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -109734,10 +108680,6 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/indoors/caves/north_west_caves)
 "pIG" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = -4
-	},
 /obj/effect/decal/cleanable/blood/gibs/core,
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
@@ -109823,7 +108765,6 @@
 /area/lv759/indoors/derelict_ship)
 "pJd" = (
 /obj/item/tool/weldingtool,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/warning_stripes{
 	icon_state = "W";
@@ -109990,10 +108931,6 @@
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 4;
 	pixel_y = -9
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl1";
-	pixel_y = 6
 	},
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/strata/orange_cover,
@@ -110240,7 +109177,6 @@
 	color = "#d3d3d3"
 	},
 /obj/effect/landmark/corpsespawner/hybrisa/scientist_xenoarchaeologist,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/indoors/wy_research_complex/hallwaysouthwest)
 "pNB" = (
@@ -110631,7 +109567,6 @@
 /area/lv759/indoors/recycling_plant/synthetic_storage)
 "pQE" = (
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "pQN" = (
@@ -110682,11 +109617,6 @@
 /obj/structure/platform/metal/hybrisa/metalplatform6/west,
 /turf/open/hybrisa/street/sidewalk/west,
 /area/lv759/outdoors/colony_streets/east_central_street)
-"pQW" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/plating/platingdmg3/west,
-/area/lv759/indoors/caves/south_caves)
 "pQY" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/hybrisa/warning/redandwhite_N,
@@ -110827,7 +109757,6 @@
 /turf/open/floor/almayer/plating_striped,
 /area/lv759/indoors/spaceport/baggagehandling)
 "pSn" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/east_central_street)
@@ -110870,11 +109799,6 @@
 /turf/open/floor/hybrisa/wood/redwood,
 /area/lv759/indoors/weyyu_office/floor)
 "pSA" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "xgib1";
-	pixel_x = 12;
-	pixel_y = 16
-	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/platform_decoration/metal/almayer,
 /obj/effect/decal/ammo_casing/bullet,
@@ -111011,9 +109935,6 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/indoors/caves/central_caves)
 "pTI" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "xgib1"
-	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/platform_decoration/metal/almayer/west,
 /turf/open/floor/plating/platingdmg3/west,
@@ -111059,7 +109980,6 @@
 /turf/open/floor/hybrisa/carpet/carpetblack,
 /area/lv759/indoors/casino)
 "pTX" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/body,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian_office,
 /turf/open/floor/hybrisa/metal/bluemetal1/west,
@@ -111166,7 +110086,6 @@
 	icon_state = "S"
 	},
 /obj/effect/decal/cleanable/blood/gibs/body,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/bed/roller/hospital_empty/bigrollerbloodempty{
 	dir = 8;
 	icon_state = "bigrollerbloodempty_up"
@@ -111185,7 +110104,6 @@
 /area/lv759/outdoors/colony_streets/central_streets)
 "pUK" = (
 /obj/effect/decal/hybrisa/road/lines3,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/limb,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/landing_zone_2)
@@ -111653,11 +110571,6 @@
 /obj/item/pizzabox/pizza_galaxy/margherita{
 	pixel_x = -2;
 	pixel_y = -6
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl1";
-	pixel_x = -14;
-	pixel_y = -15
 	},
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/central_streets)
@@ -112509,7 +111422,6 @@
 /area/lv759/indoors/derelict_ship)
 "qgi" = (
 /obj/item/prop/colony/usedbandage,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/whitegreen/west,
 /area/lv759/indoors/hospital/emergency_room)
 "qgl" = (
@@ -112933,10 +111845,6 @@
 /obj/effect/decal/hybrisa/gold/line2{
 	pixel_x = 1
 	},
-/obj/structure/sign/banners/twe_flag{
-	layer = 3.4;
-	pixel_y = 26
-	},
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/lv759/indoors/colonial_marshals/press_room)
 "qjl" = (
@@ -113164,10 +112072,6 @@
 	},
 /turf/open/floor/plating,
 /area/lv759/indoors/hospital/storage)
-"qle" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/auto_turf/hybrisa_auto_turf/layer2,
-/area/lv759/indoors/caves/east_caves)
 "qls" = (
 /obj/structure/bed/stool{
 	buckling_y = 14;
@@ -113182,7 +112086,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 10
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/almayer/test_floor4,
 /area/lv759/indoors/wy_research_complex/xenoarcheology)
 "qlx" = (
@@ -113704,7 +112607,6 @@
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/bed/roller/hospital/bloody,
 /obj/structure/machinery/light/double/blue,
 /turf/open/floor/almayer/research/containment/floor2/north,
@@ -113874,9 +112776,6 @@
 /area/lv759/indoors/colonial_marshals/hallway_reception)
 "qri" = (
 /obj/item/stack/rods,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "csplatter1"
-	},
 /obj/effect/decal/strata_decals/grime/grime1,
 /obj/structure/fence/dark,
 /turf/open/floor/plating/platingdmg1,
@@ -114253,7 +113152,6 @@
 /obj/structure/prop/hybrisa/misc/blood/blood3,
 /obj/effect/landmark/corpsespawner/hybrisa/kelland_miner,
 /obj/effect/decal/cleanable/blood/gibs/body,
-/obj/effect/decal/cleanable/blood,
 /turf/open/auto_turf/hybrisa_auto_turf/layer3,
 /area/lv759/indoors/caves/north_east_caves)
 "qtE" = (
@@ -115130,8 +114028,6 @@
 /turf/open/floor/hybrisa/tile/tileblue,
 /area/lv759/indoors/mining_outpost/east_dorms)
 "qzW" = (
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/machinery/door/airlock/hybrisa/generic/autoname{
 	dir = 1
 	},
@@ -115212,7 +114108,6 @@
 "qAG" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/landmark/corpsespawner/hybrisa/sanitation,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "qAK" = (
@@ -115572,7 +114467,6 @@
 /turf/open/floor/prison/red/west,
 /area/lv759/indoors/colonial_marshals/hallway_north)
 "qEr" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 5
 	},
@@ -116179,7 +115073,6 @@
 /obj/effect/decal/strata_decals/grime/grime4{
 	icon_state = "grime1"
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/spawner/random/gun/pistol/midchance,
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/central_streets)
@@ -116265,7 +115158,6 @@
 /obj/structure/prop/hybrisa/misc/blood/blood1{
 	pixel_y = 32
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_y = 15;
 	pixel_x = -14
@@ -116284,10 +115176,6 @@
 	dir = 4
 	},
 /obj/effect/landmark/corpsespawner/prisoner,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 2;
-	pixel_y = -5
-	},
 /turf/open/floor/strata,
 /area/lv759/indoors/colonial_marshals/prisoners_cells)
 "qJW" = (
@@ -116638,7 +115526,6 @@
 /area/lv759/outdoors/colony_streets/east_central_street)
 "qMo" = (
 /obj/effect/decal/cleanable/blood/drip,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/stairs{
 	color = "#a6aeab"
 	},
@@ -116674,7 +115561,6 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
 /area/lv759/indoors/caves/central_caves)
 "qMJ" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/trash{
 	pixel_y = 12
 	},
@@ -117632,7 +116518,6 @@
 	icon_state = "E";
 	pixel_x = 1
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/sink{
 	pixel_y = 24
 	},
@@ -117673,7 +116558,6 @@
 /turf/open/floor/almayer/plating/northeast,
 /area/lv759/indoors/weyyu_office/pressroom)
 "qTW" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/plating,
 /area/lv759/indoors/hospital/morgue)
@@ -117745,10 +116629,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/hospital/morgue)
-"qUI" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/auto_turf/hybrisa_auto_turf/layer0,
-/area/lv759/indoors/caves/north_east_caves)
 "qUJ" = (
 /obj/structure/barricade/handrail/hybrisa/handrail{
 	dir = 1
@@ -118224,12 +117104,6 @@
 	},
 /turf/open/floor/hybrisa/carpet/carpetbeige,
 /area/lv759/indoors/mining_outpost/east_command)
-"qYC" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
-/turf/open/floor/almayer/w_y0/north,
-/area/lv759/indoors/spaceport/docking_bay_1)
 "qYK" = (
 /obj/structure/bed/roller/hospital_empty/bigrollerempty2{
 	icon_state = "bigrollerempty2_up";
@@ -118275,7 +117149,6 @@
 	},
 /obj/item/shard,
 /obj/effect/landmark/corpsespawner/hybrisa/nspa_constable,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalkcenter/south,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "qZi" = (
@@ -118341,10 +117214,6 @@
 /turf/open/floor/corsat,
 /area/lv759/oob)
 "qZu" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2";
-	pixel_y = 8
-	},
 /obj/structure/curtain/colorable_transparent{
 	color = "#8bafa4";
 	layer = 3.2;
@@ -118374,7 +117243,6 @@
 /area/lv759/indoors/weyyu_office/hallway)
 "qZI" = (
 /obj/item/trash/used_stasis_bag,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/hybrisa/tile/tilewhitecheckered,
 /area/lv759/indoors/wy_research_complex/medical_annex)
 "qZL" = (
@@ -118879,7 +117747,6 @@
 /turf/open/floor/prison/red/west,
 /area/lv759/indoors/colonial_marshals/hallway_central)
 "rdC" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -119216,7 +118083,6 @@
 /area/lv759/outdoors/colony_streets/central_streets)
 "rfQ" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/core,
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/mining_outpost/south)
@@ -119320,7 +118186,6 @@
 /obj/item/tool/pickaxe{
 	pixel_y = -7
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/ramptop/east,
 /area/lv759/outdoors/landing_zone_2)
 "rgH" = (
@@ -119361,7 +118226,6 @@
 /turf/open/floor/prison/whitegreen/east,
 /area/lv759/indoors/weymart)
 "rgW" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt_2,
 /obj/item/trash/cigbutt{
 	pixel_x = -10;
@@ -119430,7 +118294,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/cell_stripe/west,
 /area/lv759/indoors/wy_security/checkpoint_west)
 "rhN" = (
@@ -119516,10 +118379,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "riz" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = -4
-	},
 /obj/item/ammo_magazine/pistol/halo/m6a,
 /turf/open/hybrisa/street/cement3,
 /area/lv759/outdoors/colony_streets/south_east_street)
@@ -119553,10 +118412,6 @@
 	},
 /turf/open/floor/hybrisa/wood/redwood,
 /area/lv759/indoors/apartment/northapartments)
-"riP" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/prison/ramptop,
-/area/lv759/indoors/caves/north_west_caves)
 "riQ" = (
 /obj/item/storage/belt/security/MP/CMB/full,
 /obj/item/storage/belt/security/MP/CMB/full,
@@ -119590,12 +118445,6 @@
 /obj/structure/machinery/power/apc/no_power/north,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/spaceport/engineering)
-"rje" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
-/turf/open/floor/plating,
-/area/lv759/indoors/spaceport/docking_bay_1)
 "rjf" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "W"
@@ -119902,12 +118751,6 @@
 	},
 /turf/open/floor/prison/ramptop/east,
 /area/lv759/indoors/wy_security/checkpoint_west)
-"rlB" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4
-	},
-/turf/open/floor/hybrisa/metal/bluemetal1/west,
-/area/lv759/indoors/spaceport/communications_office)
 "rlD" = (
 /obj/item/paper/crumpled{
 	pixel_x = 6;
@@ -121526,7 +120369,6 @@
 	},
 /obj/item/shard,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalkcenter/south,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "rzf" = (
@@ -121683,12 +120525,8 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer3,
 /area/lv759/outdoors/colony_streets/north_street)
 "rzZ" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gibarm_flesh"
-	},
 /obj/item/shard,
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/blocker/invisible_wall,
 /turf/open/shuttle/dropship/can_surgery/medium_grey_single_wide_left_to_right,
 /area/lv759/indoors/spaceport/starglider)
@@ -122745,7 +121583,6 @@
 /obj/structure/machinery/iv_drip{
 	pixel_y = 19
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/bed/roller/hospital_empty/bigrollerbloodempty{
 	icon_state = "bigrollerbloodempty_up"
 	},
@@ -123221,10 +122058,6 @@
 	},
 /turf/open/floor/hybrisa/wood/blackwood,
 /area/lv759/indoors/weyyu_office/supervisor)
-"rKR" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/lv759/indoors/caves/central_caves)
 "rKS" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/hybrisa/lattice/full,
@@ -123687,9 +122520,6 @@
 	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /obj/effect/decal/cleanable/hybrisa/trash,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/structure/prop/hybrisa/misc/blood/blood1{
 	pixel_y = 34
 	},
@@ -123835,9 +122665,6 @@
 /turf/open/floor/corsat/officesquares,
 /area/lv759/indoors/recycling_plant_waste_disposal_incinerator)
 "rON" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
 /obj/item/prop/colony/usedbandage{
 	dir = 10
 	},
@@ -124400,7 +123227,6 @@
 /obj/effect/decal/hybrisa/grate{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
@@ -125014,7 +123840,6 @@
 	dir = 4;
 	pixel_y = -9
 	},
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/corsat,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "rXn" = (
@@ -125056,10 +123881,6 @@
 /obj/item/weapon/twohanded/folded_metal_chair{
 	pixel_x = -9;
 	pixel_y = 11
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -13;
-	pixel_y = 14
 	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/pipes/standard/simple/hidden/dark,
@@ -125448,7 +124269,6 @@
 /obj/effect/decal/cleanable/hybrisa/trash{
 	icon_state = "trash_4"
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/bed/roller/hospital/bloody,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/central_streets)
@@ -125491,7 +124311,6 @@
 /obj/effect/hybrisa/misc/fake/wire/blue{
 	pixel_x = -4
 	},
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/corsat,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "saD" = (
@@ -125805,7 +124624,6 @@
 	color = "#a6aeab";
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	pixel_x = 7
 	},
@@ -127146,7 +125964,6 @@
 /area/lv759/indoors/wy_research_complex/hangarbayshuttle)
 "snz" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/machinery/door/airlock/hybrisa/personal/autoname{
 	dir = 1
 	},
@@ -127567,16 +126384,6 @@
 	},
 /turf/open/floor/wood,
 /area/lv759/indoors/apartment/westentertainment)
-"sqN" = (
-/obj/structure/bed/chair/vehicle/white{
-	dir = 1;
-	pixel_x = -8
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
-/turf/open/hybrisa/dropship/dropshipfloorcorner1,
-/area/lv759/indoors/spaceport/starglider)
 "sqO" = (
 /obj/effect/decal/hybrisa/road/road_stop{
 	icon_state = "stop_decal2"
@@ -128323,10 +127130,6 @@
 /turf/open/shuttle/escapepod/floor2,
 /area/lv759/indoors/power_plant/geothermal_generators)
 "svV" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 2;
-	pixel_y = 20
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2";
 	pixel_x = 3;
@@ -129114,19 +127917,11 @@
 /obj/structure/machinery/light/double,
 /turf/open/floor/strata/floor3,
 /area/lv759/indoors/power_plant/geothermal_generators)
-"sBY" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/sidewalk/east,
-/area/lv759/outdoors/colony_streets/north_west_street)
 "sBZ" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/reagent_container/food/drinks/sillycup{
 	pixel_x = -5;
 	pixel_y = 10
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -7;
-	pixel_y = 1
 	},
 /turf/open/floor/hybrisa/carpet/rug_colorable/blue/southwest,
 /area/lv759/indoors/bar/entertainment)
@@ -129177,7 +127972,6 @@
 	icon_state = "bodybag_open"
 	},
 /obj/effect/landmark/corpsespawner/hybrisa/medical_doctor_corpse,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/hospital/morgue)
 "sCq" = (
@@ -129834,10 +128628,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/central_streets)
-"sHO" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/plating/plating_catwalk/prison,
-/area/lv759/indoors/caves/sensory_tower)
 "sHR" = (
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -129876,11 +128666,6 @@
 	},
 /turf/open/floor/corsat,
 /area/lv759/indoors/spaceport/engineering)
-"sIk" = (
-/obj/structure/pipes/standard/simple/hidden/dark,
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/hybrisa/tile/tilegrey,
-/area/lv759/indoors/wy_research_complex/hallwaysoutheast)
 "sIm" = (
 /obj/structure/platform/stone/hybrisa/rockdark/east,
 /obj/structure/prop/hybrisa/cavedecor/stalagmite4{
@@ -130345,9 +129130,6 @@
 /turf/open/floor/prison/sterile_white,
 /area/lv759/indoors/hospital/icu)
 "sMt" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
 /obj/effect/landmark/corpsespawner/hybrisa/civilian_office,
 /turf/open/shuttle/dropship/can_surgery/light_grey_single_wide_up_to_down,
 /area/lv759/indoors/spaceport/starglider)
@@ -130830,12 +129612,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/carpet/carpetbeige,
 /area/lv759/indoors/apartment/northfoyer)
-"sQl" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 8
-	},
-/turf/open/floor/hybrisa/tile/tilewhitecheckered,
-/area/lv759/indoors/wy_research_complex/medical_annex)
 "sQm" = (
 /obj/structure/prop/hybrisa/cavedecor/stalagmite4,
 /turf/open/auto_turf/hybrisa_auto_turf/layer2,
@@ -130940,7 +129716,6 @@
 /turf/open/floor/corsat/marked,
 /area/lv759/outdoors/landing_zone_2)
 "sQL" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/limb,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/structure/pipes/standard/simple/hidden/dark,
@@ -131258,7 +130033,6 @@
 	pixel_x = 7
 	},
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/south)
 "sTS" = (
@@ -131739,7 +130513,6 @@
 	pixel_y = 10
 	},
 /obj/structure/pipes/standard/simple/hidden/dark,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/almayer/plate,
 /area/lv759/indoors/weyyu_office)
 "sXF" = (
@@ -132111,10 +130884,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_street)
 "taq" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -7;
-	pixel_y = -4
-	},
 /obj/effect/decal/hybrisa/deco_edging/corner{
 	dir = 8;
 	color = "#7e7d72"
@@ -132284,13 +131053,6 @@
 "tbE" = (
 /obj/effect/decal/strata_decals/grime/grime1,
 /obj/effect/decal/strata_decals/grime/grime3,
-/obj/effect/decal/cleanable/blood{
-	dir = 8;
-	icon_state = "gib6";
-	layer = 4;
-	pixel_x = 14;
-	pixel_y = 3
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 9
 	},
@@ -132515,7 +131277,6 @@
 /obj/item/clothing/head/hardhat/red/kelland{
 	pixel_x = 8
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/south)
 "tdf" = (
@@ -132824,7 +131585,6 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/colonial_marshals/interrogation)
 "tfd" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/landmark/corpsespawner/hybrisa/medical_doctor_corpse,
 /turf/open/floor/hybrisa/tile/tilewhitecheckered,
 /area/lv759/indoors/hospital/virology)
@@ -133069,23 +131829,6 @@
 /obj/structure/cargo_container/hybrisa/containersextended/tanwywingsleft,
 /turf/open/hybrisa/street/cement3,
 /area/lv759/outdoors/colony_streets/east_central_street_left)
-"tfP" = (
-/obj/structure/platform/metal/kutjevo_smooth/north{
-	climb_delay = 1
-	},
-/obj/structure/platform/metal/kutjevo_smooth/north{
-	pixel_y = 8
-	},
-/obj/structure/bed/chair/comfy/teal{
-	pixel_y = 2;
-	layer = 4
-	},
-/obj/structure/sign/banners/twe_flag{
-	layer = 3.4;
-	pixel_y = 26
-	},
-/turf/open/floor/hybrisa/carpet/carpet_colorable/twe_blue,
-/area/lv759/indoors/colonial_marshals/press_room)
 "tfR" = (
 /obj/structure/machinery/colony_floodlight/street{
 	pixel_y = 12
@@ -133378,10 +132121,6 @@
 /area/lv759/indoors/landing_zone_2/kmcc_hub_cargo)
 "tiI" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -5;
-	pixel_y = 6
-	},
 /obj/effect/landmark/corpsespawner/hybrisa/kelland_miner,
 /obj/structure/machinery/power/terminal,
 /turf/open/floor/plating,
@@ -133449,7 +132188,6 @@
 	},
 /obj/effect/decal/cleanable/blood/gibs/core,
 /obj/item/stack/rods,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /turf/open/hybrisa/street/roadlines4,
 /area/lv759/outdoors/colony_streets/south_east_street)
@@ -133497,7 +132235,6 @@
 /turf/open/floor/hybrisa/metal/red_warning_floor,
 /area/lv759/indoors/mining_outpost/vehicledeployment)
 "tjB" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
 	},
@@ -133519,10 +132256,6 @@
 "tjK" = (
 /obj/effect/decal/hybrisa/road/road_edge{
 	icon_state = "road_edge_decal5"
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 12
 	},
 /obj/item/prop/colony/usedbandage{
 	dir = 4
@@ -133753,7 +132486,6 @@
 	dir = 8
 	},
 /obj/effect/decal/ammo_casing/bullet,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/central_streets)
 "tll" = (
@@ -134085,7 +132817,6 @@
 	color = "#550d0d"
 	},
 /obj/effect/decal/ammo_casing/bullet,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/caves/comms_tower)
 "tnG" = (
@@ -134337,9 +133068,6 @@
 "tpr" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/attachable/bayonet,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -134437,9 +133165,6 @@
 "tpO" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/prop/helmetgarb/spent_buckshot,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 6
-	},
 /obj/item/ashtray/glass{
 	icon_state = "ashtray_bork_gl";
 	pixel_x = -4;
@@ -134483,9 +133208,6 @@
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/caves/sensory_tower)
 "tqa" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
@@ -134925,10 +133647,6 @@
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 40
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -1;
-	pixel_y = 9
 	},
 /obj/item/clothing/head/helmet/marine/veteran/pmc/corporate/hybrisa,
 /obj/structure/pipes/standard/simple/hidden/dark,
@@ -136140,10 +134858,6 @@
 /obj/structure/prop/hybrisa/fakeplatforms/platform4/deco{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 6;
-	pixel_y = 5
-	},
 /obj/item/device/flashlight/lamp/tripod/grey{
 	on = 0;
 	pixel_y = 5
@@ -137033,12 +135747,6 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/landing_zone_2)
-"tLq" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "xgib1"
-	},
-/turf/open/auto_turf/hybrisa_auto_turf/layer0,
-/area/lv759/indoors/caves/comms_tower)
 "tLr" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/tool/weldpack,
@@ -137320,7 +136028,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/east_central_street)
 "tNL" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/paper/crumpled/bloody{
 	pixel_x = -9;
 	pixel_y = 12
@@ -137403,10 +136110,6 @@
 /obj/structure/cargo_container/hybrisa/containersextended/lightgreywyright,
 /turf/open/floor/prison/darkyellow2/north,
 /area/lv759/indoors/wy_research_complex/hallwaysouthwest)
-"tOj" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/auto_turf/hybrisa_auto_turf/layer2,
-/area/lv759/indoors/caves/north_east_caves)
 "tOn" = (
 /obj/structure/catwalk/prison,
 /obj/effect/decal/cleanable/hybrisa/dirt,
@@ -137950,18 +136653,6 @@
 "tSy" = (
 /turf/closed/wall/hybrisa/colony/engineering/ribbed,
 /area/lv759/indoors/power_plant/geothermal_generators)
-"tSB" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "N"
-	},
-/obj/effect/decal/cleanable/blood,
-/obj/structure/blocker/forcefield/vehicles,
-/obj/structure/stairs/perspective{
-	icon_state = "p_stair_full";
-	color = "#858680"
-	},
-/turf/open/auto_turf/hybrisa_auto_turf/layer0,
-/area/lv759/indoors/caves/north_west_caves)
 "tSC" = (
 /turf/open/hybrisa/street/sidewalk/northeast,
 /area/lv759/outdoors/colony_streets/east_central_street)
@@ -138080,11 +136771,6 @@
 /obj/effect/decal/medical_decals{
 	icon_state = "docstriping";
 	color = "#d3d3d3"
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gibleg";
-	pixel_x = -8;
-	pixel_y = 6
 	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/hybrisa/street/asphalt,
@@ -138231,13 +136917,6 @@
 /turf/open/floor/prison/blue,
 /area/lv759/indoors/power_plant/telecomms)
 "tUP" = (
-/obj/effect/decal/cleanable/blood{
-	dir = 8;
-	icon_state = "gib6";
-	layer = 4;
-	pixel_x = -4;
-	pixel_y = 2
-	},
 /obj/item/attachable/bayonet,
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
@@ -138346,7 +137025,6 @@
 	icon_state = "road_edge_decal2"
 	},
 /obj/effect/decal/hybrisa/road/lines4,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/body,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
@@ -138355,13 +137033,6 @@
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_west_street)
-"tVZ" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "N"
-	},
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/prison/ramptop,
-/area/lv759/indoors/caves/north_west_caves)
 "tWa" = (
 /obj/item/reagent_container/glass/paint{
 	pixel_y = 14;
@@ -138442,7 +137113,6 @@
 	pixel_y = 14
 	},
 /obj/effect/decal/cleanable/blood/gibs/body,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
 /turf/open/floor/hybrisa/metal/grated/north,
@@ -138485,10 +137155,6 @@
 /turf/open/floor/almayer/plate,
 /area/lv759/indoors/landing_zone_2/kmcc_hub_lounge_hallway)
 "tWP" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 2;
-	pixel_y = 16
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/prison/ramptop,
@@ -139139,13 +137805,6 @@
 	},
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/central_streets)
-"ucw" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4";
-	pixel_y = 2
-	},
-/turf/open/floor/prison/ramptop/north,
-/area/lv759/indoors/wy_security/checkpoint_east)
 "ucC" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/machinery/door/airlock/almayer/maint/colony/autoname,
@@ -139352,11 +138011,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/item/shard,
 /obj/item/stack/rods,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 12
-	},
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/body,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian,
 /turf/open/hybrisa/street/sidewalk/south,
@@ -139600,7 +138254,6 @@
 	icon_state = "W"
 	},
 /obj/effect/decal/ammo_casing/bullet,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -140153,15 +138806,6 @@
 	},
 /turf/open/floor/hybrisa/carpet/carpetbeige,
 /area/lv759/indoors/apartment/eastbedrooms)
-"uky" = (
-/obj/effect/decal/cleanable/blood,
-/obj/structure/machinery/door/poddoor/almayer/biohazard/white{
-	dir = 4;
-	icon = 'icons/obj/structures/doors/hybrisashutters.dmi';
-	id = "hybrisa_research_labs_lockdown"
-	},
-/turf/open/floor/corsat/officetiles,
-/area/lv759/indoors/wy_research_complex/xenoarcheology)
 "ukz" = (
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "3"
@@ -140180,7 +138824,6 @@
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/indoors/caves/north_east_caves_comms)
 "ukF" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
@@ -140409,7 +139052,6 @@
 /obj/item/shard,
 /obj/item/stack/rods,
 /obj/effect/decal/hybrisa/tiretrack,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "umL" = (
@@ -140625,10 +139267,6 @@
 	icon_state = "triagedecaldir";
 	color = "#d3d3d3"
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/medical_annex)
 "unT" = (
@@ -140720,7 +139358,6 @@
 /area/lv759/outdoors/landing_zone_2/kmcc_hub_cargo_entrance_south)
 "uoI" = (
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	pixel_x = 5
 	},
@@ -140897,14 +139534,6 @@
 	},
 /turf/open/floor/hybrisa/tile/darkgrey_bigtile,
 /area/lv759/indoors/hospital/morgue)
-"uqe" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood";
-	pixel_x = 2;
-	pixel_y = -7
-	},
-/turf/open/floor/prison/ramptop/north,
-/area/lv759/indoors/wy_security/checkpoint_east)
 "uqg" = (
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/almayer/sterile,
@@ -141089,15 +139718,6 @@
 	},
 /turf/open/hybrisa/street/cement1,
 /area/lv759/outdoors/colony_streets/north_east_street_LZ)
-"urA" = (
-/obj/effect/decal/ammo_casing/bullet,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -5;
-	pixel_y = 16
-	},
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/turf/open/floor/prison/floor_plate/southwest,
-/area/lv759/indoors/caves/wy_research_complex_entrance)
 "urC" = (
 /obj/structure/platform/metal/hybrisa/metalplatform6,
 /obj/structure/machinery/light/blue,
@@ -141563,7 +140183,6 @@
 	pixel_y = -4
 	},
 /obj/effect/decal/cleanable/blood/drip,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/prop/hybrisa/vehicles/Ambulance{
 	dir = 8;
 	pixel_y = 8;
@@ -141572,7 +140191,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/central_streets)
 "uuO" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/bed/roller,
 /obj/structure/machinery/light,
 /turf/open/floor/prison/whitegreen,
@@ -141646,12 +140264,6 @@
 /obj/item/shard,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/central_streets)
-"uvv" = (
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/hybrisa/bloodtrail,
-/obj/structure/pipes/standard/simple/hidden/dark,
-/turf/open/floor/hybrisa/tile/cementflat,
-/area/lv759/indoors/landing_zone_2/kmcc_hub_lounge_hallway)
 "uvy" = (
 /obj/structure/surface/table/reinforced,
 /obj/structure/window/reinforced{
@@ -141663,7 +140275,6 @@
 /turf/open/floor/prison/bright_clean2/southwest,
 /area/lv759/indoors/hospital/reception)
 "uvE" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt_2,
 /turf/open/floor/almayer/test_floor4,
 /area/lv759/indoors/wy_research_complex/xenoarcheology)
@@ -142123,9 +140734,6 @@
 /obj/item/prop/colony/usedbandage{
 	dir = 1
 	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
@@ -142355,15 +140963,6 @@
 	},
 /turf/open/floor/corsat,
 /area/lv759/indoors/power_plant/fusion_generators)
-"uAS" = (
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
-	},
-/turf/open/floor/hybrisa/tile/darkgrey_bigtile,
-/area/lv759/indoors/hospital/morgue)
 "uAV" = (
 /obj/structure/closet/athletic_mixed{
 	pixel_x = 1;
@@ -142479,9 +141078,6 @@
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/central_streets)
 "uBQ" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
@@ -142513,9 +141109,6 @@
 /area/lv759/outdoors/colony_streets/north_street)
 "uCe" = (
 /obj/item/clothing/mask/gas,
-/obj/effect/decal/cleanable/blood{
-	layer = 3
-	},
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/indoors/caves/north_west_caves)
 "uCf" = (
@@ -142992,17 +141585,6 @@
 	},
 /turf/open/floor/carpet13_5/west,
 /area/lv759/indoors/bar)
-"uFc" = (
-/obj/effect/decal/hybrisa/road/road_edge{
-	icon_state = "road_edge_decal4"
-	},
-/obj/effect/decal/hybrisa/road/lines2,
-/obj/effect/decal/hybrisa/doubleroad/lines3{
-	pixel_y = -4
-	},
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/north_west_street)
 "uFm" = (
 /obj/effect/decal/hybrisa/checkpoint_decal{
 	dir = 1;
@@ -143617,15 +142199,6 @@
 "uIN" = (
 /turf/open/hybrisa/street/sidewalkcenter/south,
 /area/lv759/outdoors/colony_streets/south_east_street)
-"uIO" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
-/turf/open/floor/prison/ramptop,
-/area/lv759/indoors/caves/wy_research_complex_entrance)
 "uIQ" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "S";
@@ -144327,13 +142900,6 @@
 /turf/open/hybrisa/street/sidewalk/south,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "uOj" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 12
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/caves/comms_tower)
@@ -144878,9 +143444,6 @@
 /turf/open/floor/strata/orange_edge/east,
 /area/lv759/indoors/weymart)
 "uRq" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
 /obj/item/stack/rods,
 /obj/effect/decal/cleanable/blood/gibs/core,
 /turf/open/hybrisa/street/sidewalkcenter/west,
@@ -145177,7 +143740,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/hybrisa/tile/tilegrey,
 /area/lv759/indoors/wy_research_complex/hallwaysoutheast)
 "uTp" = (
@@ -145211,7 +143773,6 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/south)
 "uTH" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/shard,
 /turf/open/floor/strata/multi_tiles/west,
 /area/lv759/indoors/spaceport/cuppajoes)
@@ -145279,7 +143840,6 @@
 "uUn" = (
 /obj/item/stack/medical/splint,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/prison,
 /area/lv759/outdoors/colony_streets/south_west_street)
@@ -145531,16 +144091,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/caves/north_caves/east)
-"uWk" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "S"
-	},
-/obj/structure/barricade/handrail/kutjevo{
-	dir = 4
-	},
-/obj/structure/blocker/invisible_wall,
-/turf/open/floor/corsat/officetiles,
-/area/lv759/indoors/wy_research_complex/xenobiology)
 "uWo" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
@@ -145684,7 +144234,6 @@
 /area/lv759/outdoors/colony_streets/north_street)
 "uXs" = (
 /obj/effect/decal/cleanable/blood/drip,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 6
 	},
@@ -146583,7 +145132,6 @@
 "vfl" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/spawner/random/technology_scanner,
-/obj/effect/spawner/random/gun/shotgun/midchance,
 /obj/structure/surface/rack{
 	color = "#98a3ab"
 	},
@@ -146973,7 +145521,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/central_streets)
 "viL" = (
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/hybrisa/tile/tilewhite,
 /area/lv759/indoors/apartment/eastrestroomsshower)
 "viS" = (
@@ -147342,7 +145889,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_east_street)
 "vlJ" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip,
 /obj/structure/prop/hybrisa/misc/blood/blood3{
 	layer = 4
@@ -147640,7 +146186,6 @@
 /obj/effect/decal/hybrisa/tiretrack,
 /obj/effect/decal/cleanable/blood/gibs/core,
 /obj/item/stack/rods,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/limb,
 /turf/open/hybrisa/street/roadlines4,
 /area/lv759/outdoors/colony_streets/south_east_street)
@@ -147653,16 +146198,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/vehicledeploymentbay)
-"voL" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "S"
-	},
-/obj/effect/decal/cleanable/blood,
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/turf/open/floor/almayer/black,
-/area/lv759/indoors/wy_research_complex/mainlabs)
 "voM" = (
 /obj/structure/machinery/door/window/brigdoor/southright,
 /turf/open/floor/almayer/plating_striped,
@@ -148407,10 +146942,6 @@
 /area/lv759/indoors/meridian/meridian_factory)
 "vtM" = (
 /obj/effect/landmark/corpsespawner/hybrisa/civilian_office,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 6;
-	pixel_y = 2
-	},
 /turf/open/floor/prison,
 /area/lv759/indoors/spaceport/communications_office)
 "vtO" = (
@@ -148574,7 +147105,6 @@
 	dir = 8
 	},
 /obj/structure/pipes/vents/pump_hybrisa,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/hybrisa/metal/bluemetalfull,
 /area/lv759/indoors/spaceport/communications_office)
 "vvq" = (
@@ -148697,9 +147227,6 @@
 /area/lv759/indoors/derelict_ship)
 "vvR" = (
 /obj/item/weapon/gun/rifle/mar40/carbine,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -148874,15 +147401,6 @@
 	},
 /turf/open/hybrisa/street/sidewalkfull,
 /area/lv759/outdoors/colony_streets/central_streets)
-"vxd" = (
-/obj/effect/decal/hybrisa/road/road_edge{
-	icon_state = "road_edge_decal3"
-	},
-/obj/effect/decal/hybrisa/road/lines3,
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/north_west_street)
 "vxe" = (
 /obj/structure/platform_decoration/metal/strata/west,
 /turf/open/floor/strata/orange_edge,
@@ -148918,10 +147436,6 @@
 /obj/item/trash/hybrisa/cuppa_joes/lid,
 /turf/open/hybrisa/street/sidewalk/west,
 /area/lv759/outdoors/colony_streets/south_east_street)
-"vxD" = (
-/obj/effect/decal/cleanable/blood,
-/turf/open/floor/hybrisa/tile/tilegrey,
-/area/lv759/indoors/wy_research_complex/hallwaysoutheast)
 "vxE" = (
 /obj/structure/surface/table/almayer,
 /obj/effect/spawner/random/toy,
@@ -149109,12 +147623,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/hybrisa/street/cement3,
 /area/lv759/outdoors/colony_streets/north_street)
-"vzG" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/obj/effect/decal/cleanable/blood/gibs/limb,
-/turf/open/floor/plating,
-/area/lv759/indoors/mining_outpost/south)
 "vzL" = (
 /obj/structure/window/framed/hybrisa/colony/reinforced,
 /obj/structure/machinery/door/poddoor/hybrisa/open_shutters{
@@ -149820,13 +148328,6 @@
 	},
 /turf/open/floor/strata/red3/east,
 /area/lv759/indoors/wy_research_complex/weaponresearchlabtesting)
-"vEv" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 4;
-	pixel_y = -2
-	},
-/turf/open/hybrisa/street/sidewalkcenter/north,
-/area/lv759/outdoors/colony_streets/south_west_street)
 "vEz" = (
 /obj/structure/platform_decoration/stone/hybrisa/rockdark/north,
 /obj/structure/platform/stone/hybrisa/rockdark/west,
@@ -149935,10 +148436,6 @@
 /obj/effect/decal/cleanable/blood/drip,
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 1
-	},
-/obj/effect/decal/cleanable/blood{
-	pixel_x = 8;
-	pixel_y = -4
 	},
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/hybrisa/metal/greenmetal1/north,
@@ -151650,7 +150147,6 @@
 	pixel_x = 8
 	},
 /obj/item/shard,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/outdoors/colony_streets/north_west_street)
 "vSF" = (
@@ -151727,9 +150223,6 @@
 /turf/open/floor/interior/wood,
 /area/lv759/indoors/jacks_surplus)
 "vTv" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl2"
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "3"
 	},
@@ -151871,11 +150364,6 @@
 /obj/structure/platform_decoration/metal/hybrisa/engineer_corner/west,
 /turf/open/floor/hybrisa/engineership/engineer_floor9,
 /area/lv759/indoors/derelict_ship)
-"vUk" = (
-/obj/effect/decal/hybrisa/road/lines2,
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/central_streets)
 "vUo" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "W"
@@ -151958,7 +150446,6 @@
 /area/lv759/indoors/colonial_marshals/north_office)
 "vVi" = (
 /obj/effect/decal/cleanable/blood/gibs,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/hybrisa/metal/grated/north,
 /area/lv759/outdoors/colony_streets/central_streets)
 "vVj" = (
@@ -152548,7 +151035,6 @@
 	layer = 3.33;
 	pixel_y = 2
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
@@ -153446,7 +151932,6 @@
 /turf/open/auto_turf/hybrisa_auto_turf/layer0,
 /area/lv759/indoors/caves/central_caves_north)
 "wfY" = (
-/obj/effect/decal/cleanable/blood,
 /obj/structure/pipes/standard/simple/hidden/dark,
 /turf/open/floor/hybrisa/metal/metalwhitefull,
 /area/lv759/indoors/spaceport/cuppajoes)
@@ -153614,7 +152099,6 @@
 /area/lv759/indoors/weymart/backrooms)
 "whm" = (
 /obj/structure/platform_decoration/metal/strata/east,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/warning_stripes{
 	icon_state = "W"
 	},
@@ -154717,7 +153201,6 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/apartment/northhallway)
 "wpZ" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/weapon/gun/rifle/nsg23,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -155617,7 +154100,6 @@
 /obj/structure/barricade/handrail/kutjevo{
 	dir = 8
 	},
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "wyg" = (
@@ -155653,7 +154135,6 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/meridian/meridian_maintenance)
 "wyv" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/trash/hybrisa/cuppa_joes/empty_cup,
 /obj/structure/pipes/standard/simple/hidden/dark,
 /obj/effect/landmark/corpsespawner/hybrisa/civilian_office,
@@ -156403,9 +154884,6 @@
 /turf/open/floor/plating,
 /area/lv759/indoors/landing_zone_2/kmcc_hub_maintenance_north)
 "wEd" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_y = 20
-	},
 /obj/effect/decal/ammo_casing/bullet,
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/shuttle/dropship/can_surgery/light_grey_top_left,
@@ -156734,11 +155212,6 @@
 	},
 /turf/open/floor/hybrisa/carpet/carpetbluedeco,
 /area/lv759/indoors/colonial_marshals/north_office)
-"wGm" = (
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/roadlines4,
-/area/lv759/outdoors/colony_streets/south_east_street)
 "wGo" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "S"
@@ -156859,10 +155332,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "wHv" = (
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -14;
-	pixel_y = 2
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 4
 	},
@@ -156882,7 +155351,6 @@
 /obj/effect/decal/hybrisa/gold/line1{
 	pixel_y = -1
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/item/weapon/broken_glass,
 /obj/effect/decal/hybrisa/gold/line2{
 	pixel_x = 1
@@ -157138,7 +155606,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/barricade/wooden,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating,
 /area/lv759/indoors/mining_outpost/south)
 "wKx" = (
@@ -157152,15 +155619,6 @@
 	},
 /turf/open/floor/plating,
 /area/lv759/indoors/jacks_surplus)
-"wKI" = (
-/obj/effect/decal/hybrisa/road/road_edge{
-	icon_state = "road_edge_decal3"
-	},
-/obj/effect/decal/hybrisa/road/lines3,
-/obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
-/turf/open/hybrisa/street/asphalt,
-/area/lv759/outdoors/colony_streets/north_street)
 "wKJ" = (
 /obj/structure/cargo_container/hybrisa/containersextended/emptymedicalright{
 	pixel_x = 24
@@ -157377,7 +155835,6 @@
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/north_street)
 "wLT" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -157802,10 +156259,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
-/obj/structure/sign/banners/twe_flag{
-	pixel_y = 60;
-	pixel_x = -12
-	},
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/lv759/indoors/colonial_marshals/office)
 "wQi" = (
@@ -157976,7 +156429,6 @@
 	dir = 4
 	},
 /obj/item/bodybag,
-/obj/effect/decal/cleanable/blood,
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/central_streets)
 "wRr" = (
@@ -157988,7 +156440,6 @@
 "wRy" = (
 /obj/effect/decal/strata_decals/grime/grime1,
 /obj/effect/landmark/corpsespawner/prisoner,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/prop/hybrisa/misc/blood/blood2{
 	pixel_y = 30
 	},
@@ -158065,10 +156516,6 @@
 "wSc" = (
 /obj/item/device/flashlight/on,
 /obj/effect/decal/ammo_casing/bullet,
-/obj/effect/decal/cleanable/blood{
-	pixel_x = -4;
-	pixel_y = -5
-	},
 /turf/open/floor/prison/ramptop,
 /area/lv759/indoors/caves/wy_research_complex_entrance)
 "wSf" = (
@@ -158155,7 +156602,6 @@
 	},
 /obj/item/stack/rods,
 /obj/effect/decal/cleanable/blood/gibs/down,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/prop/hybrisa/vehicles/Meridian/Turquoise{
 	pixel_y = 8;
@@ -159292,7 +157738,6 @@
 /turf/open/floor/plating/plating_catwalk,
 /area/lv759/indoors/wy_research_complex/head_research_office)
 "xby" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_y = 15;
 	pixel_x = -14
@@ -159510,7 +157955,6 @@
 /obj/structure/platform/metal/hybrisa/metalplatform2/north,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/liquid_fuel,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "xcZ" = (
@@ -160390,9 +158834,12 @@
 /area/lv759/indoors/recycling_plant_waste_disposal_incinerator)
 "xjO" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
 /obj/structure/surface/rack{
 	color = "#8B7B5B"
+	},
+/obj/item/ammo_magazine/shotgun/beanbag{
+	pixel_x = -4;
+	pixel_y = -6
 	},
 /obj/item/ammo_magazine/rifle/halo/vk78,
 /obj/item/ammo_magazine/rifle/halo/vk78,
@@ -160500,7 +158947,6 @@
 /obj/structure/tent/med{
 	icon = 'icons/obj/structures/tents_deployed_urban.dmi'
 	},
-/obj/effect/decal/cleanable/blood,
 /obj/item/prop/colony/usedbandage{
 	dir = 5
 	},
@@ -161277,9 +159723,6 @@
 /turf/open/hybrisa/street/sidewalk/north,
 /area/lv759/outdoors/colony_streets/south_east_street)
 "xra" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl1"
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	icon_state = "2"
 	},
@@ -161411,7 +159854,6 @@
 /obj/structure/closet/bodybag{
 	icon_state = "bodybag_open"
 	},
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/almayer/black/north,
 /area/lv759/indoors/wy_research_complex/mainlabs)
 "xrI" = (
@@ -162503,7 +160945,6 @@
 	dir = 10
 	},
 /obj/structure/bed/roller,
-/obj/effect/decal/cleanable/blood,
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "xyY" = (
@@ -162675,11 +161116,6 @@
 /obj/structure/prop/hybrisa/misc/floorprops/grate,
 /turf/open/hybrisa/street/underground_unweedable,
 /area/lv759/outdoors/colony_streets/central_streets)
-"xzV" = (
-/obj/effect/decal/cleanable/blood,
-/obj/item/shard,
-/turf/open/hybrisa/street/sidewalk/south,
-/area/lv759/outdoors/colony_streets/east_central_street)
 "xzX" = (
 /obj/structure/machinery/floodlight/landing/floor,
 /turf/open/floor/plating,
@@ -162757,9 +161193,6 @@
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_y = 15;
 	pixel_x = -14
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl3"
 	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail{
 	dir = 1;
@@ -162888,9 +161321,6 @@
 /obj/effect/decal/cleanable/blood/drip,
 /obj/item/ammo_magazine/handful/shotgun/buckshot,
 /obj/effect/decal/cleanable/blood/gibs/body,
-/obj/effect/decal/cleanable/blood{
-	layer = 3
-	},
 /obj/structure/machinery/light/small/blue{
 	dir = 8
 	},
@@ -163369,17 +161799,6 @@
 	},
 /turf/open/floor/strata/orange_cover,
 /area/lv759/indoors/weymart)
-"xFu" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "W";
-	pixel_x = -1;
-	pixel_y = 1
-	},
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl1"
-	},
-/turf/open/floor/corsat/officetiles,
-/area/lv759/indoors/spaceport/starglider)
 "xFv" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/pipes/standard/simple/hidden/dark,
@@ -163604,9 +162023,6 @@
 /turf/open/hybrisa/street/underground_unweedable,
 /area/lv759/bunker/gonzo)
 "xGW" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "mgibbl4"
-	},
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/hybrisa/dropship/dropship4,
 /area/lv759/indoors/spaceport/starglider)
@@ -164008,7 +162424,6 @@
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/colonial_marshals/garage)
 "xKM" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/trash/cigbutt{
 	pixel_x = -10;
 	pixel_y = 14
@@ -164020,9 +162435,6 @@
 /area/lv759/indoors/colonial_marshals/office)
 "xKS" = (
 /obj/structure/platform/metal/hybrisa/metalplatform6/west,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/structure/stairs{
 	color = "#a6aeab"
 	},
@@ -164859,9 +163271,6 @@
 /obj/structure/bed/bedroll{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/blood{
-	layer = 3
-	},
 /obj/effect/decal/cleanable/hybrisa/bloodtrail,
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
@@ -164985,11 +163394,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/lv759/indoors/wy_research_complex/hallwayeast)
-"xSk" = (
-/obj/effect/decal/cleanable/blood,
-/obj/structure/pipes/standard/simple/hidden/dark,
-/turf/open/floor/strata/orange_cover,
-/area/lv759/indoors/spaceport/docking_bay_1)
 "xSm" = (
 /obj/structure/machinery/space_heater/radiator/red{
 	dir = 4;
@@ -165025,7 +163429,6 @@
 /area/lv759/indoors/hospital/outgoing)
 "xSF" = (
 /obj/effect/decal/hybrisa/lattice/full,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -165338,13 +163741,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/hybrisa/carpet/carpetbeige,
 /area/lv759/indoors/apartment/eastfoyer)
-"xVt" = (
-/obj/effect/decal/cleanable/blood,
-/obj/structure/pipes/standard/simple/hidden/dark{
-	dir = 4
-	},
-/turf/open/floor/prison/whitegreenfull,
-/area/lv759/indoors/hospital/east_hallway)
 "xVu" = (
 /obj/structure/roof/hybrisa/lattice_prop/lattice_4{
 	pixel_y = 16;
@@ -165469,7 +163865,6 @@
 /turf/open/floor/plating/plating_catwalk/prison,
 /area/lv759/outdoors/mining_outpost/south_entrance)
 "xWl" = (
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/ammo_casing/bullet,
 /turf/open/floor/almayer/plate,
 /area/lv759/indoors/wy_research_complex/hangarbayshuttle)
@@ -165567,7 +163962,6 @@
 /turf/open/floor/hybrisa/tile/tilebeige,
 /area/lv759/indoors/colonial_marshals/hallway_central)
 "xWW" = (
-/obj/effect/decal/cleanable/blood,
 /obj/item/shard,
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/structure/pipes/standard/simple/hidden/dark{
@@ -165721,9 +164115,6 @@
 /area/lv759/indoors/apartment/eastrestroomsshower)
 "xYm" = (
 /obj/effect/decal/cleanable/blood/gibs/limb,
-/obj/effect/decal/cleanable/blood{
-	icon_state = "armor_blood"
-	},
 /obj/effect/decal/cleanable/blood/drip{
 	pixel_x = 10;
 	pixel_y = 21
@@ -166152,7 +164543,6 @@
 "ybH" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/blood/gibs/limb,
 /turf/open/hybrisa/street/asphalt,
 /area/lv759/outdoors/colony_streets/south_east_street)
@@ -167020,10 +165410,6 @@
 /turf/open/floor/prison/darkbrown2/northwest,
 /area/lv759/indoors/recycling_plant/synthetic_storage)
 "yhP" = (
-/obj/effect/decal/cleanable/blood{
-	icon_state = "gib6";
-	pixel_y = 12
-	},
 /obj/item/prop/colony/usedbandage{
 	dir = 5
 	},
@@ -167431,7 +165817,6 @@
 	icon_state = "3"
 	},
 /obj/structure/bed/roller,
-/obj/effect/decal/cleanable/blood,
 /obj/structure/closet/bodybag{
 	icon_state = "bodybag_open"
 	},
@@ -169048,7 +167433,7 @@ vqh
 dZs
 wpX
 pbb
-sQl
+mSW
 aUs
 bPL
 pCn
@@ -170119,7 +168504,7 @@ lBd
 kiw
 xWl
 wEd
-odk
+hog
 flW
 nUX
 liV
@@ -170339,7 +168724,7 @@ asx
 asx
 vDt
 eNs
-voL
+cbs
 phW
 phW
 tjb
@@ -170803,7 +169188,7 @@ fnO
 suG
 fYM
 knc
-uIO
+kCR
 oEU
 gHE
 gHE
@@ -171030,7 +169415,7 @@ ylg
 pvo
 uCe
 tGG
-tSB
+mrB
 gKS
 acU
 rfq
@@ -171054,19 +169439,19 @@ nAN
 fnO
 suG
 tjB
-ajf
+kCR
 hSM
 vaL
 erA
 eWL
 eWL
 cpV
-fDP
+puo
 eWL
 tND
 gTT
 eYI
-dVF
+rat
 nLV
 pCv
 iAT
@@ -171360,7 +169745,7 @@ qpp
 rIx
 eyv
 ucL
-pkx
+pQN
 gFW
 qnZ
 mQT
@@ -171718,7 +170103,7 @@ pil
 oCB
 pil
 hFO
-xFu
+lrN
 pil
 wEg
 sXv
@@ -171782,7 +170167,7 @@ mmk
 xdH
 gGY
 fSk
-tVZ
+ftz
 oWg
 uIM
 tel
@@ -171863,7 +170248,7 @@ eFu
 gOv
 tKN
 eFu
-uky
+nnT
 myB
 eFu
 eFu
@@ -171962,7 +170347,7 @@ jah
 nnf
 kzd
 aQI
-sqN
+pOL
 pOL
 fMk
 pOL
@@ -171982,7 +170367,7 @@ lpf
 bTJ
 vbu
 nBG
-qYC
+miy
 nBG
 siP
 bGH
@@ -172039,7 +170424,7 @@ kIa
 ada
 fIf
 fIf
-nEK
+fIf
 fIf
 dpy
 fIf
@@ -172199,8 +170584,8 @@ fsS
 qDW
 ahU
 mHi
-xSk
-gRk
+uxW
+uxW
 uCl
 eWf
 pKH
@@ -172367,7 +170752,7 @@ eFu
 uZE
 hHs
 otH
-llU
+otH
 mVU
 otH
 oxx
@@ -173230,7 +171615,7 @@ jqQ
 mPd
 ajp
 uin
-ePA
+lAT
 olW
 kpl
 nsg
@@ -173240,8 +171625,8 @@ jTR
 cwi
 ygr
 teK
-leI
-eIv
+fbI
+fbI
 fbI
 fbI
 uZt
@@ -173480,7 +171865,7 @@ uRf
 hUw
 jTR
 vpc
-rje
+jTR
 bSI
 hUw
 gSm
@@ -173834,7 +172219,7 @@ fnO
 fnO
 fnO
 fnO
-hcY
+fnO
 kMC
 fnO
 fnO
@@ -174080,7 +172465,7 @@ fLB
 pIG
 heM
 syr
-oeL
+iZe
 lbH
 qGj
 rat
@@ -174124,7 +172509,7 @@ hEA
 hxT
 wjl
 oUW
-kjm
+oUa
 tjb
 eFu
 eFu
@@ -174280,11 +172665,11 @@ noX
 fKx
 rEb
 ebj
-lXX
+ebj
 tVY
 kUp
-opV
-oLr
+ebj
+rEb
 rEb
 ebj
 ebj
@@ -174329,11 +172714,11 @@ trl
 nAN
 fnO
 suG
-lko
+oEU
 wSc
-aUU
+kCR
 rfd
-urA
+wfy
 czC
 sjP
 xIF
@@ -174540,7 +172925,7 @@ cMJ
 phO
 oYJ
 oYJ
-gXM
+oYJ
 vHP
 nXc
 gKu
@@ -174795,10 +173180,10 @@ cRn
 nxj
 tDM
 ttt
-mCI
+pYU
 jWH
 nRh
-cEt
+bZx
 hDQ
 tlJ
 qiz
@@ -175648,7 +174033,7 @@ cwM
 alE
 kgz
 acY
-sIk
+acY
 gHi
 acY
 oUO
@@ -175774,7 +174159,7 @@ ewZ
 tYR
 ouK
 wSQ
-kAE
+ina
 evV
 jZg
 cRF
@@ -175901,8 +174286,8 @@ alF
 xug
 cOd
 cOd
-vxD
-vxD
+cOd
+cOd
 gSn
 hMi
 hMi
@@ -176277,7 +174662,7 @@ nsZ
 dMk
 tYR
 xzz
-uFc
+ozZ
 ilM
 riy
 jZg
@@ -176530,7 +174915,7 @@ hXw
 fuH
 ouK
 fud
-kAE
+ina
 evV
 cls
 vFE
@@ -176565,7 +174950,7 @@ jke
 rGl
 hGo
 xwI
-klq
+umk
 wpZ
 fmM
 wJV
@@ -176628,7 +175013,7 @@ tuO
 nRN
 uLw
 oOS
-uWk
+bzp
 jAV
 rXh
 aBq
@@ -176750,7 +175135,7 @@ jgd
 esC
 dEa
 mLs
-rlB
+dEa
 pTX
 jOc
 fxl
@@ -177575,9 +175960,9 @@ qZi
 ahq
 axY
 nRz
-riP
+uSi
 nCp
-hIQ
+pfu
 cfM
 mqW
 kIa
@@ -178577,7 +176962,7 @@ jiB
 xcW
 hOs
 hVh
-vEv
+jke
 tJj
 qZi
 ahq
@@ -179301,7 +177686,7 @@ ycJ
 dZc
 iwb
 udO
-kQV
+ozZ
 ilM
 riy
 jZg
@@ -179340,7 +177725,7 @@ gIm
 gIm
 and
 vvE
-cNQ
+jlQ
 unn
 unn
 unn
@@ -179591,7 +177976,7 @@ lqW
 phO
 mDR
 suC
-cNQ
+jlQ
 jAS
 hcI
 hcI
@@ -181801,7 +180186,7 @@ gsg
 gsg
 iZC
 sMu
-dng
+gsg
 qRr
 gsg
 gsg
@@ -182052,7 +180437,7 @@ hBo
 hBo
 hBo
 hBo
-sBY
+hBo
 sEn
 hBo
 rku
@@ -182304,7 +180689,7 @@ iam
 efl
 jnD
 cZe
-mdR
+ouK
 efl
 jnD
 dme
@@ -184955,7 +183340,7 @@ unn
 unn
 qMC
 fHh
-iTN
+prc
 smq
 arO
 gBY
@@ -185069,7 +183454,7 @@ rKW
 xii
 gYn
 nJz
-oYT
+fTI
 tYR
 jYU
 rtg
@@ -185205,7 +183590,7 @@ unn
 unn
 unn
 eCo
-rKR
+smq
 hoE
 prc
 smq
@@ -185573,7 +183958,7 @@ eaU
 rpT
 uBR
 ryZ
-vxd
+bEh
 aqS
 pRU
 agL
@@ -188147,7 +186532,7 @@ ije
 ije
 xcK
 uvk
-bPN
+mcs
 eGu
 kAC
 ajP
@@ -188332,7 +186717,7 @@ kwK
 tpr
 rNO
 eyJ
-knl
+oBj
 kWt
 qRo
 gvj
@@ -188357,7 +186742,7 @@ bVd
 yad
 euh
 idF
-ecR
+cTp
 vcf
 nyf
 qSS
@@ -188651,7 +187036,7 @@ ije
 ije
 rcP
 adl
-bPN
+mcs
 cZo
 tqx
 lrD
@@ -189665,7 +188050,7 @@ tqx
 lze
 dFu
 uuI
-gfW
+sMf
 mYE
 wuJ
 vOz
@@ -189915,7 +188300,7 @@ fbg
 scl
 lTV
 wRq
-oVH
+wDl
 bas
 gNY
 uQD
@@ -190971,14 +189356,14 @@ oYd
 unn
 unn
 unn
-neV
+aqg
 csn
 cAm
 mZo
 lFH
 lIJ
 kJa
-lsa
+efF
 dmr
 unn
 eik
@@ -191368,8 +189753,8 @@ fie
 kSc
 oZW
 mHn
-myG
-wKI
+gvs
+jyx
 qby
 fkS
 poZ
@@ -191621,7 +190006,7 @@ lvW
 oZW
 xHY
 pxt
-wKI
+jyx
 cLd
 sln
 poZ
@@ -191984,7 +190369,7 @@ aqf
 aqb
 aqp
 aqb
-tLq
+eik
 pDP
 rzM
 aqf
@@ -192420,7 +190805,7 @@ lYZ
 uDC
 pdb
 aDW
-ccA
+wxd
 ewO
 wxd
 wxd
@@ -196576,7 +194961,7 @@ idr
 xAz
 ohi
 kPu
-sHO
+apx
 weX
 wQp
 aCK
@@ -196941,7 +195326,7 @@ nhT
 xKS
 pGz
 nKa
-vUk
+vOz
 dQU
 dQU
 tRJ
@@ -197753,7 +196138,7 @@ rFo
 iop
 qKP
 mKJ
-pCu
+yeN
 gxP
 vOK
 hqe
@@ -198269,7 +196654,7 @@ lAj
 lAj
 lAj
 vgx
-maa
+aay
 maa
 kIM
 lAj
@@ -198440,7 +196825,7 @@ juj
 nqD
 mDW
 joK
-pqy
+cfd
 dNy
 sHk
 jPo
@@ -200522,7 +198907,7 @@ dch
 lLt
 iHZ
 fTn
-fux
+hxo
 mpa
 qqY
 wrv
@@ -200865,7 +199250,7 @@ guz
 aCK
 aCK
 aCK
-pgE
+guz
 aCK
 aCK
 aCK
@@ -201367,7 +199752,7 @@ guz
 guz
 jbZ
 guz
-aZZ
+aCK
 aCK
 guz
 guz
@@ -203045,11 +201430,11 @@ hcf
 qgm
 amz
 dlF
-cqm
+amz
 vCV
 jnX
 rXZ
-iWy
+amz
 ajl
 aDv
 wHD
@@ -209046,7 +207431,7 @@ vcr
 bSu
 uEk
 auY
-xzV
+dBl
 tgZ
 xeR
 xNm
@@ -210007,7 +208392,7 @@ xnq
 tnt
 tnt
 hLW
-uAS
+sgP
 fge
 wRb
 nWD
@@ -210363,7 +208748,7 @@ cjs
 jLJ
 ajk
 vEO
-aji
+wHv
 uvc
 stG
 jDk
@@ -210614,7 +208999,7 @@ joO
 sUg
 ctq
 oPz
-bYM
+vIE
 nFK
 uhQ
 pGX
@@ -210868,7 +209253,7 @@ kqT
 lWg
 eAW
 xWV
-mAZ
+uvc
 stG
 cCw
 kBL
@@ -210887,7 +209272,7 @@ vVD
 cch
 fIO
 mtO
-jgY
+dGA
 vtA
 thX
 iwN
@@ -210937,7 +209322,7 @@ unn
 adN
 adN
 adN
-adG
+fRW
 adv
 unn
 unn
@@ -211138,7 +209523,7 @@ pAZ
 qrR
 hft
 tnr
-fps
+kVg
 eli
 qvC
 ekN
@@ -211221,7 +209606,7 @@ unn
 mfm
 mfm
 wIe
-eQx
+rye
 wIe
 wIe
 mfm
@@ -211474,7 +209859,7 @@ mfm
 ixT
 fAJ
 bGE
-fsm
+qRk
 qRk
 mfm
 unn
@@ -211605,7 +209990,7 @@ pmV
 cmB
 kGU
 rSG
-tfP
+fMH
 apP
 wKj
 erK
@@ -211672,7 +210057,7 @@ unn
 mvL
 tNd
 xHj
-qle
+tNd
 taZ
 tNd
 xHj
@@ -211724,7 +210109,7 @@ rJq
 sBj
 mfm
 fru
-afv
+qRk
 jMv
 mCM
 ayC
@@ -212228,7 +210613,7 @@ mRP
 mfm
 jWK
 jWK
-pQW
+uSa
 uSa
 qRk
 jWK
@@ -212535,7 +210920,7 @@ lmW
 kGu
 vPl
 rHm
-dwd
+iFO
 uJW
 qQo
 jgh
@@ -213038,7 +211423,7 @@ hdh
 jvl
 kGu
 hIo
-xVt
+cYR
 iFO
 dVe
 dVe
@@ -213106,14 +211491,14 @@ pNY
 mfQ
 kSh
 kBf
-fvI
+mfQ
 ijA
 xih
 aew
 egA
 ebQ
 dhV
-aRU
+dCr
 jrb
 ozS
 vGC
@@ -213618,7 +212003,7 @@ hEc
 hUd
 izJ
 buT
-wGm
+stF
 cRb
 mKB
 cvB
@@ -215615,8 +214000,8 @@ mFR
 pfv
 mOc
 tuk
-uqe
-ucw
+keU
+keU
 keU
 keU
 dTx
@@ -215942,11 +214327,11 @@ tXY
 tXY
 dML
 tXY
-fPH
+hJs
 kVC
 mbY
 pNK
-uvv
+pNK
 nNA
 pfm
 cAj
@@ -218261,7 +216646,7 @@ hcI
 wFW
 tho
 lhC
-jmQ
+sBj
 sBj
 sBj
 uww
@@ -219887,7 +218272,7 @@ unn
 unn
 tvO
 jba
-qUI
+tuZ
 tuZ
 wmm
 tyh
@@ -220023,7 +218408,7 @@ mFZ
 rcm
 dhg
 ooL
-vzG
+cEi
 gqn
 kcO
 lcI
@@ -220135,7 +218520,7 @@ uGL
 unn
 fvv
 qtC
-tOj
+tyh
 qEO
 lKz
 tuZ
@@ -220275,7 +218660,7 @@ mFZ
 rcm
 dhg
 qkB
-jUo
+oSe
 pkg
 oSe
 oSe
@@ -220386,9 +218771,9 @@ xFc
 uGL
 unn
 fvv
-tOj
+tyh
 mec
-qUI
+tuZ
 tuZ
 tyh
 tyh
@@ -220781,7 +219166,7 @@ dhg
 akn
 fwd
 rfQ
-lme
+oSe
 icX
 tKO
 lQG
@@ -221034,7 +219419,7 @@ okg
 sTQ
 tRD
 gff
-cxO
+fJm
 lHA
 oGb
 gXh
@@ -221282,7 +219667,7 @@ cEi
 mFZ
 aMW
 mhT
-lme
+oSe
 xvz
 hNo
 daC
@@ -221530,12 +219915,12 @@ unn
 hcI
 rxo
 uTG
-lme
+oSe
 iuR
 qGU
 sYV
 oSe
-cxO
+fJm
 erD
 owd
 fJm
@@ -221785,7 +220170,7 @@ dyi
 oSe
 wKt
 cEf
-lme
+oSe
 kcO
 fJm
 qFP
@@ -222377,14 +220762,14 @@ ujN
 hLr
 cZh
 uNn
-eTa
+iRq
 dJJ
 csN
 kkf
 fso
 deF
 lrj
-hkq
+nnc
 tuZ
 tyh
 wmm
@@ -222553,7 +220938,7 @@ aMW
 aMW
 dEu
 coo
-ago
+oSe
 nKS
 hcI
 acn
@@ -222630,7 +221015,7 @@ hLr
 rBM
 hBh
 kvF
-fts
+mtd
 sjx
 eYk
 eYk

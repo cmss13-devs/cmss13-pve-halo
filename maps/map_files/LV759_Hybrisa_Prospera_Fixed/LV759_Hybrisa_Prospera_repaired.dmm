@@ -2524,7 +2524,6 @@
 /area/lv759/indoors/colonial_marshals/hallway_central)
 "arY" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
 /obj/structure/closet,
 /obj/item/clothing/accessory/patch/upp,
 /obj/item/clothing/accessory/patch/royal_marines,
@@ -3629,7 +3628,6 @@
 /obj/effect/hybrisa/misc/fake/wire/blue{
 	pixel_x = -4
 	},
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/corsat,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "aBI" = (
@@ -30781,10 +30779,6 @@
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
 	},
-/obj/structure/sign/banners/twe_flag{
-	pixel_y = 60;
-	pixel_x = -18
-	},
 /turf/open/floor/kutjevo/fake_wood,
 /area/lv759/indoors/bar)
 "eUI" = (
@@ -44450,12 +44444,10 @@
 	},
 /obj/item/attachable/suppressor,
 /obj/item/prop/helmetgarb/netting,
-/obj/item/attachable/scope/mini,
 /obj/structure/machinery/light{
 	dir = 4
 	},
 /obj/structure/closet/crate/green,
-/obj/item/prop/helmetgarb/raincover,
 /obj/item/storage/pouch/machete,
 /turf/open/floor/interior/wood,
 /area/lv759/indoors/jacks_surplus)
@@ -47602,7 +47594,6 @@
 	dir = 4;
 	pixel_y = -9
 	},
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/corsat,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "hJi" = (
@@ -58497,7 +58488,6 @@
 /obj/structure/prop/hybrisa/misc/buildinggreebliessmall/smallvent3{
 	pixel_y = 28
 	},
-/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
 /obj/item/ammo_magazine/pistol/halo/m6a,
 /obj/item/ammo_magazine/pistol/halo/m6a,
 /obj/item/ammo_magazine/pistol/halo/m6a,
@@ -59080,7 +59070,6 @@
 /turf/open/floor/prison/floor_plate/southwest,
 /area/lv759/outdoors/colony_streets/south_west_street)
 "jAV" = (
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/prison/cell_stripe,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "jBf" = (
@@ -66257,10 +66246,10 @@
 "kIo" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /obj/effect/decal/cleanable/blood/oil/streak,
-/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
 /obj/structure/surface/rack{
 	color = "#8B7B5B"
 	},
+/obj/item/ammo_magazine/shotgun/buckshot,
 /obj/item/ammo_magazine/rifle/halo/ma3a,
 /obj/item/ammo_magazine/rifle/halo/ma3a,
 /obj/item/ammo_magazine/rifle/halo/ma3a,
@@ -99914,10 +99903,6 @@
 /obj/effect/decal/hybrisa/gold/line2{
 	pixel_x = 1
 	},
-/obj/structure/sign/banners/twe_flag{
-	layer = 3.4;
-	pixel_y = 26
-	},
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/lv759/indoors/colonial_marshals/press_room)
 "qjl" = (
@@ -111006,7 +110991,6 @@
 	dir = 4;
 	pixel_y = -9
 	},
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/corsat,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "rXm" = (
@@ -111454,7 +111438,6 @@
 /obj/effect/hybrisa/misc/fake/wire/blue{
 	pixel_x = -4
 	},
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/corsat,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "saD" = (
@@ -118310,23 +118293,6 @@
 /obj/structure/cargo_container/hybrisa/containersextended/tanwywingsleft,
 /turf/open/hybrisa/street/cement3,
 /area/lv759/outdoors/colony_streets/east_central_street_left)
-"tfP" = (
-/obj/structure/platform/metal/kutjevo_smooth/north{
-	climb_delay = 1
-	},
-/obj/structure/platform/metal/kutjevo_smooth/north{
-	pixel_y = 8
-	},
-/obj/structure/bed/chair/comfy/teal{
-	pixel_y = 2;
-	layer = 4
-	},
-/obj/structure/sign/banners/twe_flag{
-	layer = 3.4;
-	pixel_y = 26
-	},
-/turf/open/floor/hybrisa/carpet/carpet_colorable/twe_blue,
-/area/lv759/indoors/colonial_marshals/press_room)
 "tfR" = (
 /obj/structure/machinery/colony_floodlight/street{
 	pixel_y = 12
@@ -129691,16 +129657,6 @@
 /obj/effect/decal/cleanable/hybrisa/dirt,
 /turf/open/floor/plating/platingdmg3/west,
 /area/lv759/indoors/caves/north_caves/east)
-"uWk" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "S"
-	},
-/obj/structure/barricade/handrail/kutjevo{
-	dir = 4
-	},
-/obj/structure/blocker/invisible_wall,
-/turf/open/floor/corsat/officetiles,
-/area/lv759/indoors/wy_research_complex/xenobiology)
 "uWo" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
@@ -139110,7 +139066,6 @@
 /obj/structure/barricade/handrail/kutjevo{
 	dir = 8
 	},
-/obj/structure/blocker/invisible_wall,
 /turf/open/floor/corsat/officetiles,
 /area/lv759/indoors/wy_research_complex/xenobiology)
 "wyg" = (
@@ -141102,10 +141057,6 @@
 	},
 /obj/structure/pipes/standard/simple/hidden/dark{
 	dir = 4
-	},
-/obj/structure/sign/banners/twe_flag{
-	pixel_y = 60;
-	pixel_x = -12
 	},
 /turf/open/floor/hybrisa/wood/darkerwood,
 /area/lv759/indoors/colonial_marshals/office)
@@ -143518,9 +143469,12 @@
 /area/lv759/indoors/recycling_plant_waste_disposal_incinerator)
 "xjO" = (
 /obj/effect/decal/cleanable/hybrisa/dirt,
-/obj/effect/landmark/item_pool_spawner/survivor_ammo/buckshot,
 /obj/structure/surface/rack{
 	color = "#8B7B5B"
+	},
+/obj/item/ammo_magazine/shotgun/beanbag{
+	pixel_x = -4;
+	pixel_y = -6
 	},
 /obj/item/ammo_magazine/rifle/halo/vk78,
 /obj/item/ammo_magazine/rifle/halo/vk78,
@@ -159115,7 +159069,7 @@ tuO
 nRN
 uLw
 oOS
-uWk
+bzp
 jAV
 rXh
 aBq
@@ -194092,7 +194046,7 @@ pmV
 cmB
 kGU
 rSG
-tfP
+fMH
 apP
 wKj
 erK
