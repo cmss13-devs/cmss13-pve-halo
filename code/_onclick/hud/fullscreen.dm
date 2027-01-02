@@ -8,7 +8,7 @@
 	if (!screen || screen.type != type)
 		// needs to be recreated
 		clear_fullscreen(category, FALSE)
-		fullscreens[category] = screen = new type()
+		fullscreens[category] = screen = type ? new type() : null
 	else if ((!severity || severity == screen.severity) && (!client || screen.screen_loc != "CENTER-7,CENTER-7" || screen.fs_view == client.view))
 		// doesn't need to be updated
 		return screen
@@ -19,7 +19,9 @@
 		screen.update_for_view(client.view)
 		client.add_to_screen(screen)
 
-	return screen
+	if(!screen)
+		return
+
 
 /mob/proc/overlay_fullscreen_timer(duration, animated, category, type, severity)
 	overlay_fullscreen(category, type, severity)
@@ -59,7 +61,7 @@
 		var/atom/movable/screen/fullscreen/screen
 		for(var/category in fullscreens)
 			screen = fullscreens[category]
-			if(screen.should_show_to(src))
+			if(screen?.should_show_to(src))
 				screen.update_for_view(client.view)
 				client.add_to_screen(screen)
 			else
